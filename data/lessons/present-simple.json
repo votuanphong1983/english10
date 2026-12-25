@@ -3,7 +3,7 @@
 ["ti","Bơ ơi, sáng nào tớ cũng ngủ nướng. Câu này nói tiếng Anh sao?"],
 ["bo","Chuyện **ngày nào cũng vậy** thì dùng **hiện tại đơn**. Cậu nói: {I get up late every morning.}"],
 ["ti","Dễ ợt! Thế mẹ tớ ngày nào cũng gọi tớ dậy là {My mum call me}?"],
-["bo","Trượt rồi! {My mum} là một người, nên phải là {My mum calls me}. Cái đuôi {s} bé xíu mà quyền lực lắm đó."]
+["bo","Ối, cậu trượt mất rồi! {My mum} là một người, nên phải là {My mum calls me}. Cái đuôi {s} bé xíu mà quyền lực lắm đó."]
 ]},
 {"type":"map","title":"Tiếng Việt ↔ tiếng Anh","rows":[
 ["ngày nào cũng…","{every day}, {always}, {usually}","Thói quen lặp đi lặp lại."],
