@@ -1,0 +1,22 @@
+{"title":"Hiện tại tiếp diễn","questions":[
+{"q":"Shh! The baby ___.","o":["is sleeping","sleeps","sleeping","sleep"],"why":"{Shh!} = chuyện đang diễn ra ngay lúc này → **is + V-ing**."},
+{"q":"Look! It ___. Bring the clothes in!","o":["is raining","rains","rain","raining"],"why":"{Look!} là tín hiệu đang xảy ra trước mắt. {It} → **is raining**."},
+{"q":"I ___ my homework at the moment.","o":["am doing","do","doing","am do"],"why":"{at the moment} = lúc này → **am + V-ing**. Thiếu {am} là câu 'cụt chân'."},
+{"q":"They ___ football now. They are watching TV.","o":["aren't playing","don't play","isn't playing","not playing"],"why":"{now} → tiếp diễn. {They} đi với {are}, phủ định là **aren't + V-ing**."},
+{"q":"What ___ you doing right now?","o":["are","do","is","did"],"why":"Đã có {doing} thì cần {to be}. {you} đi với **are**."},
+{"q":"My sister ___ in the kitchen. Don't go in, it's a disaster!","o":["is cooking","cooks","are cooking","cooking"],"why":"Đang xảy ra → tiếp diễn. {My sister} = she → **is**."},
+{"q":"Be quiet! I ___ to study.","o":["am trying","try","trying","tries"],"why":"{Be quiet!} cho thấy việc đang diễn ra → **am trying**."},
+{"q":"She usually walks to school, but today she ___ the bus.","o":["is taking","takes","take","taking"],"why":"{but today} = khác thói quen, chỉ tạm thời hôm nay → tiếp diễn."},
+{"q":"Listen! Someone ___ your name.","o":["is calling","calls","are calling","call"],"why":"{Listen!} → đang gọi. {Someone} được tính là số ít → **is**."},
+{"q":"We ___ an English test now, so please don't talk.","o":["are having","have","having","is having"],"why":"{have a test} là hoạt động (làm bài), dùng tiếp diễn được. {We} → **are**."},
+{"q":"Choose the correct spelling: The dog is ___ after the ball.","o":["running","runing","runnning","run"],"why":"{run}: một nguyên âm + một phụ âm cuối → gấp đôi **n**: {running}."},
+{"q":"Nam is ___ a letter to his grandpa.","o":["writing","writeing","writting","writes"],"why":"{write} tận cùng bằng **e** câm → bỏ **e** rồi thêm **ing**."},
+{"q":"___ your parents working today?","o":["Are","Is","Do","Does"],"why":"Có {working} → cần {to be}. {your parents} số nhiều → **Are**."},
+{"q":"I can't talk now. I ___ a shower.","o":["am having","have","has","having"],"why":"{now} + đang tắm → **am having**. Cúp máy đi cho khỏi ướt điện thoại!"},
+{"q":"These days, more and more students ___ online.","o":["are learning","is learning","learns","learning"],"why":"{These days} + {more and more} = xu hướng đang thay đổi → tiếp diễn, {students} → **are**."},
+{"q":"I ___ this soup. Can I have more?","o":["like","am liking","likes","liking"],"why":"Bẫy đấy! {like} là động từ cảm xúc, dùng **hiện tại đơn**, dù đang ăn ngay lúc này."},
+{"q":"Why ___ crying? What happened?","o":["is the girl","does the girl","the girl is","are the girl"],"why":"Câu hỏi: **is đứng trước chủ ngữ**. {the girl} số ít → {is the girl}."},
+{"q":"He is ___ on the grass.","o":["lying","lieing","liing","lies"],"why":"{lie} → đổi **ie** thành **y** rồi thêm ing: {lying}."},
+{"q":"Where's Dad? – He ___ the car in the yard.","o":["is washing","washes","wash","washing"],"why":"Hỏi bố đang ở đâu → trả lời việc bố đang làm → **is washing**."},
+{"q":"I ___ to music right now. I'm trying to sleep.","o":["am not listening","don't listen","not listening","am not listen"],"why":"{right now} → phủ định tiếp diễn: **am not + V-ing**."}
+]}

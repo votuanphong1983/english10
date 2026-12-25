@@ -1,0 +1,22 @@
+{"title":"Hiện tại hoàn thành","questions":[
+{"q":"I ___ this film three times. I love it!","o":["have seen","has seen","have saw","am seeing"],"why":"Số lần tính tới bây giờ → **have + V3**. {see → saw → seen}."},
+{"q":"She ___ in this town since 2015.","o":["has lived","lives","have lived","is living"],"why":"{since 2015} = từ đó đến giờ → **has lived**."},
+{"q":"We have known each other ___ five years.","o":["for","since","in","from"],"why":"{five years} là **khoảng** thời gian → **for**."},
+{"q":"He has been ill ___ Monday.","o":["since","for","in","from"],"why":"{Monday} là **mốc** bắt đầu → **since**."},
+{"q":"Have you ___ eaten durian?","o":["ever","never","yet","ago"],"why":"Hỏi trải nghiệm: **Have you ever…?** = Bạn đã bao giờ… chưa?"},
+{"q":"I haven't finished my homework ___.","o":["yet","already","ever","ago"],"why":"Câu phủ định, 'chưa' → **yet** đặt cuối câu."},
+{"q":"Don't call her. She has ___ gone to bed.","o":["just","yet","ago","since"],"why":"{has just + V3} = vừa mới."},
+{"q":"My brother ___ his keys, so he can't open the door now.","o":["has lost","have lost","loses","is losing"],"why":"Mất chìa (quá khứ) → **giờ** vẫn chưa vào được → hiện tại hoàn thành. {he} → has."},
+{"q":"I ___ Lan yesterday.","o":["met","have met","has met","have meet"],"why":"Bẫy! {yesterday} là mốc đã kết thúc → **quá khứ đơn**, không dùng have/has."},
+{"q":"___ your parents ever visited Sa Pa?","o":["Have","Has","Did","Are"],"why":"{visited} là V3, {your parents} số nhiều → **Have**."},
+{"q":"They ___ built a new library. We can use it now.","o":["have","has","are","did"],"why":"{They} → **have + V3**. Kết quả còn đến giờ."},
+{"q":"She has ___ three emails this morning. It's only 9 o'clock.","o":["written","wrote","writing","write"],"why":"Buổi sáng chưa hết → hiện tại hoàn thành. V3 của {write} là **written**."},
+{"q":"This is the first time I ___ sushi.","o":["have tried","try","tried to","am trying to"],"why":"**This is the first time + hiện tại hoàn thành**."},
+{"q":"How long ___ you learned English?","o":["have","has","are","do"],"why":"{learned} + {How long} → **have you learned** = học được bao lâu rồi."},
+{"q":"I have already ___ my lunch.","o":["had","have","has","having"],"why":"Sau {have} phải là V3. {have → had → had}."},
+{"q":"Nam ___ to Hue twice.","o":["has been","have been","has being","is been"],"why":"**has been to** = đã từng đến (và đã về). {twice} = tính tới giờ."},
+{"q":"Scientists ___ many useful things so far.","o":["have invented","has invented","invents","are invent"],"why":"{so far} = tính đến nay → hiện tại hoàn thành. {Scientists} → **have**."},
+{"q":"When ___ you buy this phone?","o":["did","have","has","are"],"why":"Bẫy! Hỏi **When** (khi nào) → quá khứ đơn: {did you buy}."},
+{"q":"He ___ never flown on a plane.","o":["has","have","is","did"],"why":"{flown} là V3, {He} → **has never + V3**."},
+{"q":"It's the best cake I have ever ___.","o":["eaten","ate","eat","eating"],"why":"{have ever + V3}: {eat → ate → **eaten**}."}
+]}

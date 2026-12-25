@@ -1,0 +1,22 @@
+{"title":"Hiện tại đơn","questions":[
+{"q":"My mum ___ breakfast at 6 o'clock every morning.","o":["makes","make","is make","making"],"why":"Có {every morning} → thói quen → hiện tại đơn. {My mum} là một người (she) nên động từ thêm **s**."},
+{"q":"The sun ___ in the east.","o":["rises","rise","is rise","rising"],"why":"Sự thật hiển nhiên thì dùng hiện tại đơn. {The sun} = it → thêm **s**. Mặt trời không đổi lịch đâu!"},
+{"q":"I ___ coffee. It tastes too bitter for me.","o":["don't like","doesn't like","am not like","not like"],"why":"Chủ ngữ {I} dùng **don't + động từ nguyên mẫu**. {like} là động từ chỉ cảm xúc, không cần {am}."},
+{"q":"___ your brother play football after school?","o":["Does","Do","Is","Are"],"why":"{your brother} = he → câu hỏi dùng **Does**. Sau đó động từ giữ nguyên {play}."},
+{"q":"She doesn't ___ TV on school nights.","o":["watch","watches","watching","watched"],"why":"Đã có {doesn't} gánh chữ **es** rồi, động từ trở về nguyên mẫu: {watch}."},
+{"q":"Nam often ___ his homework before dinner.","o":["does","do","is do","doing"],"why":"{often} = thói quen. {Nam} = he, nên {do} → **does**."},
+{"q":"We ___ in a small house near the river.","o":["live","lives","are live","living"],"why":"{We} là số nhiều → động từ để nguyên. Đừng ghép {are} với động từ nguyên mẫu nha."},
+{"q":"Water ___ at 100 degrees Celsius.","o":["boils","boil","is boil","boiling"],"why":"Sự thật khoa học (ở áp suất thường) → hiện tại đơn. {Water} không đếm được = it → thêm **s**."},
+{"q":"My parents ___ the housework together.","o":["share","shares","is sharing","sharing"],"why":"{My parents} = they → động từ nguyên mẫu. {shares} chỉ dành cho he / she / it."},
+{"q":"He ___ English and Maths on Mondays.","o":["studies","studys","study","is study"],"why":"{on Mondays} = lịch lặp lại. {study}: phụ âm + **y** → đổi **y** thành **ies**."},
+{"q":"How often ___ you clean your room?","o":["do","does","are","is"],"why":"{How often} hỏi tần suất → hiện tại đơn. Chủ ngữ {you} đi với **do**."},
+{"q":"My cat never ___ a bath without a fight.","o":["takes","take","is take","taking"],"why":"{never} là trạng từ tần suất → hiện tại đơn. {My cat} = it → **takes**."},
+{"q":"The film ___ at 8 p.m. tonight. Don't be late!","o":["starts","start","starting","is start"],"why":"Lịch chiếu, giờ tàu xe cố định → hiện tại đơn, dù nói về tương lai."},
+{"q":"I ___ your answer. Please explain it again.","o":["don't understand","am not understanding","doesn't understand","not understand"],"why":"{understand} là động từ chỉ trạng thái, gần như không dùng {-ing}. Với {I} dùng **don't**."},
+{"q":"Lan is very tidy. She always ___ her bed.","o":["makes","make","made of","is make"],"why":"{always} + tính cách → thói quen → hiện tại đơn. {She} → **makes**."},
+{"q":"___ Mai and Hoa go to the same school?","o":["Do","Does","Are","Is"],"why":"Hai người = they → **Do**. Có động từ {go} rồi nên không dùng {Are}."},
+{"q":"A good student ___ questions in class.","o":["asks","ask","asking","are asking"],"why":"{A good student} = một người → **asks**."},
+{"q":"They ___ meat. They are vegetarians.","o":["don't eat","doesn't eat","aren't eat","not eat"],"why":"{They} → **don't + V**. Ăn chay là thói quen lâu dài."},
+{"q":"My father usually ___ to work by motorbike.","o":["goes","go","is go","going"],"why":"{usually} → thói quen. {go} thêm **es** thành {goes}."},
+{"q":"What time ___ the shop close?","o":["does","do","is","are"],"why":"{the shop} = it, hỏi giờ cố định → **does** + {close}."}
+]}

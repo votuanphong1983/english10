@@ -1,0 +1,39 @@
+{"image":"future.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Cuối tuần cậu làm gì?"],
+["bo","Tớ mua vé rồi nhé: {I am going to watch a concert.}"],
+["ti","Ôi, điện thoại reo! {I am going to answer it!}"],
+["bo","Reo bất ngờ, cậu **vừa mới quyết định** nghe thì phải là {I will answer it!} Trừ khi cậu biết trước là nó sẽ reo nha."]
+]},
+{"type":"map","rows":[
+["sẽ (vừa nảy ra)","{will + V}","Quyết định ngay lúc nói, hứa, đề nghị giúp."],
+["sẽ (đoán theo ý mình)","{I think it will…}","Dự đoán theo suy nghĩ."],
+["định, tính","{be going to + V}","Kế hoạch có sẵn từ trước."],
+["sắp… tới nơi","{be going to + V}","Dự đoán có bằng chứng trước mắt."]
+]},
+{"type":"timeline","kind":"future","caption":"Cả hai đều ở **bên phải** vạch bây giờ. Khác ở chỗ: tính từ trước hay vừa nảy ra."},
+{"type":"formula","rows":[
+{"label":"will","parts":[["S","s"],["will / won't","a"],["V nguyên mẫu","v"]],"ex":"I **will help** you. I **won't tell** anyone."},
+{"label":"be going to","parts":[["S","s"],["am / is / are","a"],["going to","t"],["V nguyên mẫu","v"]],"ex":"We **are going to plant** trees."},
+{"label":"Câu hỏi","parts":[["Will / Am-Is-Are","a"],["S","s"],["(going to) + V","v"]],"ex":"**Will** you come? **Are** you **going to** come?"}
+]},
+{"type":"examples","items":[
+["I'm hungry. I **will make** some noodles.","Đói quá. Tớ đi nấu mì đây."],
+["We **are going to visit** Da Nang this summer.","Hè này nhà tớ định đi Đà Nẵng."],
+["Look at those clouds! It **is going to rain**.","Nhìn mây kìa! Sắp mưa rồi."],
+["I think our team **will win**.","Tớ nghĩ đội mình sẽ thắng."],
+["Don't worry. I **won't forget**.","Đừng lo. Tớ không quên đâu."]
+]},
+{"type":"mistakes","items":[
+["I will to call you.","I will call you.","Sau {will} không có {to}."],
+["She going to study abroad.","She is going to study abroad.","{going to} cần {to be} đi kèm."],
+["If it will rain, we will stay home.","If it rains, we will stay home.","Mệnh đề {if} không dùng {will} (ở câu điều kiện loại 1)."]
+]},
+{"type":"tip","title":"Mẹo của Bơ 💡","body":["Tự hỏi: **mình tính chuyện này từ trước chưa?** Rồi → {be going to}. Chưa, giờ mới nghĩ ra → {will}."]},
+{"type":"quiz","questions":[
+{"q":"A: I'm thirsty. B: I ___ you some water.","o":["will get","get","am get"],"why":"Nghĩ ra ngay lúc đó → {will}."},
+{"q":"They ___ build a playground here. Look at the bricks!","o":["are going to","will to","going to"],"why":"Có gạch đá trước mắt → {are going to}."},
+{"q":"I promise I ___ be late again.","o":["won't","am not","don't will"],"why":"Lời hứa → {won't}."}
+]},
+{"type":"summary","lines":["**will + V**: quyết định tức thì, lời hứa, đề nghị, dự đoán theo ý kiến.","**be going to + V**: kế hoạch có sẵn, dự đoán có bằng chứng.","Sau cả hai luôn là **động từ nguyên mẫu**."]}
+]}

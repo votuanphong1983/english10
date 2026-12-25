@@ -1,0 +1,41 @@
+{"image":"present-simple.jpg","blocks":[
+{"type":"story","title":"Chuyện là thế này…","lines":[
+["ti","Bơ ơi, sáng nào tớ cũng ngủ nướng. Câu này nói tiếng Anh sao?"],
+["bo","Chuyện **ngày nào cũng vậy** thì dùng **hiện tại đơn**. Cậu nói: {I get up late every morning.}"],
+["ti","Dễ ợt! Thế mẹ tớ ngày nào cũng gọi tớ dậy là {My mum call me}?"],
+["bo","Trượt rồi! {My mum} là một người, nên phải là {My mum calls me}. Cái đuôi {s} bé xíu mà quyền lực lắm đó."]
+]},
+{"type":"map","title":"Tiếng Việt ↔ tiếng Anh","rows":[
+["ngày nào cũng…","{every day}, {always}, {usually}","Thói quen lặp đi lặp lại."],
+["vốn dĩ là vậy","{The sun rises in the east.}","Sự thật, quy luật tự nhiên."],
+["thích, ghét, biết, hiểu","{like}, {hate}, {know}, {understand}","Cảm xúc, suy nghĩ: không thêm {-ing}."],
+["theo lịch","{The bus leaves at 7.}","Lịch tàu xe, giờ học, giờ chiếu phim."]
+]},
+{"type":"timeline","kind":"present-simple","caption":"Mỗi chấm là một lần. Lặp lại **hôm qua, hôm nay, ngày mai** → hiện tại đơn."},
+{"type":"formula","rows":[
+{"label":"Khẳng định","parts":[["I / You / We / They","s"],["V","v"]],"ex":"I **walk** to school."},
+{"label":"Khẳng định: he, she, it","parts":[["He / She / It","s"],["V + s/es","v"]],"ex":"She **walks** to school."},
+{"label":"Phủ định","parts":[["S","s"],["don't / doesn't","a"],["V nguyên mẫu","v"]],"ex":"He **doesn't walk** to school."},
+{"label":"Câu hỏi","parts":[["Do / Does","a"],["S","s"],["V nguyên mẫu","v"]],"ex":"**Does** he **walk** to school?"},
+{"label":"Với to be","parts":[["S","s"],["am / is / are","a"],["danh từ / tính từ","o"]],"ex":"I **am** a student. They **are** funny."}
+],"note":"Thêm {es} khi động từ tận cùng là {o, s, sh, ch, x, z}: {go → goes}, {watch → watches}. Phụ âm + {y} thì đổi thành {ies}: {study → studies}."},
+{"type":"examples","items":[
+["I **have** breakfast at half past six.","Tớ ăn sáng lúc 6 giờ 30."],
+["My dad **washes** the dishes after dinner.","Bố tớ rửa bát sau bữa tối."],
+["We **don't go** to school on Sundays.","Chủ nhật bọn tớ không đi học."],
+["**Do** you **play** any instrument?","Cậu có chơi nhạc cụ nào không?"],
+["Water **boils** at 100 degrees Celsius.","Nước sôi ở 100 độ C."]
+]},
+{"type":"mistakes","items":[
+["She go to school by bus.","She goes to school by bus.","{She} thì động từ phải thêm {es}."],
+["He doesn't likes fish.","He doesn't like fish.","{doesn't} đã giữ chữ {s} rồi, đừng cho thêm lần nữa."],
+["I am agree with you.","I agree with you.","{agree} là động từ, không cần {am}."]
+]},
+{"type":"tip","title":"Câu thần chú của Bơ 💡","body":["**He, she, it: động từ xin thêm ét** (s / es). Đọc ba lần là nhớ cả đời."]},
+{"type":"quiz","questions":[
+{"q":"My sister ___ milk every night.","o":["drinks","drink","drinking"],"why":"{My sister} = she → thêm {s}."},
+{"q":"They ___ near the school.","o":["don't live","doesn't live","aren't live"],"why":"{They} đi với {don't + V}."},
+{"q":"___ Tom like music?","o":["Does","Do","Is"],"why":"{Tom} = he → {Does}."}
+]},
+{"type":"summary","lines":["Dùng cho **thói quen, sự thật, lịch trình**.","{I/you/we/they + V}; {he/she/it + V-s/es}.","Phủ định, câu hỏi: mượn **do / does**, động từ trở về nguyên mẫu.","Dấu hiệu: {always, usually, often, sometimes, never, every…}"]}
+]}

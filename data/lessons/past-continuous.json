@@ -1,0 +1,39 @@
+{"image":"past-continuous.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Tối qua tớ đang ngủ ngon thì điện thoại réo!"],
+["bo","Chuyện này có hai nhân vật: việc **dài** là ngủ, việc **ngắn chen ngang** là chuông reo."],
+["ti","Vậy nói sao?"],
+["bo","{I was sleeping when the phone rang.} Việc dài dùng {was sleeping}, việc chen ngang dùng {rang}."]
+]},
+{"type":"map","rows":[
+["lúc đó đang…","{was / were + V-ing}","Đang dở tại một thời điểm quá khứ."],
+["đang… thì…","{when}","Việc ngắn chen ngang: quá khứ đơn."],
+["trong khi","{while}","Hai việc dài chạy song song."],
+["giờ này hôm qua","{at this time yesterday}",""]
+]},
+{"type":"timeline","kind":"past-continuous","caption":"Thanh dài là việc **đang dở**, tia sét là việc **chen ngang**."},
+{"type":"formula","rows":[
+{"label":"Khẳng định","parts":[["S","s"],["was / were","a"],["V-ing","v"]],"ex":"I **was studying** at 9 p.m."},
+{"label":"Phủ định","parts":[["S","s"],["wasn't / weren't","a"],["V-ing","v"]],"ex":"They **weren't listening**."},
+{"label":"Câu hỏi","parts":[["Was / Were","a"],["S","s"],["V-ing","v"]],"ex":"What **were** you **doing**?"},
+{"label":"Chen ngang","parts":[["S + was/were + V-ing","o"],["when + S + V2","t"]],"ex":"I **was walking** home when it **started** to rain."}
+]},
+{"type":"examples","items":[
+["At 7 p.m. yesterday, we **were having** dinner.","7 giờ tối qua bọn tớ đang ăn tối."],
+["She **was reading** when the lights went out.","Bạn ấy đang đọc sách thì mất điện."],
+["While Dad **was cooking**, Mum **was watering** the plants.","Bố nấu cơm còn mẹ tưới cây."],
+["What **were** you **doing** at nine last night?","9 giờ tối qua cậu đang làm gì?"]
+]},
+{"type":"mistakes","items":[
+["I was sleep when you called.","I was sleeping when you called.","Có {was} thì động từ thêm {-ing}."],
+["When the phone was ringing, I slept.","When the phone rang, I was sleeping.","Việc dài: tiếp diễn. Việc chen ngang: đơn."],
+["They was playing.","They were playing.","{They} đi với {were}."]
+]},
+{"type":"tip","title":"Mẹo của Bơ 💡","body":["Hỏi thử: việc nào **kéo dài**, việc nào **bụp một cái**? Kéo dài → {was/were + V-ing}. Bụp → {V2}."]},
+{"type":"quiz","questions":[
+{"q":"I ___ TV when Mum came home.","o":["was watching","watch","were watching"],"why":"Đang xem (dài) thì mẹ về → {was watching}. Toang!"},
+{"q":"While they ___, it was raining.","o":["were walking","walk","was walking"],"why":"{They} + {were walking}."},
+{"q":"She was cooking when the doorbell ___.","o":["rang","ring","was ring"],"why":"Chuông reo chen ngang → {rang}."}
+]},
+{"type":"summary","lines":["Công thức: **was / were + V-ing**.","Việc **đang dở** tại một lúc trong quá khứ.","{when} + việc ngắn (V2); {while} + việc dài (V-ing)."]}
+]}

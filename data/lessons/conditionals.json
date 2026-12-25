@@ -1,0 +1,36 @@
+{"image":"conditionals.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Nếu mai trời mưa thì tớ được nghỉ đá bóng!"],
+["bo","Chuyện **có thể xảy ra** thì dùng loại 1: {If it rains tomorrow, I will stay at home.}"],
+["ti","Còn nếu tớ có một triệu đô thì tớ mua cả sân bóng!"],
+["bo","Ừ, **mơ đẹp** thì dùng loại 2: {If I had a million dollars, I would buy a stadium.} Đẩy lùi một thì cho nó xa thực tế."]
+]},
+{"type":"map","rows":[
+["nếu… thì… (có thể thật)","{If + V(hiện tại), will + V}","Loại 1."],
+["giá mà… thì… (tưởng tượng)","{If + V(quá khứ), would + V}","Loại 2: nói chuyện không có thật ở hiện tại."],
+["trừ khi","{unless} = {if … not}",""]
+]},
+{"type":"timeline","kind":"conditional","caption":"Loại 1 đi trên đường **thật**, loại 2 bay trên đám mây **tưởng tượng**."},
+{"type":"formula","rows":[
+{"label":"Loại 1","sep":",","parts":[["If + S + V (hiện tại)","o"],["S + will + V","v"]],"ex":"If you **study**, you **will pass**."},
+{"label":"Loại 2","sep":",","parts":[["If + S + V2 / were","t"],["S + would + V","v"]],"ex":"If I **were** a bird, I **would fly**."}
+],"note":"Loại 2 với {to be}, sách dạy dùng {were} cho mọi chủ ngữ. Mệnh đề {if} đứng trước thì có dấu phẩy."},
+{"type":"examples","items":[
+["If you **eat** too much candy, you **will have** toothache.","Ăn nhiều kẹo là sâu răng."],
+["I **will lend** you my book if you **want**.","Cậu muốn thì tớ cho mượn sách."],
+["If I **were** you, I **would apologise**.","Nếu tớ là cậu, tớ sẽ xin lỗi."],
+["If we **had** more time, we **would visit** the museum.","Nếu có thêm thời gian thì bọn mình đã đi bảo tàng."]
+]},
+{"type":"mistakes","items":[
+["If it will rain, I will stay home.","If it rains, I will stay home.","Không để {will} trong mệnh đề {if}."],
+["If I have wings, I would fly.","If I had wings, I would fly.","Vế kia là {would} → vế {if} dùng quá khứ."],
+["Unless you don't hurry, you will be late.","Unless you hurry, you will be late.","{unless} đã mang sẵn nghĩa 'không'."]
+]},
+{"type":"tip","title":"Mẹo của Bơ 💡","body":["Loại 1: **hiện tại – will**. Loại 2: **quá khứ – would**. Cứ lùi một bậc là sang giấc mơ."]},
+{"type":"quiz","questions":[
+{"q":"If I find your pen, I ___ you.","o":["will tell","would tell","told"],"why":"{find} hiện tại → loại 1."},
+{"q":"If she ___ taller, she would join the basketball team.","o":["were","is","will be"],"why":"{would join} → loại 2 → {were}."},
+{"q":"If he ___ now, he will catch the bus.","o":["leaves","will leave","would leave"],"why":"Mệnh đề {if} loại 1: hiện tại đơn."}
+]},
+{"type":"summary","lines":["**Loại 1** (có thể thật): {If + hiện tại, will + V}.","**Loại 2** (tưởng tượng): {If + V2/were, would + V}.","{unless = if … not}."]}
+]}

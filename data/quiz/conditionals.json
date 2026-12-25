@@ -1,0 +1,14 @@
+{"title":"Câu điều kiện loại 1 & 2","questions":[
+{"q":"If it rains tomorrow, we ___ at home.","o":["will stay","would stay","stayed","staying"],"why":"Mưa **có thể xảy ra** → loại 1: {If + hiện tại, **will** + V}."},
+{"q":"If I ___ a million dollars, I would travel around the world.","o":["had","have","will have","am having"],"why":"Chuyện tưởng tượng → loại 2: {If + **quá khứ đơn**, would + V}."},
+{"q":"If you study hard, you ___ the exam.","o":["will pass","would passed","passed","passing"],"why":"Khả năng thật → loại 1: **will pass**."},
+{"q":"If I ___ you, I would say sorry to her.","o":["were","am","will be","be"],"why":"Câu khuyên kinh điển: **If I were you** (tớ đâu phải cậu → không có thật)."},
+{"q":"If she ___ late, the teacher will be angry.","o":["comes","will come","would come","coming"],"why":"Mệnh đề **If** loại 1 dùng hiện tại đơn, **không dùng will**."},
+{"q":"I ___ you if I knew her number.","o":["would call","will call","called","call"],"why":"{knew} (quá khứ) báo hiệu loại 2 → **would + V**."},
+{"q":"If we don't protect the forests, many animals ___ their homes.","o":["will lose","would lost","lost","losing"],"why":"{don't protect} (hiện tại) → loại 1 → **will lose**."},
+{"q":"If I could fly, I ___ to school every day.","o":["would fly","will fly","flew","flying"],"why":"Người thì không biết bay → loại 2 → **would fly**."},
+{"q":"Unless you ___ now, you will be late.","o":["leave","don't leave","will leave","left"],"why":"**Unless = If … not**. Đã mang nghĩa phủ định rồi nên động từ để khẳng định."},
+{"q":"What would you do if you ___ invisible?","o":["were","are","will be","being"],"why":"Tàng hình là chuyện tưởng tượng → loại 2 → **were**."},
+{"q":"If he ___ more exercise, he would be healthier.","o":["did","does","will do","done"],"why":"Vế kia có {would be} → vế If dùng quá khứ đơn: **did**."},
+{"q":"You will get wet if you ___ an umbrella.","o":["don't take","won't take","didn't took","not take"],"why":"Loại 1, vế If dùng hiện tại đơn phủ định: **don't take**."}
+]}

@@ -1,0 +1,14 @@
+{"title":"Câu bị động","questions":[
+{"q":"English ___ in many countries.","o":["is spoken","speaks","is speak","is speaking"],"why":"Tiếng Anh không tự nói được, nó **được nói** → {be + V3}: **is spoken**."},
+{"q":"This house ___ in 1990.","o":["was built","built","is built","was build"],"why":"Nhà được xây + mốc quá khứ → **was + V3**."},
+{"q":"The rooms ___ every day.","o":["are cleaned","clean","is cleaned","are clean by"],"why":"{The rooms} số nhiều, được dọn thường xuyên → **are cleaned**."},
+{"q":"A new school ___ next year.","o":["will be built","will build","will be build","is building by"],"why":"Bị động tương lai: **will be + V3**."},
+{"q":"My bike ___ yesterday!","o":["was stolen","stole","was stole","is stolen"],"why":"Xe **bị** lấy mất hôm qua → **was stolen** (V3 của {steal})."},
+{"q":"Choose the passive: \"Mum cooks dinner.\"","o":["Dinner is cooked by Mum.","Dinner was cooked by Mum.","Dinner is cooking by Mum.","Dinner cooks by Mum."],"why":"Câu gốc hiện tại đơn → **is cooked**. Tân ngữ {dinner} nhảy lên làm chủ ngữ."},
+{"q":"Plastic bags should not ___ into the river.","o":["be thrown","throw","be threw","thrown"],"why":"Bị động với động từ khuyết thiếu: **should not be + V3**."},
+{"q":"This song ___ by a young singer in 2020.","o":["was written","wrote","was wrote","has written"],"why":"Bài hát được viết → **was written**. {wrote} là V2, không dùng sau {was}."},
+{"q":"Homework must ___ before Friday.","o":["be done","do","be did","done"],"why":"**must be + V3**: {do → did → done}."},
+{"q":"Thousands of trees ___ every year.","o":["are cut down","cut down","are cutting down","is cut down"],"why":"Cây **bị** chặt, số nhiều → **are cut down**."},
+{"q":"Choose the passive: \"They will open a library.\"","o":["A library will be opened.","A library will opened.","A library will be open by.","A library is opened."],"why":"Giữ thì tương lai: **will be + V3**. {by them} có thể bỏ."},
+{"q":"The window ___ by the boys yesterday.","o":["was broken","broke","was broke","is broken"],"why":"Cửa sổ bị làm vỡ → **was broken**. Mấy bạn nam chạy đâu rồi?"}
+]}

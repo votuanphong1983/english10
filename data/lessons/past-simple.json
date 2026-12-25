@@ -1,0 +1,41 @@
+{"image":"past-simple.jpg","blocks":[
+{"type":"story","lines":[
+["bo","Tí, hôm qua cậu ăn gì mà sáng nay bụng réo dữ vậy?"],
+["ti","{Yesterday I eat three bowls of rice.}"],
+["bo","Ăn **xong từ hôm qua** rồi thì động từ cũng phải lùi về quá khứ: {I ate three bowls of rice.}"],
+["ti","{Ate}? Sao không phải {eated}?"],
+["bo","Vì {eat} là động từ **bất quy tắc**, nó không thích đội mũ {-ed}. Phải thuộc mặt nó thôi!"]
+]},
+{"type":"map","rows":[
+["đã… (xong rồi)","{V2 / V-ed}","Việc bắt đầu và kết thúc trong quá khứ."],
+["hôm qua, tuần trước","{yesterday}, {last week}","Có mốc thời gian đã qua."],
+["cách đây…","{two days ago}",""],
+["hồi đó","{when I was a child}, {in 2015}",""]
+]},
+{"type":"timeline","kind":"past-simple","caption":"Một chấm nằm **hẳn bên trái** vạch bây giờ: chuyện đã đóng hồ sơ."},
+{"type":"formula","rows":[
+{"label":"Khẳng định","parts":[["S","s"],["V-ed / V2","v"]],"ex":"I **watched** a film."},
+{"label":"Phủ định","parts":[["S","s"],["didn't","a"],["V nguyên mẫu","v"]],"ex":"I **didn't watch** a film."},
+{"label":"Câu hỏi","parts":[["Did","a"],["S","s"],["V nguyên mẫu","v"]],"ex":"**Did** you **watch** it?"},
+{"label":"Với to be","parts":[["S","s"],["was / were","a"],["danh từ / tính từ","o"]],"ex":"I **was** tired. They **were** happy."}
+],"note":"Bất quy tắc hay gặp: {go → went}, {eat → ate}, {see → saw}, {have → had}, {buy → bought}, {take → took}, {give → gave}, {come → came}."},
+{"type":"examples","items":[
+["I **got** up late this morning.","Sáng nay tớ dậy muộn."],
+["We **visited** our grandparents last Sunday.","Chủ nhật trước bọn tớ về thăm ông bà."],
+["She **didn't answer** my message.","Bạn ấy không trả lời tin nhắn của tớ."],
+["**Did** you **finish** your homework?","Cậu làm xong bài chưa?"],
+["The film **was** really funny.","Bộ phim buồn cười thật."]
+]},
+{"type":"mistakes","items":[
+["I didn't went to school.","I didn't go to school.","Sau {didn't} là nguyên mẫu."],
+["Did you saw him?","Did you see him?","{Did} đã là quá khứ rồi."],
+["He buyed a new phone.","He bought a new phone.","{buy} bất quy tắc: {bought}."]
+]},
+{"type":"tip","title":"Mẹo đọc đuôi -ed 💡","body":["Đuôi {-ed} đọc là /ɪd/ sau âm /t/, /d/ ({wanted, needed}); đọc /t/ sau âm vô thanh như /p, k, f, s, ʃ, tʃ/ ({stopped, watched}); còn lại đọc /d/ ({played, called})."]},
+{"type":"quiz","questions":[
+{"q":"We ___ to the zoo last week.","o":["went","go","gone"],"why":"{last week} → {go → went}."},
+{"q":"She didn't ___ the door.","o":["open","opened","opens"],"why":"Sau {didn't} là nguyên mẫu."},
+{"q":"___ you at the party yesterday?","o":["Were","Was","Did"],"why":"{you} + {to be} quá khứ → {Were}."}
+]},
+{"type":"summary","lines":["Chuyện **đã xong**, biết khi nào → quá khứ đơn.","Khẳng định: **V-ed / V2**.","Phủ định, câu hỏi: **didn't / Did + nguyên mẫu**.","{to be}: **was** (I, he, she, it), **were** (you, we, they)."]}
+]}

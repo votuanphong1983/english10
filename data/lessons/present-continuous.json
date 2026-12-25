@@ -1,0 +1,39 @@
+{"image":"present-continuous.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Alo Bơ, tớ học bài nè!"],
+["bo","Thật không đấy? Tớ nghe tiếng game mà. Muốn nói **đang** làm gì thì dùng: {I am playing games.}"],
+["ti","Ơ… tớ định nói {I study every day}."],
+["bo","Câu đó là **ngày nào cũng** học. Còn ngay lúc này cậu đang chơi: {You are playing games now!} Bị bắt quả tang rồi nhé!"]
+]},
+{"type":"map","rows":[
+["đang","{am / is / are + V-ing}","Việc diễn ra ngay lúc nói."],
+["dạo này đang","{These days I am learning to cook.}","Việc tạm thời, không nhất thiết đúng giây này."],
+["ngày càng","{It is getting hotter.}","Sự thay đổi đang diễn ra."],
+["sắp hẹn rồi","{I am meeting Lan tonight.}","Cuộc hẹn đã sắp xếp."]
+]},
+{"type":"timeline","kind":"present-continuous","caption":"Việc đang **chạy dở** đúng lúc mình nói: chưa xong đâu."},
+{"type":"formula","rows":[
+{"label":"Khẳng định","parts":[["S","s"],["am / is / are","a"],["V-ing","v"]],"ex":"She **is reading** a comic."},
+{"label":"Phủ định","parts":[["S","s"],["am / is / are","a"],["not","t"],["V-ing","v"]],"ex":"I **am not sleeping**!"},
+{"label":"Câu hỏi","parts":[["Am / Is / Are","a"],["S","s"],["V-ing","v"]],"ex":"**Are** you **listening**?"}
+],"note":"Đuôi {-ing}: bỏ {e} câm ({make → making}); gấp đôi phụ âm cuối ({run → running}); đổi {ie → y} ({lie → lying})."},
+{"type":"examples","items":[
+["Look! The cat **is sleeping** on my books.","Nhìn kìa! Con mèo đang ngủ trên sách tớ."],
+["I **am doing** my homework now.","Tớ đang làm bài tập."],
+["They **aren't listening** to the teacher.","Họ đang không nghe thầy cô giảng."],
+["What **are** you **doing**?","Cậu đang làm gì đấy?"],
+["My mum **is learning** to drive this month.","Tháng này mẹ tớ đang học lái xe."]
+]},
+{"type":"mistakes","items":[
+["I studying now.","I am studying now.","Quên {am} là câu bị cụt chân."],
+["I am knowing the answer.","I know the answer.","{know, like, want, need, understand} thường không dùng {-ing}."],
+["He is write a letter.","He is writing a letter.","Đã có {is} thì động từ phải có {-ing}."]
+]},
+{"type":"tip","title":"Mẹo của Bơ 💡","body":["Thấy {Look!}, {Listen!}, {Be quiet!}, {now}, {at the moment} → nghĩ ngay tới **đang**."]},
+{"type":"quiz","questions":[
+{"q":"Listen! The birds ___.","o":["are singing","sing","is singing"],"why":"{Listen!} → đang hót; {birds} số nhiều → {are}."},
+{"q":"I ___ this song. Play it again!","o":["love","am loving","loves"],"why":"{love} là cảm xúc → hiện tại đơn."},
+{"q":"Dad ___ the car now.","o":["is washing","washes","washing"],"why":"{now} → {is + V-ing}."}
+]},
+{"type":"summary","lines":["Công thức: **am / is / are + V-ing**.","Dùng khi việc **đang** diễn ra hoặc đang là tạm thời.","Động từ cảm xúc, suy nghĩ thì dùng hiện tại đơn.","So nhanh: **ngày nào cũng** → đơn; **đang** → tiếp diễn."]}
+]}

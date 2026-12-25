@@ -1,0 +1,40 @@
+{"image":"present-perfect.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Bơ ơi, tớ mất chìa khoá! {I lost my key.}"],
+["bo","Nếu bây giờ cậu **vẫn đang đứng ngoài cửa**, hãy nói: {I have lost my key.}"],
+["ti","Khác gì nhau? Đằng nào cũng mất."],
+["bo","{lost} chỉ kể chuyện cũ. {have lost} nghĩa là chuyện cũ nhưng **hậu quả còn tới giờ**. Cậu vẫn chưa vào được nhà đấy thôi!"]
+]},
+{"type":"map","rows":[
+["đã… rồi","{have / has + V3}","Kết quả còn thấy bây giờ."],
+["đã từng / chưa bao giờ","{ever} / {never}","Trải nghiệm trong đời."],
+["vừa mới","{just}",""],
+["chưa","{not … yet}","{yet} đứng cuối câu."],
+["được bao lâu rồi","{for} + khoảng thời gian, {since} + mốc","{for two years}, {since 2020}."]
+]},
+{"type":"timeline","kind":"present-perfect","caption":"Bắt đầu trong quá khứ, **dây còn nối tới bây giờ**."},
+{"type":"formula","rows":[
+{"label":"Khẳng định","parts":[["S","s"],["have / has","a"],["V3","v"]],"ex":"She **has finished** her project."},
+{"label":"Phủ định","parts":[["S","s"],["haven't / hasn't","a"],["V3","v"]],"ex":"I **haven't eaten** yet."},
+{"label":"Câu hỏi","parts":[["Have / Has","a"],["S","s"],["V3","v"]],"ex":"**Have** you **ever been** to Hue?"}
+],"note":"V3 của động từ có quy tắc là {V-ed}. Bất quy tắc: {go → gone}, {see → seen}, {eat → eaten}, {write → written}, {be → been}, {do → done}."},
+{"type":"examples","items":[
+["I **have lived** here for ten years.","Tớ sống ở đây mười năm rồi."],
+["We **have known** each other since grade 6.","Bọn tớ quen nhau từ lớp 6."],
+["**Have** you **ever eaten** durian?","Cậu đã bao giờ ăn sầu riêng chưa?"],
+["He **hasn't done** his homework yet.","Bạn ấy vẫn chưa làm bài."],
+["My mum **has just cooked** something delicious.","Mẹ tớ vừa nấu món gì ngon lắm."]
+]},
+{"type":"mistakes","items":[
+["I have seen him yesterday.","I saw him yesterday.","Có mốc đã qua ({yesterday, last…, ago, in 2010}) thì dùng quá khứ đơn."],
+["I have learned English since five years.","I have learned English for five years.","Khoảng thời gian dùng {for}."],
+["She have finished.","She has finished.","{she} đi với {has}."]
+]},
+{"type":"tip","title":"Hai anh em since và for 💡","body":["{since} + **lúc bắt đầu** ({since Monday}). {for} + **độ dài** ({for three days}). Nhớ: **for** là 'được bao lâu', **since** là 'từ khi nào'."]},
+{"type":"quiz","questions":[
+{"q":"He has worked there ___ 2019.","o":["since","for","ago"],"why":"2019 là mốc → {since}."},
+{"q":"We ___ that film last night.","o":["saw","have seen","seen"],"why":"{last night} → quá khứ đơn."},
+{"q":"I have never ___ a real elephant.","o":["seen","saw","see"],"why":"Sau {have never} là V3: {seen}."}
+]},
+{"type":"summary","lines":["Công thức: **have / has + V3**.","Chuyện quá khứ **còn dính tới bây giờ**, hoặc trải nghiệm.","Từ khoá: {ever, never, just, already, yet, for, since, so far}.","Có **khi nào** cụ thể đã qua → dùng **quá khứ đơn**."]}
+]}

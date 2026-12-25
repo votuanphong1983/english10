@@ -1,0 +1,22 @@
+{"title":"Quá khứ đơn","questions":[
+{"q":"Yesterday I ___ three bowls of rice.","o":["ate","eat","eaten","was eat"],"why":"{Yesterday} = chuyện xong rồi → quá khứ đơn. {eat} bất quy tắc: **eat → ate**."},
+{"q":"She ___ to Da Lat last summer.","o":["went","goes","gone","going"],"why":"{last summer} → quá khứ. **go → went**. {gone} phải đi kèm {have/has}."},
+{"q":"We ___ a great film last night.","o":["watched","watch","watching","were watch"],"why":"{last night} → thêm **ed**: {watched}."},
+{"q":"He didn't ___ his homework yesterday.","o":["do","did","done","does"],"why":"{didn't} đã mang dấu quá khứ rồi → động từ về **nguyên mẫu**."},
+{"q":"___ you see Lan at school yesterday?","o":["Did","Do","Were","Have"],"why":"Câu hỏi quá khứ với động từ thường ({see}) → **Did + S + V**."},
+{"q":"I ___ at home last Sunday. I was bored.","o":["was","were","did","am"],"why":"{I} đi với **was**. Sau chỗ trống không có động từ thường nên dùng {to be}."},
+{"q":"They ___ very tired after the match yesterday.","o":["were","was","did","are"],"why":"{They} → **were**. {tired} là tính từ nên cần {to be}."},
+{"q":"My brother ___ his keys two days ago.","o":["lost","loses","losed","was lose"],"why":"{two days ago} → quá khứ. **lose → lost**, không có {losed} đâu."},
+{"q":"Choose the correct past form: She ___ for her test all night.","o":["studied","studyed","studed","studdied"],"why":"{study}: phụ âm + **y** → đổi thành **ied**."},
+{"q":"The bus ___ at the corner and two students got on.","o":["stopped","stoped","stopt","stopping"],"why":"{stop}: một nguyên âm + một phụ âm → gấp đôi **p**: {stopped}. Vế sau {got on} cũng là quá khứ."},
+{"q":"When ___ your family move to this town?","o":["did","was","do","have"],"why":"Hỏi {When} về một mốc đã qua → **did** + nguyên mẫu {move}."},
+{"q":"Uncle Ho ___ Viet Nam in 1911 to find a way to save the country.","o":["left","leaves","leaved","was leave"],"why":"Năm 1911 là mốc quá khứ rõ ràng. **leave → left**."},
+{"q":"I got up late, so I ___ breakfast.","o":["didn't have","didn't had","don't had","not had"],"why":"{got} là quá khứ → vế sau cũng vậy. **didn't + nguyên mẫu**."},
+{"q":"Mai ___ me a birthday present last week.","o":["gave","gives","gived","given"],"why":"{last week} → **give → gave**. {given} phải có {has/have}."},
+{"q":"Alexander Graham Bell ___ a patent for the telephone in 1876.","o":["received","receives","receiving","has received"],"why":"Có năm cụ thể {in 1876} → quá khứ đơn, không dùng hiện tại hoàn thành."},
+{"q":"___ the test difficult? – Yes, it was!","o":["Was","Did","Were","Is"],"why":"{difficult} là tính từ → dùng {to be}. {the test} số ít, trả lời bằng {was} → **Was**."},
+{"q":"I ___ this book when I was in grade 8.","o":["read","reads","readed","have read"],"why":"{when I was in grade 8} = mốc đã qua. {read} quá khứ viết y chang, đọc là /red/."},
+{"q":"He opened the door, ___ on the light and sat down.","o":["turned","turns","turning","turn"],"why":"Chuỗi hành động nối tiếp trong quá khứ → tất cả đều quá khứ đơn."},
+{"q":"We ___ any fish at the lake last weekend.","o":["didn't catch","didn't caught","don't caught","weren't catch"],"why":"**didn't + nguyên mẫu**: {catch}. Câu cá về tay không, buồn ghê."},
+{"q":"She ___ a new bike last month.","o":["bought","buyed","buys","has bought"],"why":"{last month} → quá khứ đơn. **buy → bought**. Không dùng {has bought} với mốc đã qua."}
+]}

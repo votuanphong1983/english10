@@ -1,0 +1,38 @@
+{"image":"passive.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Bơ ơi! Ai ăn mất bánh của tớ?"],
+["bo","Không biết ai ăn, chỉ biết bánh **bị ăn**: {Your cake was eaten!}"],
+["ti","Sao mép cậu dính kem?"],
+["bo","Ờm… câu bị động hay ở chỗ đó đấy: **không cần nói ai làm**. Meo!"]
+]},
+{"type":"map","rows":[
+["được…","{be + V3}","Việc tốt: {I was given a present.}"],
+["bị…","{be + V3}","Việc xui: {My bike was stolen.}"],
+["bởi…","{by}","Chỉ thêm khi cần biết ai làm."]
+]},
+{"type":"timeline","kind":"passive","caption":"**Tân ngữ nhảy lên đầu**, động từ đổi thành {be + V3}."},
+{"type":"formula","rows":[
+{"label":"Hiện tại đơn","parts":[["S","s"],["am / is / are","a"],["V3","v"]],"ex":"Rice **is grown** in Viet Nam."},
+{"label":"Quá khứ đơn","parts":[["S","s"],["was / were","a"],["V3","v"]],"ex":"The school **was built** in 1998."},
+{"label":"Tương lai","parts":[["S","s"],["will be","a"],["V3","v"]],"ex":"The results **will be announced** tomorrow."},
+{"label":"Với can, must, should…","parts":[["S","s"],["modal + be","a"],["V3","v"]],"ex":"Trees **should be protected**."}
+],"note":"Thì của câu nằm ở động từ {be}; động từ chính luôn là V3."},
+{"type":"examples","items":[
+["English **is taught** in most schools.","Tiếng Anh được dạy ở hầu hết các trường."],
+["My phone **was found** in the fridge.","Điện thoại tớ được tìm thấy trong tủ lạnh."],
+["The classroom **is cleaned** every afternoon.","Lớp học được dọn mỗi chiều."],
+["This problem **can be solved**.","Bài này giải được."]
+]},
+{"type":"mistakes","items":[
+["The cake was ate.","The cake was eaten.","Sau {be} phải là V3, không phải V2."],
+["The house built in 2000.","The house was built in 2000.","Thiếu {was} là thành 'ngôi nhà tự xây'."],
+["It was happened yesterday.","It happened yesterday.","{happen} không có tân ngữ nên không có bị động."]
+]},
+{"type":"tip","title":"3 bước đổi sang bị động 💡","body":["1) Lấy **tân ngữ** đưa lên đầu. 2) Chia {be} theo **đúng thì** câu gốc và chủ ngữ mới. 3) Đổi động từ chính sang **V3**, thêm {by} nếu cần."]},
+{"type":"quiz","questions":[
+{"q":"The letter ___ yesterday.","o":["was sent","sent","is sent"],"why":"Thư được gửi hôm qua → {was sent}."},
+{"q":"These cars ___ in Viet Nam.","o":["are made","are make","is made"],"why":"{cars} số nhiều → {are made}."},
+{"q":"The homework must be ___ today.","o":["finished","finish","finishing"],"why":"{must be + V3}."}
+]},
+{"type":"summary","lines":["Bị động: **be + V3**.","Thì thể hiện ở {be}: {is / was / will be / must be}.","{by + người làm}: chỉ thêm khi cần."]}
+]}
