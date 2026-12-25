@@ -1,0 +1,12 @@
+{"title":"So sánh hơn và nhất","questions":[
+{"q":"My brother is ___ than me.","o":["taller","more tall","tallest","the taller of"],"why":"Ngắn → {taller than}."},
+{"q":"This exercise is ___ than the last one.","o":["more difficult","difficulter","most difficult","the difficult"],"why":"Dài → {more difficult}."},
+{"q":"Mount Everest is the ___ mountain in the world.","o":["highest","higher","most high","more high"],"why":"Có {the} và cả thế giới → so sánh nhất."},
+{"q":"Today is ___ than yesterday.","o":["hotter","hoter","more hot","hottest"],"why":"{hot} gấp đôi {t}: {hotter}."},
+{"q":"She is the ___ student in my class.","o":["most hard-working","more hard-working","hard-workinger","hard-workingest"],"why":"Dài → {the most hard-working}."},
+{"q":"My cold is ___ today. I need to see a doctor.","o":["worse","badder","worst","more bad"],"why":"{bad → worse}."},
+{"q":"Of all my friends, Minh sings the ___.","o":["best","better","goodest","most good"],"why":"So với tất cả → {the best}."},
+{"q":"Life in the city is ___ than in the countryside.","o":["busier","busyer","more busier","busiest"],"why":"{busy}: y → i + er."},
+{"q":"A bicycle is not as fast ___ a motorbike.","o":["as","than","like","to"],"why":"{as … as}."},
+{"q":"This is the ___ interesting book I have ever read.","o":["most","more","much","very"],"why":"{the most + adj + … ever}."}
+]}

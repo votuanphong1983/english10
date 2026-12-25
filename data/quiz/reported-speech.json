@@ -1,0 +1,12 @@
+{"title":"Câu tường thuật","questions":[
+{"q":"\"I like this forest.\" → She said she ___ that forest.","o":["liked","likes to","liking","has like"],"why":"Lùi thì: {like → liked}, {this → that}."},
+{"q":"\"We will plant trees.\" → They said they ___ plant trees.","o":["would","will to","would to","are"],"why":"{will → would}."},
+{"q":"\"I can swim.\" → He said he ___ swim.","o":["could","could to","can to","able"],"why":"{can → could}."},
+{"q":"\"I am reading now.\" → Lan said she was reading ___.","o":["then","now ago","that","the now"],"why":"{now → then}."},
+{"q":"\"I'll call you tomorrow.\" → He said he would call me ___.","o":["the next day","the day before","yesterday","that yesterday"],"why":"{tomorrow → the next day}."},
+{"q":"He ___ me that the river was polluted.","o":["told","said","talked","spoke"],"why":"{told + người + that}."},
+{"q":"\"Do you recycle?\" → She asked me ___ I recycled.","o":["if","that","what","do"],"why":"Câu hỏi có/không → {if}."},
+{"q":"\"Where do you live?\" → He asked me where ___.","o":["I lived","did I live","do I live","lived I"],"why":"Không đảo ngữ, lùi thì."},
+{"q":"\"Don't drop litter,\" the man said. → The man told us ___ litter.","o":["not to drop","to not dropping","don't drop","not drop"],"why":"Câu mệnh lệnh phủ định → {told + O + not to V}."},
+{"q":"\"I saw a rare bird yesterday.\" → Nam said he had seen a rare bird ___.","o":["the day before","the next day","tomorrow","the after day"],"why":"{yesterday → the day before}, {saw → had seen}."}
+]}

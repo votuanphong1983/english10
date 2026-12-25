@@ -1,0 +1,37 @@
+{"image":"comparison.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Tớ cao hơn cậu nhé: {I am more tall than you.}"],
+["bo","Từ ngắn thì gắn đuôi: {I am taller than you.} Mà khoan, **mèo** nhảy cao hơn cậu nhiều!"],
+["ti","Nhưng tớ thông minh nhất nhà: {the intelligentest}!"],
+["bo","Từ dài mà gắn đuôi là gãy lưỡi. Phải là {the most intelligent}. Với lại… còn tớ nữa mà."]
+]},
+{"type":"map","rows":[
+["…hơn","{-er than} / {more … than}","So hai thứ."],
+["…nhất","{the -est} / {the most …}","So từ ba thứ trở lên."],
+["bằng","{as … as}",""],
+["đặc biệt","{good → better → best}; {bad → worse → worst}",""]
+]},
+{"type":"formula","rows":[
+{"label":"Tính từ ngắn","parts":[["S + be","s"],["adj-er","a"],["than…","o"]],"ex":"An elephant is **bigger than** a cat."},
+{"label":"Tính từ dài","parts":[["S + be","s"],["more + adj","a"],["than…","o"]],"ex":"Maths is **more difficult than** PE."},
+{"label":"So sánh nhất","parts":[["S + be","s"],["the + adj-est / the most + adj","v"]],"ex":"She is **the tallest** in our class."}
+],"note":"{big → bigger} (gấp đôi phụ âm), {happy → happier} (y → i), {nice → nicer}."},
+{"type":"examples","items":[
+["My bag is **heavier than** yours.","Cặp tớ nặng hơn cặp cậu."],
+["This film is **more interesting than** that one.","Phim này hay hơn phim kia."],
+["Ha Noi is **the second largest** city in Viet Nam.","Hà Nội là thành phố lớn thứ hai Việt Nam."],
+["Today is **the best** day ever!","Hôm nay là ngày tuyệt nhất!"]
+]},
+{"type":"mistakes","items":[
+["She is more prettier.","She is prettier.","Chỉ chọn **một**: {more} hoặc {-er}."],
+["He is the most good player.","He is the best player.","{good} bất quy tắc."],
+["I am taller then you.","I am taller than you.","{than} là 'hơn', {then} là 'rồi sau đó'."]
+]},
+{"type":"tip","title":"Ngắn hay dài? 💡","body":["**1 âm tiết** ({tall, big}) và 2 âm tiết tận cùng {-y} ({happy}) → gắn đuôi. Còn lại đa số dùng {more / most}."]},
+{"type":"quiz","questions":[
+{"q":"A plane is ___ than a car.","o":["faster","more fast","fastest"],"why":"{fast} ngắn → {faster}."},
+{"q":"This is the ___ lesson of all.","o":["most useful","usefulest","more useful"],"why":"{useful} dài → {the most useful}."},
+{"q":"My mark is ___ than last time.","o":["better","gooder","more good"],"why":"{good → better}."}
+]},
+{"type":"summary","lines":["Ngắn: **-er than**, **the -est**.","Dài: **more … than**, **the most …**.","{good → better → best}; {bad → worse → worst}; {far → farther/further}."]}
+]}

@@ -1,0 +1,36 @@
+{"image":"gerund-infinitive.jpg","blocks":[
+{"type":"story","lines":[
+["ti","{I enjoy to play games.} Chuẩn chưa Bơ?"],
+["bo","Chưa! {enjoy} chỉ chơi với {V-ing}: {I enjoy playing games.}"],
+["ti","Thế {want} thì sao?"],
+["bo","{want} lại mê {to V}: {I want to play games.} Mỗi động từ có **gu** riêng, phải nhớ gu của nó!"]
+]},
+{"type":"map","rows":[
+["thích, ghét, tránh, làm xong","{enjoy, dislike, avoid, finish + V-ing}",""],
+["muốn, hy vọng, định, quyết","{want, hope, plan, decide + to V}",""],
+["sau giới từ","{in, on, at, of, about + V-ing}","{interested in drawing}."],
+["làm chủ ngữ","{V-ing}","{Swimming is fun.}"]
+]},
+{"type":"formula","rows":[
+{"label":"Gu V-ing","parts":[["enjoy / avoid / finish / mind / suggest / practise","v"],["V-ing","t"]],"ex":"I **finished doing** my homework."},
+{"label":"Gu to V","parts":[["want / decide / plan / hope / agree / promise","v"],["to V","o"]],"ex":"She **promised to call** me."}
+],"note":"{like, love, hate} dùng được cả hai: {I like reading} hoặc {I like to read}."},
+{"type":"examples","items":[
+["Do you mind **opening** the window?","Cậu mở giúp cửa sổ được không?"],
+["We plan **to make** a robot for the science fair.","Bọn tớ định làm robot cho hội chợ khoa học."],
+["He is good at **fixing** computers.","Bạn ấy giỏi sửa máy tính."],
+["**Using** this app is easy.","Dùng ứng dụng này dễ lắm."]
+]},
+{"type":"mistakes","items":[
+["I avoid to eat fast food.","I avoid eating fast food.","{avoid + V-ing}."],
+["She decided studying IT.","She decided to study IT.","{decide + to V}."],
+["I'm interested in to draw.","I'm interested in drawing.","Sau giới từ là {V-ing}."]
+]},
+{"type":"tip","title":"Mẹo của Bơ 💡","body":["Việc **đã/đang trải qua** hay đi với {V-ing} ({enjoy, finish}). Việc **hướng tới phía trước** hay đi với {to V} ({want, hope, plan}). Mẹo này đúng nhiều, không đúng hết, nên vẫn phải thuộc."]},
+{"type":"quiz","questions":[
+{"q":"I enjoy ___ to music.","o":["listening","to listen","listen"],"why":"{enjoy + V-ing}."},
+{"q":"We hope ___ you soon.","o":["to see","seeing","see"],"why":"{hope + to V}."},
+{"q":"Thank you for ___ me.","o":["helping","to help","help"],"why":"{for} là giới từ → {V-ing}."}
+]},
+{"type":"summary","lines":["{enjoy, avoid, finish, mind, suggest} + **V-ing**.","{want, decide, plan, hope, promise} + **to V**.","Sau giới từ: **V-ing**."]}
+]}

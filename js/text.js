@@ -6,6 +6,7 @@ export function fullSentence(q) {
   let i = 0;
   const s = q.q
     .replace(/^Choose[^:]*:\s*/, "")
+    .replace(/^.*→\s*/, "")
     .replace(/\b[AB]: /g, "")
     .replace(/[{}]/g, "")
     .replace(/\s*\([^)]*\)/g, "")

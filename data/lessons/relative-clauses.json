@@ -1,0 +1,36 @@
+{"image":"relative-clauses.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Tớ có một bạn. Bạn ấy học giỏi. Bạn ấy hay cho tớ mượn vở."],
+["bo","Nói gọn lại bằng {who}, nghĩa là **người mà**: {I have a friend who lends me her notebooks.}"],
+["ti","Còn con mèo hay ăn vụng thì dùng {who} luôn?"],
+["bo","Đồ vật và con vật thì sách dạy dùng {which}: {the cat which steals cake}. Mà tớ đâu có ăn vụng!"]
+]},
+{"type":"map","rows":[
+["người mà…","{who}","Chỉ người."],
+["cái mà…","{which}","Chỉ vật, con vật."],
+["mà…","{that}","Người hoặc vật, trong mệnh đề xác định."],
+["của người mà…","{whose + danh từ}","Sở hữu."]
+]},
+{"type":"formula","rows":[
+{"label":"Xác định (không dấu phẩy)","parts":[["Danh từ","s"],["who / which / that","a"],["mệnh đề","o"]],"ex":"The boy **who** won is my cousin."},
+{"label":"Không xác định (có dấu phẩy)","parts":[["Tên riêng / đã rõ","s"],[", who / which …,","a"]],"ex":"Da Nang, **which** is by the sea, is lovely."}
+],"note":"Mệnh đề **không xác định** không dùng {that}."},
+{"type":"examples","items":[
+["The teacher **who** teaches us English is very funny.","Cô giáo dạy tiếng Anh bọn tớ vui tính lắm."],
+["This is the app **which** I use to learn new words.","Đây là ứng dụng tớ dùng để học từ mới."],
+["I know a girl **whose** father is a pilot.","Tớ biết một bạn gái có bố là phi công."],
+["My brother, **who** lives in Hue, is a doctor.","Anh tớ, người đang sống ở Huế, là bác sĩ."]
+]},
+{"type":"mistakes","items":[
+["The man which lives here is kind.","The man who lives here is kind.","Người thì dùng {who} (hoặc {that})."],
+["The girl who she sits here is Lan.","The girl who sits here is Lan.","{who} đã làm chủ ngữ, bỏ {she}."],
+["My mum, that is a nurse, works at night.","My mum, who is a nurse, works at night.","Có dấu phẩy thì không dùng {that}."]
+]},
+{"type":"tip","title":"Mẹo của Bơ 💡","body":["Nhìn chữ **đứng ngay trước** chỗ trống: người → {who}; vật → {which}; ngay sau chỗ trống là danh từ 'của người đó' → {whose}."]},
+{"type":"quiz","questions":[
+{"q":"The woman ___ sells bread is very friendly.","o":["who","which","whose"],"why":"Người, làm chủ ngữ → {who}."},
+{"q":"The book ___ is on the table is mine.","o":["which","who","whose"],"why":"Vật → {which}."},
+{"q":"That's the boy ___ bike was stolen.","o":["whose","who","which"],"why":"Xe **của** cậu ấy → {whose}."}
+]},
+{"type":"summary","lines":["{who}: người. {which}: vật. {that}: cả hai (không dấu phẩy).","{whose + danh từ}: sở hữu.","Có dấu phẩy → **không** dùng {that}."]}
+]}

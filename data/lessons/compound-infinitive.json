@@ -1,0 +1,39 @@
+{"image":"compound-infinitive.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Bơ ơi, tớ thích nhạc. Tớ hát dở. Nói hai câu rời rạc nghe cụt quá!"],
+["bo","Nối lại đi: {I like music, but I sing badly.} Chữ {but} nghĩa là **nhưng**."],
+["ti","Thế mẹ cho tớ đi học đàn thì sao? {My mum lets me to learn the guitar?}"],
+["bo","Bỏ {to} đi! {My mum lets me learn the guitar.} Sau {let} và {make} là động từ **trần trụi**, không mặc áo {to}."]
+]},
+{"type":"map","rows":[
+["và","{and}","Thêm ý."],
+["nhưng","{but}","Ý trái ngược."],
+["hoặc","{or}","Lựa chọn."],
+["nên","{so}","Kết quả."],
+["muốn / quyết định làm gì","{want to V}, {decide to V}",""],
+["bắt / cho ai làm gì","{make / let + ai + V}","Không có {to}."]
+]},
+{"type":"formula","rows":[
+{"label":"Câu ghép","parts":[["Mệnh đề 1","s"],[", and / but / or / so","a"],["Mệnh đề 2","o"]],"ex":"It was raining, **so** we stayed at home."},
+{"label":"to V","parts":[["want / decide / hope / plan / agree","v"],["to V","t"]],"ex":"I **hope to see** you."},
+{"label":"V nguyên mẫu","parts":[["make / let","v"],["O","o"],["V","t"]],"ex":"The song **made me cry**."}
+],"note":"{see, hear, watch + O + V} cũng dùng được động từ nguyên mẫu: {I heard her sing.}"},
+{"type":"examples","items":[
+["I want to join the school band, **but** I am shy.","Tớ muốn vào ban nhạc trường, nhưng tớ nhát."],
+["You can sing **or** you can dance.","Cậu có thể hát hoặc nhảy."],
+["We decided **to buy** tickets for the show.","Bọn tớ quyết định mua vé xem diễn."],
+["My dad makes me **practise** every day.","Bố bắt tớ tập mỗi ngày."]
+]},
+{"type":"mistakes","items":[
+["She made me to laugh.","She made me laugh.","Sau {make + O} không có {to}."],
+["I want learn the piano.","I want to learn the piano.","{want} cần {to}."],
+["Although it was late, but we went on.","Although it was late, we went on.","Tiếng Việt nói 'tuy… nhưng', tiếng Anh chỉ dùng **một** trong hai."]
+]},
+{"type":"tip","title":"Mẹo nhớ 4 chữ nối 💡","body":["**and** (cộng), **but** (quay xe), **or** (chọn đi), **so** (cho nên)."]},
+{"type":"quiz","questions":[
+{"q":"I was tired, ___ I went to bed early.","o":["so","but","or"],"why":"Mệt **nên** đi ngủ → {so}."},
+{"q":"My parents let me ___ to the concert.","o":["go","to go","going"],"why":"{let + O + V}."},
+{"q":"He decided ___ a new song.","o":["to write","write","writing to"],"why":"{decide + to V}."}
+]},
+{"type":"summary","lines":["Câu ghép: hai mệnh đề + **and / but / or / so**.","{want, decide, hope, plan + to V}.","{make, let + O + V} (không {to})."]}
+]}

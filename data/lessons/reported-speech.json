@@ -1,0 +1,36 @@
+{"image":"reported-speech.jpg","blocks":[
+{"type":"story","lines":[
+["ti","Na vừa bảo tớ: {I am hungry.} Tớ kể lại cho cậu kiểu gì?"],
+["bo","Kể lại lời người khác thì **lùi một thì**: {Na said she was hungry.}"],
+["ti","Nhưng giờ Na vẫn đói mà?"],
+["bo","Đi thi thì cứ lùi thì cho chắc. {I} đổi thành {she}, {am} đổi thành {was}. Còn bây giờ… đưa bánh đây, tớ cũng đói!"]
+]},
+{"type":"map","rows":[
+["bạn ấy nói là…","{She said (that)…}",""],
+["hỏi có… không","{He asked if / whether…}","Câu hỏi có/không."],
+["hỏi ở đâu, cái gì","{She asked where / what + S + V}","Không đảo ngữ."],
+["bảo ai làm gì","{He told me to V}",""]
+]},
+{"type":"formula","rows":[
+{"label":"Lùi thì","parts":[["am/is → was","a"],["V → V2","v"],["will → would","t"],["can → could","o"]],"sep":"·","ex":"\"I **will** help,\" he said. → He said he **would** help."},
+{"label":"Đổi từ chỉ thời gian","parts":[["now → then","s"],["today → that day","s"],["tomorrow → the next day","s"],["yesterday → the day before","s"]],"sep":"·","ex":"\"I'm busy **today**.\" → She said she was busy **that day**."}
+],"note":"{said} không đi thẳng với người nghe: {said to me} hoặc {told me}."},
+{"type":"examples","items":[
+["Mum said that dinner **was** ready.","Mẹ bảo cơm chín rồi."],
+["He told me he **would** call the next day.","Bạn ấy bảo hôm sau sẽ gọi."],
+["She asked **if** I **liked** durian.","Bạn ấy hỏi tớ có thích sầu riêng không."],
+["The teacher asked us **to be** quiet.","Thầy cô bảo bọn tớ trật tự."]
+]},
+{"type":"mistakes","items":[
+["He said me he was tired.","He told me he was tired.","{said} không đi thẳng với {me}."],
+["She asked where did I live.","She asked where I lived.","Câu tường thuật không đảo ngữ."],
+["He asked that I was OK.","He asked if I was OK.","Câu hỏi có/không dùng {if / whether}."]
+]},
+{"type":"tip","title":"3 thứ phải đổi 💡","body":["**Người** (đại từ), **thì** (lùi một bậc), **thời gian/nơi chốn** ({now → then}, {here → there})."]},
+{"type":"quiz","questions":[
+{"q":"\"I am tired.\" → Nam said he ___ tired.","o":["was","is being","were"],"why":"{am} lùi thành {was}."},
+{"q":"She ___ me that she liked my song.","o":["told","said","spoke"],"why":"Có {me} ngay sau → {told}."},
+{"q":"He asked me where ___.","o":["I was going","was I going","am I going"],"why":"Không đảo ngữ, lùi thì."}
+]},
+{"type":"summary","lines":["{said (that)} / {told + người}.","**Lùi thì**, đổi đại từ và thời gian.","Câu hỏi: {asked if…} / {asked wh- + S + V}."]}
+]}

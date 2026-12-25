@@ -1,0 +1,12 @@
+{"title":"Mệnh đề quan hệ","questions":[
+{"q":"The student ___ sits next to me is very quiet.","o":["who","which","whose","where"],"why":"Người làm chủ ngữ → {who}."},
+{"q":"I like songs ___ have simple words.","o":["which","who","whose","where"],"why":"Bài hát là vật → {which}."},
+{"q":"She is the girl ___ mother is our English teacher.","o":["whose","who","which","that"],"why":"Mẹ **của** bạn ấy → {whose}."},
+{"q":"My father, ___ is 45, loves gardening.","o":["who","that","which","whose"],"why":"Có dấu phẩy, chỉ người → {who}, không dùng {that}."},
+{"q":"Hoi An, ___ is famous for its lanterns, is very beautiful.","o":["which","that","who","what"],"why":"Nơi chốn làm chủ ngữ + dấu phẩy → {which}."},
+{"q":"The laptop ___ I bought last week is broken.","o":["that","who","whose","what"],"why":"Vật, mệnh đề xác định → {that} (hoặc {which})."},
+{"q":"Do you know the man ___ is talking to our teacher?","o":["who","which","whose","what"],"why":"{the man} → {who}."},
+{"q":"A dictionary is a book ___ gives the meanings of words.","o":["which","who","whose","where"],"why":"Sách là vật → {which}."},
+{"q":"I have a friend ___ dog can dance.","o":["whose","who","which","that"],"why":"Chó **của** bạn đó → {whose}."},
+{"q":"Students ___ study online need to manage their time well.","o":["who","which","whose","where"],"why":"Người → {who}."}
+]}
