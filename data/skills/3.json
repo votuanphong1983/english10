@@ -103,34 +103,606 @@
   ]
  },
  "writing": {
-  "task": "Viết đoạn 90-120 từ giới thiệu một nghệ sĩ cậu thích (tên có thể tự đặt).",
+  "task": "Viết bài blog khoảng 120 từ kể về một sự kiện âm nhạc em đã (hoặc tưởng tượng đã) tham dự.",
   "outline": [
    [
-    "Giới thiệu",
-    "Người đó là ai.",
-    "My favourite singer is Mai, a young artist from Da Nang."
+    "Mở bài",
+    "Sự kiện gì, ở đâu, khi nào.",
+    "Last Saturday I went to a music show in the city park."
    ],
    [
-    "Khởi đầu",
-    "Bắt đầu thế nào (quá khứ đơn).",
-    "She started singing when she was a child."
+    "Tiết mục",
+    "Ai biểu diễn, hát gì.",
+    "A young band played five songs and a girl performed a folk song."
    ],
    [
-    "Thành tích",
-    "Cuộc thi, giải thưởng.",
-    "In 2022, she won a prize in a national singing competition."
+    "Không khí",
+    "Khán giả thế nào.",
+    "The crowd was excited, and everyone sang together."
    ],
    [
-    "Vì sao thích",
-    "Giọng hát, lời bài hát.",
-    "I like her because her voice is soft and her lyrics are meaningful."
-   ],
-   [
-    "Câu kết",
-    "Mong ước.",
-    "I hope to see her perform live one day."
+    "Cảm nghĩ",
+    "Thích gì, muốn gì.",
+    "I really enjoyed it, and I hope to go again next year."
    ]
   ],
-  "model": "My favourite singer is Mai, a young artist from Da Nang. She started singing when she was a child, and her parents encouraged her to learn the piano. At the age of eighteen, she uploaded some of her own songs, and many people enjoyed listening to them. In 2022, she won a prize in a national singing competition. Since then, she has released two albums. I like her because her voice is soft and her lyrics are meaningful. Her songs often talk about family and friendship, so they make me feel relaxed after a long day. I hope to see her perform live one day."
- }
+  "model": "A night to remember\nLast Saturday I went to a music show in the city park with two classmates. The stage was small, but it was decorated with colourful lights. First, a young band played five pop songs. Then a girl from our school performed a folk song, and she sang so beautifully that the whole park went quiet. At the end, the band invited the audience to sing with them. The crowd was excited, and even my shy friend started to clap. The show was free, but we had to register online. I really enjoyed the evening, and I hope to go again next year. Would you like to come with me?"
+ },
+ "pron": {
+  "focus": "trọng âm từ có hai âm tiết",
+  "how": [
+   "Phần lớn **danh từ và tính từ** hai âm tiết nhấn âm **đầu**: {SINger, MUsic, HAPpy}.",
+   "Phần lớn **động từ** hai âm tiết nhấn âm **sau**: {perFORM, deCIDE, reLAX}.",
+   "Âm được nhấn đọc **to hơn, dài hơn, cao hơn**. Đây là quy tắc chung, vẫn có ngoại lệ, nên nghe và nhớ từng từ."
+  ],
+  "groups": [
+   [
+    "Nhấn âm 1 (danh từ, tính từ)",
+    [
+     [
+      "singer",
+      "/ˈsɪŋər/",
+      "ca sĩ"
+     ],
+     [
+      "music",
+      "/ˈmjuzɪk/",
+      "âm nhạc"
+     ],
+     [
+      "artist",
+      "/ˈɑrtɪst/",
+      "nghệ sĩ"
+     ],
+     [
+      "famous",
+      "/ˈfeɪməs/",
+      "nổi tiếng"
+     ],
+     [
+      "concert",
+      "/ˈkɑnsərt/",
+      "buổi hoà nhạc"
+     ]
+    ]
+   ],
+   [
+    "Nhấn âm 2 (động từ)",
+    [
+     [
+      "perform",
+      "/pərˈfɔrm/",
+      "biểu diễn"
+     ],
+     [
+      "enjoy",
+      "/ɪnˈdʒɔɪ/",
+      "thích thú"
+     ],
+     [
+      "decide",
+      "/dɪˈsaɪd/",
+      "quyết định"
+     ],
+     [
+      "relax",
+      "/rɪˈlæks/",
+      "thư giãn"
+     ],
+     [
+      "invite",
+      "/ɪnˈvaɪt/",
+      "mời"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "The **famous** **singer** will **perform** at the **concert**.",
+    "Ca sĩ nổi tiếng sẽ biểu diễn ở buổi hoà nhạc."
+   ],
+   [
+    "I **enjoy** **music** when I **relax**.",
+    "Tớ thích nghe nhạc khi thư giãn."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Which word is stressed on the second syllable?",
+    "o": [
+     "perform",
+     "singer",
+     "music",
+     "artist"
+    ],
+    "why": "{perForm} là động từ, nhấn âm 2."
+   },
+   {
+    "q": "Which word is stressed on the first syllable?",
+    "o": [
+     "concert",
+     "enjoy",
+     "relax",
+     "decide"
+    ],
+    "why": "{CONcert} là danh từ, nhấn âm 1."
+   },
+   {
+    "q": "Which word has a different stress pattern?",
+    "o": [
+     "invite",
+     "famous",
+     "singer",
+     "music"
+    ],
+    "why": "{inVITE} nhấn âm 2, ba từ kia nhấn âm 1."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Chuẩn bị Liên hoan âm nhạc thanh niên",
+  "audio": "unit/listen-3.mp3",
+  "lines": [
+   [
+    "A",
+    "Mai, how are the preparations for the International Youth Music Festival?",
+    "Mai, việc chuẩn bị Liên hoan âm nhạc thanh niên quốc tế tới đâu rồi?"
+   ],
+   [
+    "B",
+    "Very well. We have invited bands from six countries.",
+    "Ổn lắm. Bọn mình đã mời các ban nhạc từ sáu nước."
+   ],
+   [
+    "A",
+    "Great. Where will they play?",
+    "Tuyệt. Họ sẽ chơi ở đâu?"
+   ],
+   [
+    "B",
+    "On an outdoor stage near the lake. The volunteers are going to decorate it on Friday.",
+    "Trên sân khấu ngoài trời gần hồ. Thứ Sáu các tình nguyện viên sẽ trang trí."
+   ],
+   [
+    "A",
+    "Do people need to buy tickets?",
+    "Khán giả có phải mua vé không?"
+   ],
+   [
+    "B",
+    "No, it's free, but they need to register online.",
+    "Không, miễn phí, nhưng phải đăng ký trên mạng."
+   ],
+   [
+    "A",
+    "I want to help. What can I do?",
+    "Tớ muốn giúp. Tớ làm gì được?"
+   ],
+   [
+    "B",
+    "You speak good English, so you can welcome the foreign artists.",
+    "Cậu nói tiếng Anh tốt, vậy cậu đón các nghệ sĩ nước ngoài nhé."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "How many countries are the bands from?",
+    "o": [
+     "Six",
+     "Three",
+     "Sixteen",
+     "Ten"
+    ],
+    "why": "{bands from six countries}."
+   },
+   {
+    "q": "Where is the stage?",
+    "o": [
+     "Near the lake",
+     "In the school gym",
+     "On the beach",
+     "In a theatre"
+    ],
+    "why": "{an outdoor stage near the lake}."
+   },
+   {
+    "q": "What do people need to do to watch?",
+    "o": [
+     "Register online",
+     "Buy a ticket",
+     "Bring a friend",
+     "Join a band"
+    ],
+    "why": "Miễn phí nhưng phải {register online}."
+   },
+   {
+    "q": "How will B's friend help?",
+    "o": [
+     "By welcoming foreign artists",
+     "By decorating the stage",
+     "By selling tickets",
+     "By singing"
+    ],
+    "why": "{you can welcome the foreign artists}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Rủ đi xem ca nhạc",
+  "lines": [
+   [
+    "A",
+    "There's a concert in the city park tonight. Would you like to go?",
+    "Tối nay có hoà nhạc ở công viên. Cậu đi không?"
+   ],
+   [
+    "B",
+    "I'd love to. What time does it start?",
+    "Thích quá. Mấy giờ bắt đầu?"
+   ],
+   [
+    "A",
+    "At seven. Let's meet at the gate at half past six.",
+    "Bảy giờ. Sáu rưỡi gặp ở cổng nhé."
+   ],
+   [
+    "B",
+    "Sounds great. Why don't we invite Lan too?",
+    "Được đó. Sao mình không rủ cả Lan?"
+   ]
+  ],
+  "phrases": [
+   [
+    "Would you like to …?",
+    "Cậu có muốn … không?"
+   ],
+   [
+    "Let's …",
+    "Mình … đi."
+   ],
+   [
+    "Why don't we …?",
+    "Sao mình không …?"
+   ],
+   [
+    "I'd love to, but …",
+    "Tớ muốn lắm, nhưng …"
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Hát chầu văn",
+  "paras": [
+   [
+    "Chau van is a traditional form of singing in Viet Nam. It combines music, singing and dance.",
+    "Chầu văn là loại hình hát truyền thống của Việt Nam, kết hợp âm nhạc, ca hát và múa."
+   ],
+   [
+    "It is often performed in worship ceremonies for the Mother Goddesses, especially in the north.",
+    "Chầu văn thường được trình diễn trong nghi lễ thờ Mẫu, nhất là ở miền Bắc."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Chau van combines music, singing and ___.",
+    "o": [
+     "dance",
+     "football",
+     "cooking",
+     "painting"
+    ],
+    "why": "{music, singing and dance}."
+   },
+   {
+    "q": "Where is it especially popular?",
+    "o": [
+     "In the north of Viet Nam",
+     "In Europe",
+     "Only at sea",
+     "In schools only"
+    ],
+    "why": "{especially in the north}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which word is stressed differently?",
+     "o": [
+      "relax",
+      "music",
+      "singer",
+      "concert"
+     ],
+     "why": "{reLAX} nhấn âm 2."
+    },
+    {
+     "q": "Which word is stressed differently?",
+     "o": [
+      "artist",
+      "enjoy",
+      "perform",
+      "decide"
+     ],
+     "why": "{ARtist} nhấn âm 1."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "The ___ clapped loudly after the song.",
+     "o": [
+      "audience",
+      "lyrics",
+      "stage",
+      "award"
+     ],
+     "why": "{audience}: khán giả."
+    },
+    {
+     "q": "The guitar is a musical ___.",
+     "o": [
+      "instrument",
+      "competition",
+      "participant",
+      "release"
+     ],
+     "why": "{musical instrument}: nhạc cụ."
+    },
+    {
+     "q": "The band will ___ a new single next month.",
+     "o": [
+      "release",
+      "vote",
+      "judge",
+      "eliminate"
+     ],
+     "why": "{release}: phát hành."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "I wanted to go to the show, ___ I didn't have a ticket.",
+     "o": [
+      "but",
+      "or",
+      "so",
+      "and"
+     ],
+     "why": "Hai ý trái ngược → {but}."
+    },
+    {
+     "q": "My parents let me ___ to the concert.",
+     "o": [
+      "go",
+      "to go",
+      "going",
+      "went"
+     ],
+     "why": "{let sb + V} (nguyên mẫu không to)."
+    },
+    {
+     "q": "She decided ___ the competition.",
+     "o": [
+      "to join",
+      "join",
+      "joining",
+      "joined"
+     ],
+     "why": "{decide + to V}."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "The singer was very ___ before going on stage.",
+   "o": [
+    "nervous",
+    "lyrics",
+    "talent",
+    "vote"
+   ],
+   "why": "{nervous}: hồi hộp."
+  },
+  {
+   "q": "Only ten ___ can reach the final round.",
+   "o": [
+    "participants",
+    "lyrics",
+    "stages",
+    "instruments"
+   ],
+   "why": "{participant}: thí sinh, người tham gia."
+  },
+  {
+   "q": "The ___ gave her very good comments.",
+   "o": [
+    "judges",
+    "singles",
+    "concerts",
+    "bands"
+   ],
+   "why": "{judge}: giám khảo."
+  },
+  {
+   "q": "I love this song because its ___ are meaningful.",
+   "o": [
+    "lyrics",
+    "awards",
+    "stages",
+    "votes"
+   ],
+   "why": "{lyrics}: lời bài hát."
+  },
+  {
+   "q": "He won the ___ for best new artist.",
+   "o": [
+    "award",
+    "audience",
+    "upload",
+    "instrument"
+   ],
+   "why": "{award}: giải thưởng."
+  },
+  {
+   "q": "You can ___ your video to the website.",
+   "o": [
+    "upload",
+    "eliminate",
+    "perform",
+    "judge"
+   ],
+   "why": "{upload}: tải lên."
+  },
+  {
+   "q": "Which word is stressed on the second syllable?",
+   "o": [
+    "invite",
+    "famous",
+    "concert",
+    "music"
+   ],
+   "why": "{inVITE}."
+  },
+  {
+   "q": "Which word is stressed on the first syllable?",
+   "o": [
+    "artist",
+    "perform",
+    "enjoy",
+    "relax"
+   ],
+   "why": "{ARtist}."
+  },
+  {
+   "q": "Which word is stressed differently from the others?",
+   "o": [
+    "decide",
+    "singer",
+    "famous",
+    "artist"
+   ],
+   "why": "{deCIDE} nhấn âm 2."
+  },
+  {
+   "q": "It was raining, ___ the show was cancelled.",
+   "o": [
+    "so",
+    "but",
+    "or",
+    "yet"
+   ],
+   "why": "Nguyên nhân → kết quả: {so}."
+  },
+  {
+   "q": "You can buy a ticket online, ___ you can get it at the gate.",
+   "o": [
+    "or",
+    "so",
+    "but",
+    "because"
+   ],
+   "why": "Hai lựa chọn → {or}."
+  },
+  {
+   "q": "She sings well, ___ she also plays the piano.",
+   "o": [
+    "and",
+    "but",
+    "or",
+    "so"
+   ],
+   "why": "Thêm ý cùng chiều → {and}."
+  },
+  {
+   "q": "We hope ___ the band next year.",
+   "o": [
+    "to see",
+    "see",
+    "seeing",
+    "saw"
+   ],
+   "why": "{hope + to V}."
+  },
+  {
+   "q": "The music made me ___ happy.",
+   "o": [
+    "feel",
+    "to feel",
+    "feeling",
+    "felt"
+   ],
+   "why": "{make sb + V} (không to)."
+  },
+  {
+   "q": "I would like ___ a famous singer.",
+   "o": [
+    "to become",
+    "become",
+    "becoming",
+    "became"
+   ],
+   "why": "{would like + to V}."
+  },
+  {
+   "q": "You should ___ every day if you want to sing well.",
+   "o": [
+    "practise",
+    "to practise",
+    "practising",
+    "practised"
+   ],
+   "why": "Sau {should} là động từ nguyên mẫu."
+  },
+  {
+   "q": "\"Would you like to go to the concert?\" - \"___\"",
+   "o": [
+    "I'd love to.",
+    "Yes, I like.",
+    "You're welcome.",
+    "Never mind."
+   ],
+   "why": "Nhận lời mời: {I'd love to}."
+  },
+  {
+   "q": "\"___ meet at the gate.\" - \"OK.\"",
+   "o": [
+    "Let's",
+    "Let",
+    "Why don't",
+    "Would"
+   ],
+   "why": "{Let's + V}."
+  },
+  {
+   "q": "In the listening, the volunteers will decorate the stage on ___.",
+   "o": [
+    "Friday",
+    "Sunday",
+    "Monday",
+    "Saturday"
+   ],
+   "why": "{decorate it on Friday}."
+  },
+  {
+   "q": "Chau van is a ___ form of singing in Viet Nam.",
+   "o": [
+    "traditional",
+    "digital",
+    "foreign",
+    "modern pop"
+   ],
+   "why": "{a traditional form of singing}."
+  }
+ ]
 }

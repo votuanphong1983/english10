@@ -208,6 +208,12 @@ async function quiz(id) {
   const idx = await getIndex();
   let pool, title;
   const mixed = id === "mix" || id === "wrong";
+  const unitTest = id.match(/^unit-(\d+)$/);
+  if (unitTest) {
+    const { test } = await load(`data/skills/${unitTest[1]}.json`);
+    const list = test.map((q, i) => ({ ...q, id: `${id}:${i}:${q.q}`, topic: id }));
+    return run(id, `Mini-test Unit ${unitTest[1]}`, shuffle(list), false);
+  }
   if (id === "mix") { pool = await allQuestions(); title = "Trộn tất cả"; }
   else if (id === "wrong") { pool = (await allQuestions()).filter((q) => store.q[q.id] && !store.q[q.id].ok); title = "Phục thù câu sai"; }
   else {
@@ -247,11 +253,13 @@ function run(id, title, questions, mixed) {
   };
   const result = () => {
     const pct = score / questions.length;
+    // điểm cao nhất chỉ tính lượt làm đủ đề, không tính lượt làm lại câu sai
+    if (/^unit-\d+$/.test(id) && title.startsWith("Mini-test")) { store.best[id] = Math.max(store.best[id] || 0, score); save(); }
     const [face, msg] = pct === 1 ? ["🏆", "Full điểm! Bơ xin làm học trò."] : pct >= 0.8 ? ["😻", "Xịn lắm! Còn tí xíu nữa là trùm."]
       : pct >= 0.5 ? ["😼", "Ổn áp! Phục thù mấy câu sai là lên trình."] : ["🙀", "Không sao hết! Đọc lại bài giảng rồi quay lại phục thù."];
     app.innerHTML = `<div class="card center"><div class="score">${face}<br>${score}/${questions.length}</div><p>${msg}</p>` +
       (missed.length ? `<button class="btn green" id="again">🔁 Làm lại ${missed.length} câu vừa sai</button>` : "") +
-      (id === "wrong" ? "" : `<button class="btn" id="more">🎲 Thêm 10 câu nữa</button>`) +
+      (id === "wrong" ? "" : /^unit-/.test(id) ? `<a class="btn" href="#/unit/${id.slice(5)}">📚 Về Unit ${id.slice(5)}</a><button class="btn alt" id="more">🔁 Làm lại cả đề</button>` : `<button class="btn" id="more">🎲 Thêm 10 câu nữa</button>`) +
       `<a class="btn ghost" href="#/quiz">Về danh sách</a></div>`;
     app.querySelector("#again")?.addEventListener("click", () => run(id, "Làm lại câu sai", shuffle(missed), mixed));
     app.querySelector("#more")?.addEventListener("click", () => quiz(id));
@@ -273,36 +281,71 @@ async function unit(n) {
   const extra = u.skills ? await load(`data/skills/${u.n}.json`) : null;
   if (location.hash !== `#/unit/${n}`) return;
   app.innerHTML = vocab.unitPage(u, idx);
-  if (extra) skills(extra);
+  if (extra) skills(u.n, extra);
 }
 
-// Đọc hiểu, Speaking, Writing của một Unit (data/skills/<n>.json)
-function skills({ reading: r, speaking: s, writing: w }) {
-  const card = (id, html) => {
+// Các phần của một Unit ngoài từ vựng và ngữ pháp (data/skills/<n>.json).
+// Phần nào file chưa có thì không hiện, nên Unit đang soạn dở vẫn mở được.
+function skills(n, data) {
+  const { pron: p, reading: r, speaking: s, listening: l, writing: w, comm: c, culture: k, review, test } = data;
+  const card = (id, html, qs) => {
     const el = document.createElement("section");
     el.className = "card";
     el.id = id;
     el.innerHTML = html;
     app.appendChild(el);
+    for (const q of qs || []) {
+      const box = document.createElement("div");
+      box.className = "readq";
+      box.appendChild(questionView(q));
+      el.appendChild(box);
+    }
     return el;
   };
-  const line = (en, vi, who = "") => `<div class="row">${sayBtn(en)}<div class="txt"><div lang="en">${who ? `<b>${esc(who)}:</b> ` : ""}${esc(en)}</div><div class="vi">${esc(vi)}</div></div></div>`;
-  const read = card("s-read", `<h2>📖 Bài đọc: ${esc(r.title)}</h2>` + r.paras.map(([en]) => `<div class="para">${sayBtn(en)}<p lang="en">${esc(en)}</p></div>`).join("") +
-    `<details><summary>Xem bản dịch</summary>` + r.paras.map(([, vi]) => `<p class="vi">${esc(vi)}</p>`).join("") + `</details><h3>Câu hỏi đọc hiểu</h3>`);
-  r.qs.forEach((q) => {
-    const box = document.createElement("div");
-    box.className = "readq";
-    box.appendChild(questionView(q));
-    read.appendChild(box);
-  });
-  card("s-speak", `<h2>💬 Speaking: ${esc(s.title)}</h2>` + s.lines.map(([who, en, vi]) => line(en, vi, who)).join("") +
-    `<h3>Mẫu câu dùng lại</h3><ul>` + s.phrases.map(([en, vi]) => `<li><b lang="en">${esc(en)}</b> ${esc(vi)}</li>`).join("") + `</ul>`);
-  card("s-write", `<h2>✍️ Writing</h2><p><b>${esc(w.task)}</b></p>` + w.outline.map(([part, hint, en]) =>
+  const line = (en, vi, who = "") => `<div class="row">${sayBtn(plain(en))}<div class="txt"><div lang="en">${who ? `<b>${esc(who)}:</b> ` : ""}${rich(en)}</div><div class="vi">${esc(vi)}</div></div></div>`;
+  const paras = (list) => list.map(([en]) => `<div class="para">${sayBtn(en)}<p lang="en">${esc(en)}</p></div>`).join("") +
+    `<details><summary>Xem bản dịch</summary>` + list.map(([, vi]) => `<p class="vi">${esc(vi)}</p>`).join("") + `</details>`;
+  const phrases = (list) => `<ul>` + list.map(([en, vi]) => `<li><b lang="en">${esc(en)}</b> ${esc(vi)}</li>`).join("") + `</ul>`;
+
+  // Phát âm đứng trước Ngữ pháp như trong sách
+  if (p) {
+    const el = card("s-pron", `<h2>🔤 Phát âm: ${esc(p.focus)}</h2>` + p.how.map((x) => `<p>${rich(x)}</p>`).join("") +
+      p.groups.map(([label, words]) => `<h3>${esc(label)}</h3>` + words.map(([en, ipa, vi]) =>
+        `<div class="row">${sayBtn(en)}<div class="txt"><div class="en" lang="en">${esc(en)} <span class="ipa">${esc(ipa)}</span></div><div class="vi">${esc(vi)}</div></div></div>`).join("")).join("") +
+      `<h3>Đọc cả câu</h3>` + p.sentences.map(([en, vi]) => line(en, vi)).join("") + `<h3>Thử tai</h3>`, p.qs);
+    app.querySelector("#s-grammar").before(el);
+  }
+  if (r) card("s-read", `<h2>📖 Bài đọc: ${esc(r.title)}</h2>` + paras(r.paras) + `<h3>Câu hỏi đọc hiểu</h3>`, r.qs);
+  if (s) card("s-speak", `<h2>💬 Speaking: ${esc(s.title)}</h2>` + s.lines.map(([who, en, vi]) => line(en, vi, who)).join("") +
+    `<h3>Mẫu câu dùng lại</h3>` + phrases(s.phrases));
+  if (l) {
+    const el = card("s-listen", `<h2>🎧 Listening: ${esc(l.title)}</h2><p class="sub">Nghe 2 lần rồi trả lời. Chưa nghe xong thì đừng mở lời thoại nhé. Bài nghe do Bơ soạn theo chủ đề Unit, không phải băng của sách.</p>` +
+      `<audio controls preload="none" src="audio/${l.audio}"></audio>` +
+      `<details><summary>Xem lời thoại và bản dịch</summary>` + l.lines.map(([who, en, vi]) => line(en, vi, who)).join("") + `</details><h3>Câu hỏi nghe hiểu</h3>`, l.qs);
+    el.querySelector("audio").addEventListener("play", () => { stopSound(); longPlayer.pause(); });
+  }
+  if (w) card("s-write", `<h2>✍️ Writing</h2><p><b>${esc(w.task)}</b></p>` + w.outline.map(([part, hint, en]) =>
     `<div class="row"><div class="txt"><div class="en">${esc(part)}</div><div class="vi">${esc(hint)}</div><div lang="en">${esc(en)}</div></div></div>`).join("") +
     `<details><summary>Tự viết xong rồi hãy xem bài mẫu</summary><p lang="en" class="model">${esc(w.model)}</p></details>`);
+  if (c) card("s-comm", `<h2>🗣️ Giao tiếp: ${esc(c.title)}</h2>` + c.lines.map(([who, en, vi]) => line(en, vi, who)).join("") + `<h3>Câu cần nhớ</h3>` + phrases(c.phrases));
+  if (k) card("s-culture", `<h2>🌏 Văn hoá: ${esc(k.title)}</h2>` + paras(k.paras) + `<h3>Hiểu chưa?</h3>`, k.qs);
+  if (review) {
+    const el = card("s-review", `<h2>🔁 Looking back: ôn cuối Unit</h2>`);
+    for (const [title, qs] of review) {
+      el.insertAdjacentHTML("beforeend", `<h3>${esc(title)}</h3>`);
+      for (const q of qs) { const box = document.createElement("div"); box.className = "readq"; box.appendChild(questionView(q)); el.appendChild(box); }
+    }
+  }
+  if (test) {
+    const best = store.best[`unit-${n}`];
+    card("s-test", `<h2>🏁 Mini-test ${test.length} câu</h2><p>Làm khi đã học xong cả Unit. Đúng từ 16 câu là nắm Unit rồi.</p>` +
+      (best === undefined ? "" : `<p class="sub">Điểm cao nhất của cậu: <b>${best}/${test.length}</b></p>`) +
+      `<a class="btn green" href="#/quiz/unit-${n}">🎯 Làm mini-test Unit ${n}</a>`);
+  }
   const jump = document.createElement("p");
   jump.className = "jump";
-  jump.innerHTML = [["s-vocab", "Từ vựng"], ["s-grammar", "Ngữ pháp"], ["s-read", "Đọc"], ["s-speak", "Nói"], ["s-write", "Viết"]].map(([id, t]) => `<button class="chiplink" data-jump="${id}">${t}</button>`).join("");
+  jump.innerHTML = [["s-vocab", "Từ vựng"], ["s-pron", "Phát âm"], ["s-grammar", "Ngữ pháp"], ["s-read", "Đọc"], ["s-speak", "Nói"], ["s-listen", "Nghe"], ["s-write", "Viết"], ["s-comm", "Giao tiếp"], ["s-culture", "Văn hoá"], ["s-review", "Ôn lại"], ["s-test", "Mini-test"]]
+    .filter(([id]) => app.querySelector(`#${id}`)).map(([id, t]) => `<button class="chiplink" data-jump="${id}">${t}</button>`).join("");
   jump.addEventListener("click", (e) => e.target.dataset.jump && document.getElementById(e.target.dataset.jump).scrollIntoView({ behavior: "smooth" }));
   app.querySelector("h1 + .sub").after(jump);
 }

@@ -132,5 +132,610 @@
    ]
   ],
   "model": "There are many simple things students can do to live green. First, they can walk or cycle to school instead of going by motorbike. This reduces air pollution and is also good for their health. Second, they should use refillable bottles and cloth bags, so less plastic will be thrown away. Third, they can turn off lights, fans and other devices when they are not using them. Finally, they can join clean-up activities in their neighbourhood and encourage their friends to do the same. If we all do these small things, our environment will be much cleaner and our carbon footprint will be smaller."
- }
+ },
+ "pron": {
+  "focus": "cụm phụ âm /kl/, /pl/, /ɡr/, /pr/",
+  "how": [
+   "Đọc liền hai phụ âm, **không chèn** \"ơ\" vào giữa: {plastic} không phải \"pơ-lát-tic\".",
+   "Với {/kl/, /pl/}: đặt đầu lưỡi sẵn ở lợi trên rồi mới bật âm đầu. Với {/ɡr/, /pr/}: cong lưỡi cho âm r trước khi bật."
+  ],
+  "groups": [
+   [
+    "/kl/",
+    [
+     [
+      "clean",
+      "/klin/",
+      "sạch, dọn sạch"
+     ],
+     [
+      "class",
+      "/klæs/",
+      "lớp học"
+     ],
+     [
+      "climate",
+      "/ˈklaɪmət/",
+      "khí hậu"
+     ]
+    ]
+   ],
+   [
+    "/pl/",
+    [
+     [
+      "plant",
+      "/plænt/",
+      "cây, trồng cây"
+     ],
+     [
+      "plastic",
+      "/ˈplæstɪk/",
+      "nhựa"
+     ],
+     [
+      "place",
+      "/pleɪs/",
+      "nơi chốn"
+     ]
+    ]
+   ],
+   [
+    "/ɡr/",
+    [
+     [
+      "green",
+      "/ɡrin/",
+      "xanh"
+     ],
+     [
+      "grow",
+      "/ɡroʊ/",
+      "lớn lên, trồng"
+     ],
+     [
+      "grass",
+      "/ɡræs/",
+      "cỏ"
+     ]
+    ]
+   ],
+   [
+    "/pr/",
+    [
+     [
+      "protect",
+      "/prəˈtekt/",
+      "bảo vệ"
+     ],
+     [
+      "problem",
+      "/ˈprɑbləm/",
+      "vấn đề"
+     ],
+     [
+      "product",
+      "/ˈprɑdəkt/",
+      "sản phẩm"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "Our **class** will **clean** the park.",
+    "Lớp tớ sẽ dọn công viên."
+   ],
+   [
+    "**Please** don't throw **plastic** on the **grass**.",
+    "Xin đừng vứt nhựa lên cỏ."
+   ],
+   [
+    "**Green** **products** help **protect** the planet.",
+    "Sản phẩm xanh giúp bảo vệ hành tinh."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Which word begins with /kl/?",
+    "o": [
+     "climate",
+     "plant",
+     "green",
+     "protect"
+    ],
+    "why": "{climate} /ˈklaɪmət/."
+   },
+   {
+    "q": "Which word begins with /pl/?",
+    "o": [
+     "plastic",
+     "class",
+     "grow",
+     "product"
+    ],
+    "why": "{plastic} /ˈplæstɪk/."
+   },
+   {
+    "q": "Which word begins with /ɡr/?",
+    "o": [
+     "grass",
+     "clean",
+     "place",
+     "problem"
+    ],
+    "why": "{grass} /ɡræs/."
+   },
+   {
+    "q": "Which word begins with /pr/?",
+    "o": [
+     "problem",
+     "plant",
+     "clean",
+     "green"
+    ],
+    "why": "{problem} /ˈprɑbləm/."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Thông báo Cuối tuần sống xanh",
+  "audio": "unit/listen-2.mp3",
+  "lines": [
+   [
+    "A",
+    "Good morning, students. This Saturday our school will hold a Go Green Weekend.",
+    "Chào các em. Thứ Bảy này trường tổ chức Cuối tuần sống xanh."
+   ],
+   [
+    "A",
+    "It will start at eight o'clock in the school yard.",
+    "Chương trình bắt đầu lúc tám giờ ở sân trường."
+   ],
+   [
+    "A",
+    "First, we are going to plant fifty young trees behind the library.",
+    "Đầu tiên, chúng ta sẽ trồng năm mươi cây non sau thư viện."
+   ],
+   [
+    "A",
+    "Then there will be a market where you can swap old books and clothes.",
+    "Sau đó có phiên chợ để các em đổi sách và quần áo cũ."
+   ],
+   [
+    "A",
+    "Please bring your own water bottle. No single-use plastic bottles will be sold.",
+    "Nhớ mang bình nước riêng. Sẽ không bán chai nhựa dùng một lần."
+   ],
+   [
+    "A",
+    "If you want to join, give your name to your class monitor before Thursday.",
+    "Bạn nào muốn tham gia thì đăng ký với lớp trưởng trước thứ Năm."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "When is the Go Green Weekend?",
+    "o": [
+     "On Saturday",
+     "On Thursday",
+     "On Monday",
+     "On Friday"
+    ],
+    "why": "{This Saturday}. Thứ Năm là hạn đăng ký."
+   },
+   {
+    "q": "Where will students plant trees?",
+    "o": [
+     "Behind the library",
+     "In front of the gate",
+     "In the park",
+     "Next to the canteen"
+    ],
+    "why": "{behind the library}."
+   },
+   {
+    "q": "What can students swap at the market?",
+    "o": [
+     "Books and clothes",
+     "Trees and flowers",
+     "Bottles and bags",
+     "Food and drinks"
+    ],
+    "why": "{swap old books and clothes}."
+   },
+   {
+    "q": "What should students bring?",
+    "o": [
+     "Their own water bottle",
+     "Plastic bottles",
+     "Fifty trees",
+     "New clothes"
+    ],
+    "why": "{Please bring your own water bottle}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Xin và đưa lời khuyên",
+  "lines": [
+   [
+    "A",
+    "I want to live greener. What should I do?",
+    "Tớ muốn sống xanh hơn. Nên làm gì?"
+   ],
+   [
+    "B",
+    "You should take the bus or cycle to school.",
+    "Cậu nên đi xe buýt hoặc đạp xe đi học."
+   ],
+   [
+    "A",
+    "What about saving electricity?",
+    "Còn tiết kiệm điện thì sao?"
+   ],
+   [
+    "B",
+    "Why don't you turn off the lights when you leave the room?",
+    "Sao cậu không tắt đèn khi ra khỏi phòng?"
+   ],
+   [
+    "A",
+    "Good idea. Thanks for the advice.",
+    "Ý hay. Cảm ơn lời khuyên nhé."
+   ]
+  ],
+  "phrases": [
+   [
+    "What should I do?",
+    "Tớ nên làm gì?"
+   ],
+   [
+    "You should …",
+    "Cậu nên …"
+   ],
+   [
+    "Why don't you …?",
+    "Sao cậu không …?"
+   ],
+   [
+    "It's a good idea to …",
+    "… là một ý hay."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Giảm dấu chân các-bon",
+  "paras": [
+   [
+    "Your carbon footprint is the amount of carbon dioxide that your daily activities release.",
+    "Dấu chân các-bon là lượng khí CO2 do sinh hoạt hằng ngày của bạn thải ra."
+   ],
+   [
+    "You can reduce it by walking, saving electricity, eating local food and using things again.",
+    "Bạn có thể giảm nó bằng cách đi bộ, tiết kiệm điện, ăn đồ địa phương và dùng lại đồ."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "A carbon footprint is about the amount of ___ we release.",
+    "o": [
+     "carbon dioxide",
+     "clean water",
+     "oxygen",
+     "food"
+    ],
+    "why": "{the amount of carbon dioxide}."
+   },
+   {
+    "q": "Which action reduces your carbon footprint?",
+    "o": [
+     "walking to school",
+     "leaving lights on",
+     "using single-use bags",
+     "driving short distances"
+    ],
+    "why": "Đi bộ không thải khí."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which word has a different blend from the others?",
+     "o": [
+      "green",
+      "plant",
+      "place",
+      "please"
+     ],
+     "why": "{green} là /ɡr/, ba từ kia là /pl/."
+    },
+    {
+     "q": "Which word begins with the same sound as 'clean'?",
+     "o": [
+      "class",
+      "green",
+      "plant",
+      "price"
+     ],
+     "why": "{class} cũng /kl/."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "We should reduce our carbon ___.",
+     "o": [
+      "footprint",
+      "footstep",
+      "footwear",
+      "football"
+     ],
+     "why": "{carbon footprint}."
+    },
+    {
+     "q": "This bottle is ___, so you can fill it again.",
+     "o": [
+      "refillable",
+      "single-use",
+      "harmful",
+      "crowded"
+     ],
+     "why": "{refillable}: đổ đầy lại được."
+    },
+    {
+     "q": "Buses and trains are types of public ___.",
+     "o": [
+      "transport",
+      "material",
+      "campaign",
+      "appliance"
+     ],
+     "why": "{public transport}."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "Look at those black clouds! It ___.",
+     "o": [
+      "is going to rain",
+      "will rain",
+      "rains",
+      "rained"
+     ],
+     "why": "Có dấu hiệu trước mắt → {be going to}."
+    },
+    {
+     "q": "\"The phone is ringing.\" - \"I ___ it.\"",
+     "o": [
+      "will answer",
+      "am going to answer",
+      "answer",
+      "answered"
+     ],
+     "why": "Quyết định ngay lúc nói → {will}."
+    },
+    {
+     "q": "A lot of trees ___ in our town every year.",
+     "o": [
+      "are planted",
+      "plant",
+      "are planting",
+      "is planted"
+     ],
+     "why": "Cây được trồng, số nhiều → {are planted}."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "We should use ___ products to protect nature.",
+   "o": [
+    "eco-friendly",
+    "single-use",
+    "harmful",
+    "crowded"
+   ],
+   "why": "{eco-friendly}: thân thiện môi trường."
+  },
+  {
+   "q": "Please don't drop ___ in the street.",
+   "o": [
+    "litter",
+    "energy",
+    "awareness",
+    "material"
+   ],
+   "why": "{litter}: rác vứt bừa."
+  },
+  {
+   "q": "Fridges and washing machines are household ___.",
+   "o": [
+    "appliances",
+    "campaigns",
+    "materials",
+    "footprints"
+   ],
+   "why": "{household appliances}: đồ gia dụng."
+  },
+  {
+   "q": "The school started a ___ to save water.",
+   "o": [
+    "campaign",
+    "footprint",
+    "litter",
+    "appliance"
+   ],
+   "why": "{campaign}: chiến dịch."
+  },
+  {
+   "q": "Turn off the TV to save ___.",
+   "o": [
+    "electricity",
+    "litter",
+    "awareness",
+    "material"
+   ],
+   "why": "{save electricity}."
+  },
+  {
+   "q": "___ vegetables are grown without harmful chemicals.",
+   "o": [
+    "Organic",
+    "Single-use",
+    "Plastic",
+    "Public"
+   ],
+   "why": "{organic}: hữu cơ."
+  },
+  {
+   "q": "Which word begins with /kl/?",
+   "o": [
+    "clothes",
+    "glass",
+    "plus",
+    "grow"
+   ],
+   "why": "{clothes} /kloʊðz/ mở đầu bằng /kl/."
+  },
+  {
+   "q": "Which word begins with /pr/?",
+   "o": [
+    "price",
+    "rice",
+    "plice",
+    "slice"
+   ],
+   "why": "{price} /praɪs/."
+  },
+  {
+   "q": "Which word begins with /ɡr/?",
+   "o": [
+    "group",
+    "club",
+    "plan",
+    "proud"
+   ],
+   "why": "{group} /ɡrup/."
+  },
+  {
+   "q": "I ___ my room this weekend. I've already planned it.",
+   "o": [
+    "am going to paint",
+    "will paint",
+    "paint",
+    "painted"
+   ],
+   "why": "Đã lên kế hoạch → {be going to}."
+  },
+  {
+   "q": "I think people ___ on Mars one day.",
+   "o": [
+    "will live",
+    "are living",
+    "live",
+    "lived"
+   ],
+   "why": "Dự đoán theo ý kiến ({I think}) → {will}."
+  },
+  {
+   "q": "\"This box is so heavy.\" - \"Don't worry. I ___ you.\"",
+   "o": [
+    "will help",
+    "am going to help",
+    "help",
+    "helped"
+   ],
+   "why": "Đề nghị giúp ngay → {will}."
+  },
+  {
+   "q": "Watch out! You ___ fall off that chair!",
+   "o": [
+    "are going to",
+    "will to",
+    "go to",
+    "are"
+   ],
+   "why": "Thấy trước mắt → {be going to}."
+  },
+  {
+   "q": "Choose the passive: \"People recycle paper.\"",
+   "o": [
+    "Paper is recycled.",
+    "Paper recycles.",
+    "Paper is recycle.",
+    "Paper was recycled."
+   ],
+   "why": "Hiện tại đơn → {is + V3}."
+  },
+  {
+   "q": "The rubbish ___ every morning.",
+   "o": [
+    "is collected",
+    "collects",
+    "is collecting",
+    "collected by"
+   ],
+   "why": "Rác được thu gom → {is collected}."
+  },
+  {
+   "q": "A new park ___ next year.",
+   "o": [
+    "will be built",
+    "will build",
+    "is built by",
+    "will built"
+   ],
+   "why": "Bị động tương lai: {will be + V3}."
+  },
+  {
+   "q": "\"What should I do to save energy?\" - \"___\"",
+   "o": [
+    "You should turn off the lights.",
+    "Yes, please.",
+    "You're welcome.",
+    "I'm fine, thanks."
+   ],
+   "why": "Xin lời khuyên → {You should …}."
+  },
+  {
+   "q": "\"Why don't you cycle to school?\" - \"___\"",
+   "o": [
+    "That's a good idea.",
+    "Because I'm not.",
+    "No, thank me.",
+    "Me too, please."
+   ],
+   "why": "Đáp lại gợi ý: {That's a good idea}."
+  },
+  {
+   "q": "In the listening, students must give their names before ___.",
+   "o": [
+    "Thursday",
+    "Saturday",
+    "Sunday",
+    "Tuesday"
+   ],
+   "why": "{before Thursday}."
+  },
+  {
+   "q": "If we reuse bags, we ___ our carbon footprint.",
+   "o": [
+    "reduce",
+    "adopt",
+    "improve",
+    "raise"
+   ],
+   "why": "{reduce}: giảm."
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {"units":[
-{"n": 1, "emoji": "👨‍👩‍👧", "title": "Family Life", "vi": "Cuộc sống gia đình", "color": "#ff8a3d", "grammarShort": "Hiện tại đơn và hiện tại tiếp diễn", "lessons": ["present-simple", "present-continuous", "collocations", "skill-ordering"], "skills": true,
+{"n": 1, "emoji": "👨‍👩‍👧", "title": "Family Life", "vi": "Cuộc sống gia đình", "color": "#ff8a3d", "grammarShort": "Hiện tại đơn và hiện tại tiếp diễn", "lessons": ["present-simple", "present-continuous", "collocations", "skill-ordering"], "skills": true, "full": true,
  "words": [
   ["household chores", "việc nhà", "/ˈhaʊshoʊld tʃɔrz/", "We share the **household chores** at home.", "Nhà tớ cùng nhau chia việc nhà."],
   ["breadwinner", "trụ cột kiếm tiền", "/ˈbredˌwɪnər/", "My mum is the **breadwinner** in our family.", "Mẹ tớ là trụ cột kiếm tiền trong nhà."],
@@ -18,9 +18,11 @@
   ["bond", "sự gắn bó", "/bɑnd/", "Eating together builds a strong family **bond**.", "Ăn cơm cùng nhau tạo nên sự gắn bó gia đình bền chặt."],
   ["appreciate", "trân trọng", "/əˈpriʃiˌeɪt/", "I really **appreciate** my parents' hard work.", "Tớ rất trân trọng sự vất vả của bố mẹ."],
   ["set the table", "dọn bàn ăn", "/set ðə ˈteɪbəl/", "Can you **set the table** for dinner?", "Con dọn bàn ăn tối được không?"],
-  ["character", "tính cách", "/ˈkærəktər/", "Housework helps to build children's **character**.", "Làm việc nhà giúp rèn tính cách cho trẻ."]],
+  ["character", "tính cách", "/ˈkærəktər/", "Housework helps to build children's **character**.", "Làm việc nhà giúp rèn tính cách cho trẻ."],
+  ["heavy lifting", "việc nặng nhọc (khuân vác)", "/ˌhevi ˈlɪftɪŋ/", "My dad does the **heavy lifting** at home.", "Bố tớ làm việc nặng trong nhà."],
+  ["strengthen", "làm bền chặt thêm", "/ˈstreŋθən/", "Family meals **strengthen** our relationship.", "Bữa cơm gia đình làm tình cảm thêm bền chặt."]],
  "grammar": [{"name": "Present simple vs present continuous", "note": "**Ngày nào cũng** → đơn. **Đang** → tiếp diễn.", "ex": "Mum usually cooks, but today Dad is cooking.", "lessons": ["present-simple", "present-continuous"]}, {"name": "Hay gặp trong đề HK1", "note": "Những dạng câu đề học kỳ hay hỏi quanh chủ đề này.", "ex": "Học xong thì qua trang Ôn thi HK1 thử sức.", "lessons": ["collocations", "skill-ordering"]}]},
-{"n": 2, "emoji": "🌍", "title": "Humans and the Environment", "vi": "Con người và môi trường", "color": "#17b26a", "grammarShort": "will, be going to và câu bị động", "lessons": ["future", "passive", "causative", "linking-words"], "skills": true,
+{"n": 2, "emoji": "🌍", "title": "Humans and the Environment", "vi": "Con người và môi trường", "color": "#17b26a", "grammarShort": "will, be going to và câu bị động", "lessons": ["future", "passive", "causative", "linking-words"], "skills": true, "full": true,
  "words": [
   ["carbon footprint", "dấu chân các-bon", "/ˌkɑrbən ˈfʊtprɪnt/", "Cycling to school makes your **carbon footprint** smaller.", "Đạp xe đi học giúp cậu giảm dấu chân các-bon."],
   ["eco-friendly", "thân thiện môi trường", "/ˌikoʊˈfrendli/", "This bag is **eco-friendly**.", "Chiếc túi này thân thiện với môi trường."],
@@ -39,9 +41,11 @@
   ["electricity", "điện", "/ɪˌlekˈtrɪsəti/", "Turn off the fan to save **electricity**.", "Tắt quạt đi để tiết kiệm điện."],
   ["harmful", "có hại", "/ˈhɑrmfəl/", "Smoke from cars is **harmful** to our health.", "Khói xe có hại cho sức khoẻ."],
   ["campaign", "chiến dịch", "/kæmˈpeɪn/", "Our class started a green **campaign**.", "Lớp tớ phát động một chiến dịch xanh."],
-  ["material", "vật liệu", "/məˈtɪriəl/", "This bag is made of natural **material**.", "Cái túi này làm bằng vật liệu tự nhiên."]],
+  ["material", "vật liệu", "/məˈtɪriəl/", "This bag is made of natural **material**.", "Cái túi này làm bằng vật liệu tự nhiên."],
+  ["practical", "thiết thực", "/ˈpræktɪkəl/", "Here are some **practical** tips to save water.", "Đây là vài mẹo thiết thực để tiết kiệm nước."],
+  ["improve", "cải thiện", "/ɪmˈpruv/", "Planting trees can **improve** the air.", "Trồng cây giúp cải thiện không khí."]],
  "grammar": [{"name": "will và be going to", "note": "Vừa nảy ra → {will}. Tính sẵn → {be going to}.", "ex": "We are going to plant trees.", "lessons": ["future"]}, {"name": "Passive voice", "note": "{be + V3}.", "ex": "A lot of energy is wasted every day.", "lessons": ["passive"]}, {"name": "Hay gặp trong đề HK1", "note": "Những dạng câu đề học kỳ hay hỏi quanh chủ đề này.", "ex": "Học xong thì qua trang Ôn thi HK1 thử sức.", "lessons": ["causative", "linking-words"]}]},
-{"n": 3, "emoji": "🎵", "title": "Music", "vi": "Âm nhạc", "color": "#7b5cff", "grammarShort": "Câu ghép; to V và V nguyên mẫu", "lessons": ["compound-infinitive", "verb-patterns", "skill-cloze"], "skills": true,
+{"n": 3, "emoji": "🎵", "title": "Music", "vi": "Âm nhạc", "color": "#7b5cff", "grammarShort": "Câu ghép; to V và V nguyên mẫu", "lessons": ["compound-infinitive", "verb-patterns", "skill-cloze"], "skills": true, "full": true,
  "words": [
   ["perform", "biểu diễn", "/pərˈfɔrm/", "Our class will **perform** on Teachers' Day.", "Lớp tớ sẽ biểu diễn nhân ngày Nhà giáo."],
   ["audience", "khán giả", "/ˈɔdiəns/", "The **audience** clapped loudly.", "Khán giả vỗ tay rất to."],
@@ -60,7 +64,9 @@
   ["stage", "sân khấu", "/steɪdʒ/", "She walked onto the **stage** and smiled.", "Cô ấy bước lên sân khấu và mỉm cười."],
   ["nervous", "hồi hộp, lo lắng", "/ˈnɜrvəs/", "I always feel **nervous** before singing.", "Tớ luôn hồi hộp trước khi hát."],
   ["vote", "bình chọn", "/voʊt/", "Viewers can **vote** for their favourite singer.", "Khán giả có thể bình chọn cho ca sĩ mình thích."],
-  ["release", "phát hành", "/rɪˈlis/", "The band will **release** a new song soon.", "Ban nhạc sắp phát hành bài hát mới."]],
+  ["release", "phát hành", "/rɪˈlis/", "The band will **release** a new song soon.", "Ban nhạc sắp phát hành bài hát mới."],
+  ["festival", "lễ hội", "/ˈfestəvəl/", "Thousands of fans went to the music **festival**.", "Hàng nghìn người hâm mộ đi lễ hội âm nhạc."],
+  ["decorate", "trang trí", "/ˈdekəˌreɪt/", "We will **decorate** the stage tonight.", "Tối nay chúng tớ sẽ trang trí sân khấu."]],
  "grammar": [{"name": "Compound sentences", "note": "Nối hai câu bằng {and, but, or, so}, trước đó thường có dấu phẩy.", "ex": "I love music, but I can't sing.", "lessons": ["compound-infinitive"]}, {"name": "to-infinitive và bare infinitive", "note": "{want, decide, hope + to V}; {make, let + O + V}.", "ex": "My parents let me join the club.", "lessons": ["compound-infinitive"]}, {"name": "Hay gặp trong đề HK1", "note": "Những dạng câu đề học kỳ hay hỏi quanh chủ đề này.", "ex": "Học xong thì qua trang Ôn thi HK1 thử sức.", "lessons": ["verb-patterns", "skill-cloze"]}]},
 {"n": 4, "emoji": "🤝", "title": "For a Better Community", "vi": "Vì cộng đồng tốt đẹp hơn", "color": "#ff5d8f", "grammarShort": "Quá khứ đơn và quá khứ tiếp diễn", "lessons": ["past-simple", "past-continuous", "word-formation", "inversion", "should-have"], "skills": true,
  "words": [

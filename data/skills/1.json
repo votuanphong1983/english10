@@ -103,34 +103,629 @@
   ]
  },
  "writing": {
-  "task": "Viết đoạn 90-120 từ: Why should children do housework? (Vì sao trẻ em nên làm việc nhà?)",
+  "task": "Viết email 100-120 từ kể cho bạn nước ngoài về nếp sinh hoạt của gia đình em (ai thường làm gì, tuần này có gì khác).",
   "outline": [
    [
-    "Câu mở đoạn",
-    "Nêu ý kiến chung.",
-    "In my opinion, children should do housework for several reasons."
+    "Chào hỏi",
+    "Hỏi thăm, giới thiệu chuyện sẽ kể.",
+    "Hi Tom, you asked about my family, so here are some of our routines."
    ],
    [
-    "Lý do 1",
-    "Học kỹ năng sống.",
-    "Firstly, they can learn important life skills such as cooking and cleaning."
+    "Thói quen",
+    "Hiện tại đơn + usually, often, every day.",
+    "My mum usually gets up early and makes breakfast."
    ],
    [
-    "Lý do 2",
-    "Rèn tính trách nhiệm.",
-    "Secondly, doing chores teaches them to be responsible."
+    "Chia việc",
+    "Ai làm gì.",
+    "My dad cleans the house and I do the washing-up after dinner."
    ],
    [
-    "Lý do 3",
-    "Gắn kết gia đình.",
-    "Finally, it helps to strengthen family bonds."
+    "Tuần này",
+    "Hiện tại tiếp diễn cho việc tạm thời.",
+    "This week my dad is cooking because my mum is studying."
    ],
    [
-    "Câu kết",
-    "Nhắc lại ý kiến.",
-    "For these reasons, I believe every child should help at home."
+    "Kết thư",
+    "Hỏi lại bạn.",
+    "What about your family? Write soon."
    ]
   ],
-  "model": "In my opinion, children should do housework for several reasons. Firstly, they can learn important life skills such as cooking and cleaning. These skills are very useful when they live away from home. Secondly, doing chores teaches them to be responsible. A child who takes out the rubbish every day learns that other people depend on him or her. Finally, housework helps to strengthen family bonds because parents and children have more time to talk while they work together. It also makes children appreciate their parents' efforts. For these reasons, I believe every child should help at home."
- }
+  "model": "Hi Tom,\nYou asked about my family, so here are some of our routines. There are four of us. My mum usually gets up early and makes breakfast. My dad takes my sister to school before he goes to work. In the evening, everyone helps. Mum cooks, Dad cleans the house, and I do the washing-up. At weekends, we often visit my grandparents. This week is a bit different. My dad is cooking dinner because my mum is studying for an exam, and we are all learning to like his noodles. What about your family? Write soon.\nBest wishes,\nNam"
+ },
+ "pron": {
+  "focus": "cụm phụ âm /br/, /kr/, /tr/",
+  "how": [
+   "**Cụm phụ âm** là hai phụ âm đọc liền, không chen thêm nguyên âm. Đừng đọc {breakfast} thành \"bơ-rếch-phợt\".",
+   "Mẹo: chuẩn bị sẵn miệng cho âm sau rồi mới bật âm đầu. {/br/} chụm môi rồi bật; {/kr/} bật ở cuống lưỡi; {/tr/} nghe gần giống \"tr\" nhưng tròn môi."
+  ],
+  "groups": [
+   [
+    "/br/",
+    [
+     [
+      "bread",
+      "/bred/",
+      "bánh mì"
+     ],
+     [
+      "breakfast",
+      "/ˈbrekfəst/",
+      "bữa sáng"
+     ],
+     [
+      "brother",
+      "/ˈbrʌðər/",
+      "anh, em trai"
+     ],
+     [
+      "breadwinner",
+      "/ˈbredˌwɪnər/",
+      "trụ cột kinh tế"
+     ]
+    ]
+   ],
+   [
+    "/kr/",
+    [
+     [
+      "cry",
+      "/kraɪ/",
+      "khóc"
+     ],
+     [
+      "crowd",
+      "/kraʊd/",
+      "đám đông"
+     ],
+     [
+      "create",
+      "/kriˈeɪt/",
+      "tạo ra"
+     ],
+     [
+      "cream",
+      "/krim/",
+      "kem"
+     ]
+    ]
+   ],
+   [
+    "/tr/",
+    [
+     [
+      "tree",
+      "/tri/",
+      "cái cây"
+     ],
+     [
+      "train",
+      "/treɪn/",
+      "tàu hoả"
+     ],
+     [
+      "trash",
+      "/træʃ/",
+      "rác"
+     ],
+     [
+      "truck",
+      "/trʌk/",
+      "xe tải"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "My **brother** eats **bread** for **breakfast**.",
+    "Em trai tớ ăn bánh mì bữa sáng."
+   ],
+   [
+    "The baby is **crying** because of the **crowd**.",
+    "Em bé khóc vì đông người."
+   ],
+   [
+    "My dad **tries** to take out the **trash** every night.",
+    "Tối nào bố cũng cố đi đổ rác."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Which word begins with /br/?",
+    "o": [
+     "breakfast",
+     "create",
+     "train",
+     "cream"
+    ],
+    "why": "{breakfast} mở đầu bằng /br/."
+   },
+   {
+    "q": "Which word begins with /kr/?",
+    "o": [
+     "crowd",
+     "bread",
+     "tree",
+     "brother"
+    ],
+    "why": "{crowd} /kraʊd/ mở đầu bằng /kr/."
+   },
+   {
+    "q": "Which word begins with /tr/?",
+    "o": [
+     "truck",
+     "cry",
+     "bread",
+     "create"
+    ],
+    "why": "{truck} /trʌk/."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Một buổi trò chuyện về việc nhà",
+  "audio": "unit/listen-1.mp3",
+  "lines": [
+   [
+    "A",
+    "Welcome to our family talk show. Today, Nam is with us. Nam, how does your family share the housework?",
+    "Chào mừng đến chương trình trò chuyện gia đình. Hôm nay có bạn Nam. Nam ơi, nhà em chia việc nhà thế nào?"
+   ],
+   [
+    "B",
+    "Everyone has a job. My mum usually cooks, and my dad cleans the house.",
+    "Ai cũng có việc. Mẹ em thường nấu ăn, còn bố dọn nhà."
+   ],
+   [
+    "A",
+    "And what about you?",
+    "Còn em thì sao?"
+   ],
+   [
+    "B",
+    "I do the washing-up and take out the rubbish. My sister does the laundry at weekends.",
+    "Em rửa bát và đổ rác. Chị em giặt đồ vào cuối tuần."
+   ],
+   [
+    "A",
+    "Do you ever complain about it?",
+    "Có khi nào em cằn nhằn không?"
+   ],
+   [
+    "B",
+    "I used to. But now I think it helps me learn to be responsible. We also talk a lot while we work.",
+    "Trước thì có. Giờ em thấy nó giúp em có trách nhiệm hơn. Cả nhà cũng nói chuyện nhiều khi làm việc."
+   ],
+   [
+    "A",
+    "This week is different, isn't it?",
+    "Tuần này thì khác nhỉ?"
+   ],
+   [
+    "B",
+    "Yes. My dad is cooking dinner this week because my mum is studying for an exam.",
+    "Vâng. Tuần này bố em đang nấu bữa tối vì mẹ đang ôn thi."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Who usually cooks in Nam's family?",
+    "o": [
+     "His mum",
+     "His dad",
+     "His sister",
+     "Nam"
+    ],
+    "why": "Nam nói {My mum usually cooks}."
+   },
+   {
+    "q": "Which chores does Nam do?",
+    "o": [
+     "Washing-up and taking out the rubbish",
+     "Cooking and cleaning",
+     "Laundry and shopping",
+     "Cleaning and laundry"
+    ],
+    "why": "{I do the washing-up and take out the rubbish}."
+   },
+   {
+    "q": "When does his sister do the laundry?",
+    "o": [
+     "At weekends",
+     "Every evening",
+     "On Mondays",
+     "Every morning"
+    ],
+    "why": "{My sister does the laundry at weekends}."
+   },
+   {
+    "q": "Why is his dad cooking this week?",
+    "o": [
+     "His mum is studying for an exam.",
+     "His mum is away on business.",
+     "His dad loves new recipes.",
+     "His mum is ill."
+    ],
+    "why": "{because my mum is studying for an exam}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Nêu ý kiến",
+  "lines": [
+   [
+    "A",
+    "In my opinion, parents should ask children to help at home.",
+    "Theo tớ, bố mẹ nên bảo con phụ việc nhà."
+   ],
+   [
+    "B",
+    "I agree. It teaches them useful skills.",
+    "Đồng ý. Nó dạy các bạn ấy kỹ năng có ích."
+   ],
+   [
+    "A",
+    "I also think boys should cook as much as girls.",
+    "Tớ còn nghĩ con trai nên nấu ăn nhiều như con gái."
+   ],
+   [
+    "B",
+    "That's true. But I don't think young children should use sharp knives.",
+    "Đúng. Nhưng tớ không nghĩ trẻ nhỏ nên dùng dao sắc."
+   ]
+  ],
+  "phrases": [
+   [
+    "In my opinion, …",
+    "Theo tớ, …"
+   ],
+   [
+    "I think / I don't think …",
+    "Tớ nghĩ / Tớ không nghĩ …"
+   ],
+   [
+    "I agree. / That's true.",
+    "Đồng ý. / Đúng vậy."
+   ],
+   [
+    "I'm not sure about that.",
+    "Cái đó tớ không chắc."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Giá trị gia đình",
+  "paras": [
+   [
+    "In many Vietnamese families, three generations live together. Children learn to respect the elderly and to help each other.",
+    "Nhiều gia đình Việt có ba thế hệ sống chung. Con cháu học cách kính trọng người già và giúp đỡ nhau."
+   ],
+   [
+    "In the UK, many families also value good manners, honesty and time together, such as a family meal at the weekend.",
+    "Ở Anh, nhiều gia đình cũng coi trọng phép lịch sự, sự trung thực và thời gian bên nhau, ví dụ bữa cơm cuối tuần."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What do many British families value, according to the text?",
+    "o": [
+     "good manners and honesty",
+     "working at night",
+     "living far apart",
+     "eating alone"
+    ],
+    "why": "Đoạn 2: {good manners, honesty and time together}."
+   },
+   {
+    "q": "How many generations often live together in many Vietnamese families?",
+    "o": [
+     "three",
+     "one",
+     "five",
+     "six"
+    ],
+    "why": "{three generations live together}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which word does NOT have a consonant blend at the beginning?",
+     "o": [
+      "kitchen",
+      "breakfast",
+      "crowd",
+      "train"
+     ],
+     "why": "{kitchen} chỉ mở đầu bằng một phụ âm /k/."
+    },
+    {
+     "q": "Which pair starts with the same blend?",
+     "o": [
+      "bread – brother",
+      "bread – cream",
+      "tree – cry",
+      "crowd – truck"
+     ],
+     "why": "{bread} và {brother} cùng /br/."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "A person who earns money for the family is a ___.",
+     "o": [
+      "breadwinner",
+      "homemaker",
+      "victim",
+      "volunteer"
+     ],
+     "why": "{breadwinner}: người kiếm tiền chính."
+    },
+    {
+     "q": "Please ___ the table before dinner.",
+     "o": [
+      "set",
+      "do",
+      "make up",
+      "take out"
+     ],
+     "why": "Cụm cố định {set the table}."
+    },
+    {
+     "q": "Who ___ the laundry in your house?",
+     "o": [
+      "does",
+      "makes",
+      "takes",
+      "plays"
+     ],
+     "why": "{do the laundry}."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "My mother ___ dinner every day.",
+     "o": [
+      "cooks",
+      "is cooking",
+      "cook",
+      "cooking"
+     ],
+     "why": "{every day} → hiện tại đơn, chủ ngữ số ít thêm -s."
+    },
+    {
+     "q": "Be quiet! The baby ___.",
+     "o": [
+      "is sleeping",
+      "sleeps",
+      "sleep",
+      "slept"
+     ],
+     "why": "{Be quiet!} → đang xảy ra → hiện tại tiếp diễn."
+    },
+    {
+     "q": "I ___ what you mean.",
+     "o": [
+      "understand",
+      "am understanding",
+      "understands",
+      "understanding"
+     ],
+     "why": "{understand} là động từ trạng thái, không dùng tiếp diễn."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "The person who stays at home to look after the house and family is a ___.",
+   "o": [
+    "homemaker",
+    "breadwinner",
+    "judge",
+    "pilot"
+   ],
+   "why": "{homemaker}: người nội trợ."
+  },
+  {
+   "q": "Sharing housework helps children learn to take ___.",
+   "o": [
+    "responsibility",
+    "rubbish",
+    "groceries",
+    "routine"
+   ],
+   "why": "{take responsibility}: chịu trách nhiệm."
+  },
+  {
+   "q": "It's your turn to ___ out the rubbish.",
+   "o": [
+    "take",
+    "do",
+    "make",
+    "set"
+   ],
+   "why": "{take out the rubbish}."
+  },
+  {
+   "q": "Dad is going to the supermarket to buy ___.",
+   "o": [
+    "groceries",
+    "laundry",
+    "gratitude",
+    "chores"
+   ],
+   "why": "{groceries}: thực phẩm, đồ tạp hoá."
+  },
+  {
+   "q": "Eating together helps to ___ family bonds.",
+   "o": [
+    "strengthen",
+    "split",
+    "suffer",
+    "set"
+   ],
+   "why": "{strengthen family bonds}: thắt chặt tình cảm."
+  },
+  {
+   "q": "Children should learn to show ___ to their parents.",
+   "o": [
+    "gratitude",
+    "grocery",
+    "laundry",
+    "rubbish"
+   ],
+   "why": "{show gratitude}: bày tỏ lòng biết ơn."
+  },
+  {
+   "q": "Which word begins with /tr/?",
+   "o": [
+    "trash",
+    "crash",
+    "brush",
+    "crush"
+   ],
+   "why": "{trash} /træʃ/."
+  },
+  {
+   "q": "Which word begins with /br/?",
+   "o": [
+    "bright",
+    "right",
+    "fright",
+    "tight"
+   ],
+   "why": "{bright} mở đầu bằng /br/."
+  },
+  {
+   "q": "Which word begins with /kr/?",
+   "o": [
+    "cry",
+    "try",
+    "dry",
+    "fry"
+   ],
+   "why": "{cry} /kraɪ/."
+  },
+  {
+   "q": "Look! Your brother ___ the floor.",
+   "o": [
+    "is mopping",
+    "mops",
+    "mop",
+    "mopped"
+   ],
+   "why": "{Look!} → hiện tại tiếp diễn."
+  },
+  {
+   "q": "We usually ___ our grandparents on Sundays.",
+   "o": [
+    "visit",
+    "are visiting",
+    "visits",
+    "visiting"
+   ],
+   "why": "{usually} → hiện tại đơn, {we} + V."
+  },
+  {
+   "q": "Lan ___ the cooking today because her mum is ill.",
+   "o": [
+    "is doing",
+    "does",
+    "do",
+    "doing"
+   ],
+   "why": "Việc tạm thời hôm nay → {is doing}."
+  },
+  {
+   "q": "___ your father often help with the housework?",
+   "o": [
+    "Does",
+    "Is",
+    "Do",
+    "Are"
+   ],
+   "why": "Câu hỏi hiện tại đơn, chủ ngữ số ít → {Does}."
+  },
+  {
+   "q": "She ___ like doing the washing-up.",
+   "o": [
+    "doesn't",
+    "isn't",
+    "don't",
+    "aren't"
+   ],
+   "why": "Phủ định hiện tại đơn, {she} → {doesn't}."
+  },
+  {
+   "q": "At the moment, my parents ___ the garden.",
+   "o": [
+    "are cleaning",
+    "clean",
+    "cleans",
+    "is cleaning"
+   ],
+   "why": "{At the moment} + chủ ngữ số nhiều → {are cleaning}."
+  },
+  {
+   "q": "I ___ this new recipe is great.",
+   "o": [
+    "think",
+    "am thinking",
+    "thinks",
+    "thinking"
+   ],
+   "why": "{think} chỉ ý kiến → không dùng tiếp diễn."
+  },
+  {
+   "q": "\"In my opinion, men should do housework.\" - \"___\"",
+   "o": [
+    "I agree. It's fair.",
+    "You're welcome.",
+    "Never mind.",
+    "Nice to meet you."
+   ],
+   "why": "Đáp lại ý kiến: {I agree}."
+  },
+  {
+   "q": "Which sentence gives an opinion?",
+   "o": [
+    "I think chores are useful.",
+    "Dinner is at seven.",
+    "My sister is ten.",
+    "We have a new fridge."
+   ],
+   "why": "{I think …} là câu nêu ý kiến."
+  },
+  {
+   "q": "In the listening, Nam says chores help him learn to be ___.",
+   "o": [
+    "responsible",
+    "famous",
+    "rich",
+    "quiet"
+   ],
+   "why": "{it helps me learn to be responsible}."
+  },
+  {
+   "q": "A family with grandparents, parents and children has three ___.",
+   "o": [
+    "generations",
+    "breadwinners",
+    "routines",
+    "benefits"
+   ],
+   "why": "{generation}: thế hệ."
+  }
+ ]
 }
