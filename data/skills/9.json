@@ -103,34 +103,570 @@
   ]
  },
  "writing": {
-  "task": "Viết đoạn 90-120 từ về một vấn đề môi trường và cách giải quyết (rác nhựa).",
+  "task": "Viết đoạn 120-150 từ: What can we do to save elephants? (Chúng ta làm gì để cứu loài voi?)",
   "outline": [
    [
     "Câu mở đoạn",
     "Nêu vấn đề.",
-    "Plastic waste is a serious environmental problem today."
+    "Elephants are in danger, but there are several things we can do to save them."
    ],
    [
-    "Hậu quả",
-    "Ảnh hưởng gì.",
-    "It pollutes rivers and kills many sea animals."
+    "Vấn đề",
+    "Vì sao.",
+    "Many are killed for their ivory, and they are losing their habitat."
    ],
    [
     "Giải pháp 1",
-    "Cá nhân.",
-    "To solve this problem, we should reduce the use of single-use plastic."
+    "Không mua ngà.",
+    "First, people should never buy products made from ivory."
    ],
    [
     "Giải pháp 2",
-    "Cộng đồng.",
-    "Local governments can also put more recycling bins in public places."
+    "Bảo vệ rừng.",
+    "Second, governments should protect forests and punish illegal hunters."
    ],
    [
     "Câu kết",
     "Kêu gọi.",
-    "Small actions can make a big difference."
+    "If we act now, future generations will still be able to see these animals."
    ]
   ],
-  "model": "Plastic waste is a serious environmental problem today. Millions of bags, bottles and straws are thrown away every day, and many of them end up in rivers and oceans. Plastic pollutes the water and kills turtles, fish and sea birds that eat it by mistake. To solve this problem, we should reduce the use of single-use plastic. For example, we can carry cloth bags and refillable bottles. Schools can organise clean-up days, and local governments can put more recycling bins in public places. Shops should also offer paper or cloth bags. If everyone takes these small actions, they can make a big difference."
- }
+  "model": "Elephants are in danger, but there are several things we can do to save them. Many elephants are killed for their ivory, and they are also losing their habitat because forests are being cut down. First, people should never buy products made from ivory. If nobody buys them, hunters will have no reason to kill elephants. Second, governments should protect forests, create more national parks and give strict punishments to illegal hunters. Third, local people need help so that they can live peacefully near wild elephants and protect their crops without hurting them. Students can also join in by sharing information and raising money for wildlife organisations. If we act now, future generations will still be able to see these wonderful animals."
+ },
+ "pron": {
+  "focus": "nhịp điệu câu",
+  "how": [
+   "Tiếng Anh đọc theo **nhịp**: các âm được nhấn cách nhau khá đều, các âm không nhấn ở giữa bị đọc **nhanh và gọn** lại.",
+   "Vì vậy {CATS EAT FISH} và {the CATS will EAT the FISH} mất thời gian gần bằng nhau.",
+   "Đọc thử các câu dưới, vỗ tay ở từ tô đậm."
+  ],
+  "groups": [
+   [
+    "Từ để luyện nhịp",
+    [
+     [
+      "forest",
+      "/ˈfɔrəst/",
+      "rừng"
+     ],
+     [
+      "animal",
+      "/ˈænəməl/",
+      "động vật"
+     ],
+     [
+      "pollution",
+      "/pəˈluʃən/",
+      "ô nhiễm"
+     ],
+     [
+      "protect",
+      "/prəˈtekt/",
+      "bảo vệ"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "**Trees** **clean** **air**.",
+    "Cây làm sạch không khí."
+   ],
+   [
+    "The **trees** can **clean** the **air**.",
+    "Cây có thể làm sạch không khí."
+   ],
+   [
+    "We **need** to **save** the **animals** in the **forest**.",
+    "Chúng ta cần cứu các con vật trong rừng."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "In English rhythm, which syllables are said more quickly?",
+    "o": [
+     "unstressed syllables",
+     "stressed syllables",
+     "the last syllables only",
+     "none of them"
+    ],
+    "why": "Âm không nhấn đọc nhanh, gọn."
+   },
+   {
+    "q": "How many stressed words are there in \"The **dogs** can **run** in the **park**\"?",
+    "o": [
+     "three",
+     "one",
+     "five",
+     "seven"
+    ],
+    "why": "{dogs, run, park}."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Dự án cứu động vật nguy cấp",
+  "audio": "unit/listen-9.mp3",
+  "lines": [
+   [
+    "A",
+    "Our group is doing a project on saving endangered animals.",
+    "Nhóm mình đang làm dự án cứu động vật nguy cấp."
+   ],
+   [
+    "B",
+    "Which animal did you choose?",
+    "Các cậu chọn con gì?"
+   ],
+   [
+    "A",
+    "We chose the saola. It is a very rare animal that lives in the forests of Viet Nam and Laos.",
+    "Bọn mình chọn sao la. Đó là loài rất hiếm sống trong rừng Việt Nam và Lào."
+   ],
+   [
+    "B",
+    "Why is it in danger?",
+    "Sao nó bị đe doạ?"
+   ],
+   [
+    "A",
+    "Because of illegal hunting and the loss of its habitat.",
+    "Vì săn bắt trái phép và mất môi trường sống."
+   ],
+   [
+    "B",
+    "What are you going to do?",
+    "Các cậu định làm gì?"
+   ],
+   [
+    "A",
+    "We will make posters, give a talk at school and collect money for a wildlife centre.",
+    "Bọn mình sẽ làm áp phích, thuyết trình ở trường và quyên tiền cho trung tâm cứu hộ."
+   ],
+   [
+    "B",
+    "That sounds great. Can I join you?",
+    "Nghe hay đó. Tớ tham gia được không?"
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What is the project about?",
+    "o": [
+     "Saving endangered animals",
+     "Cleaning beaches",
+     "Saving electricity",
+     "Planting rice"
+    ],
+    "why": "{a project on saving endangered animals}."
+   },
+   {
+    "q": "Which animal did the group choose?",
+    "o": [
+     "The saola",
+     "The elephant",
+     "The sea turtle",
+     "The tiger"
+    ],
+    "why": "{We chose the saola}."
+   },
+   {
+    "q": "Why is the animal in danger?",
+    "o": [
+     "Illegal hunting and habitat loss",
+     "Very cold winters",
+     "Too many tourists",
+     "A lack of posters"
+    ],
+    "why": "{illegal hunting and the loss of its habitat}."
+   },
+   {
+    "q": "What will the group NOT do?",
+    "o": [
+     "Buy an animal",
+     "Make posters",
+     "Give a talk",
+     "Collect money"
+    ],
+    "why": "Bài không nói mua con vật."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Xin lỗi và đáp lại",
+  "lines": [
+   [
+    "A",
+    "I'm sorry I forgot to bring the posters.",
+    "Xin lỗi, tớ quên mang áp phích."
+   ],
+   [
+    "B",
+    "That's all right. We can put them up tomorrow.",
+    "Không sao. Mai dán cũng được."
+   ],
+   [
+    "A",
+    "I apologise for being late, too.",
+    "Tớ cũng xin lỗi vì đến muộn."
+   ],
+   [
+    "B",
+    "Don't worry about it. Let's start.",
+    "Đừng bận tâm. Bắt đầu thôi."
+   ]
+  ],
+  "phrases": [
+   [
+    "I'm sorry (that) …",
+    "Tớ xin lỗi …"
+   ],
+   [
+    "I apologise for + V-ing",
+    "Tôi xin lỗi vì …"
+   ],
+   [
+    "That's all right. / Never mind.",
+    "Không sao."
+   ],
+   [
+    "Don't worry about it.",
+    "Đừng bận tâm."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Giờ Trái Đất",
+  "paras": [
+   [
+    "Earth Hour is an event organised by WWF. It began in Sydney, Australia, in 2007.",
+    "Giờ Trái Đất là sự kiện do WWF tổ chức, bắt đầu ở Sydney, Úc, năm 2007."
+   ],
+   [
+    "On a Saturday evening in March, people around the world turn off unnecessary lights for one hour.",
+    "Vào một tối thứ Bảy trong tháng Ba, người khắp thế giới tắt đèn không cần thiết trong một giờ."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Where did Earth Hour begin?",
+    "o": [
+     "In Sydney",
+     "In London",
+     "In Ha Noi",
+     "In Paris"
+    ],
+    "why": "{It began in Sydney}."
+   },
+   {
+    "q": "What do people do during Earth Hour?",
+    "o": [
+     "Turn off unnecessary lights",
+     "Plant a hundred trees",
+     "Stop eating meat",
+     "Buy new lamps"
+    ],
+    "why": "{turn off unnecessary lights}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which words are stressed in \"We must protect the forest\"?",
+     "o": [
+      "protect and forest",
+      "we and the",
+      "only the",
+      "only we"
+     ],
+     "why": "Từ mang nghĩa {protect, forest} được nhấn."
+    },
+    {
+     "q": "Unstressed words in a sentence are usually said ___.",
+     "o": [
+      "quickly and softly",
+      "very loudly",
+      "very slowly",
+      "in a high voice"
+     ],
+     "why": "Đó là nhịp tiếng Anh."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "Cutting down forests is called ___.",
+     "o": [
+      "deforestation",
+      "biodiversity",
+      "extinction",
+      "pollution"
+     ],
+     "why": "{deforestation}: phá rừng."
+    },
+    {
+     "q": "Pandas were once an ___ species.",
+     "o": [
+      "endangered",
+      "illegal",
+      "extinct",
+      "environmental"
+     ],
+     "why": "{endangered species}: loài nguy cấp."
+    },
+    {
+     "q": "The forest is the ___ of many animals.",
+     "o": [
+      "habitat",
+      "consequence",
+      "climate",
+      "pollution"
+     ],
+     "why": "{habitat}: nơi sống."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "\"I am busy,\" she said. → She said she ___ busy.",
+     "o": [
+      "was",
+      "is",
+      "has been being",
+      "will be"
+     ],
+     "why": "Lùi thì: {am → was}."
+    },
+    {
+     "q": "\"We will help,\" they said. → They said they ___ help.",
+     "o": [
+      "would",
+      "will",
+      "shall",
+      "are"
+     ],
+     "why": "{will → would}."
+    },
+    {
+     "q": "He told me, \"I saw a sea turtle.\" → He told me he ___ a sea turtle.",
+     "o": [
+      "had seen",
+      "has seen",
+      "sees",
+      "was see"
+     ],
+     "why": "Quá khứ đơn → quá khứ hoàn thành."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "Factories cause air ___.",
+   "o": [
+    "pollution",
+    "pollute",
+    "polluted",
+    "pollutant of"
+   ],
+   "why": "Cần danh từ."
+  },
+  {
+   "q": "Many animals are losing their ___.",
+   "o": [
+    "habitats",
+    "issues",
+    "balances",
+    "consequences"
+   ],
+   "why": "{habitat}: môi trường sống."
+  },
+  {
+   "q": "If we don't act, many species will face ___.",
+   "o": [
+    "extinction",
+    "biodiversity",
+    "protection",
+    "balance"
+   ],
+   "why": "{extinction}: tuyệt chủng."
+  },
+  {
+   "q": "Hunting these animals is ___.",
+   "o": [
+    "illegal",
+    "legal duty",
+    "endangered",
+    "protected"
+   ],
+   "why": "{illegal}: trái pháp luật."
+  },
+  {
+   "q": "Coral reefs are an important ___.",
+   "o": [
+    "ecosystem",
+    "pollution",
+    "deforestation",
+    "extinction"
+   ],
+   "why": "{ecosystem}: hệ sinh thái."
+  },
+  {
+   "q": "___ change is causing more floods.",
+   "o": [
+    "Climate",
+    "Wildlife",
+    "Habitat",
+    "Species"
+   ],
+   "why": "{climate change}."
+  },
+  {
+   "q": "Some animals cannot ___ in polluted water.",
+   "o": [
+    "survive",
+    "protect",
+    "release",
+    "balance"
+   ],
+   "why": "{survive}: sống sót."
+  },
+  {
+   "q": "In a rhythmic English sentence, ___ words carry the beat.",
+   "o": [
+    "stressed",
+    "unstressed",
+    "silent",
+    "the shortest"
+   ],
+   "why": "Nhịp rơi vào từ được nhấn."
+  },
+  {
+   "q": "\"I love animals,\" Lan said. → Lan said that she ___ animals.",
+   "o": [
+    "loved",
+    "love",
+    "loving",
+    "has love"
+   ],
+   "why": "{love → loved}."
+  },
+  {
+   "q": "\"We are planting trees,\" they said. → They said they ___ trees.",
+   "o": [
+    "were planting",
+    "are planting",
+    "planted",
+    "was planting"
+   ],
+   "why": "{are planting → were planting}."
+  },
+  {
+   "q": "\"I have joined a club,\" Nam said. → Nam said he ___ a club.",
+   "o": [
+    "had joined",
+    "has joined",
+    "joins",
+    "was join"
+   ],
+   "why": "{have joined → had joined}."
+  },
+  {
+   "q": "\"I can swim,\" she said. → She said she ___ swim.",
+   "o": [
+    "could",
+    "can",
+    "may",
+    "is able"
+   ],
+   "why": "{can → could}."
+  },
+  {
+   "q": "\"I'll do it tomorrow,\" he said. → He said he would do it ___.",
+   "o": [
+    "the next day",
+    "tomorrow",
+    "yesterday",
+    "the day before"
+   ],
+   "why": "{tomorrow → the next day}."
+  },
+  {
+   "q": "\"We saw it yesterday,\" they said. → They said they had seen it ___.",
+   "o": [
+    "the day before",
+    "yesterday",
+    "the next day",
+    "tomorrow"
+   ],
+   "why": "{yesterday → the day before}."
+  },
+  {
+   "q": "She ___ me that she was a volunteer.",
+   "o": [
+    "told",
+    "said",
+    "spoke",
+    "talked"
+   ],
+   "why": "{tell sb that …}; {say} không đi thẳng với người."
+  },
+  {
+   "q": "\"I'm sorry I'm late.\" - \"___\"",
+   "o": [
+    "That's all right.",
+    "Yes, please.",
+    "You're welcome to.",
+    "Good luck."
+   ],
+   "why": "Đáp lại lời xin lỗi."
+  },
+  {
+   "q": "I apologise ___ your book.",
+   "o": [
+    "for losing",
+    "to lose",
+    "of lose",
+    "for lose"
+   ],
+   "why": "{apologise for + V-ing}."
+  },
+  {
+   "q": "In the listening, the group will give a ___ at school.",
+   "o": [
+    "talk",
+    "party",
+    "test",
+    "concert"
+   ],
+   "why": "{give a talk}."
+  },
+  {
+   "q": "Earth Hour is organised by ___.",
+   "o": [
+    "WWF",
+    "FAO",
+    "WTO",
+    "APEC"
+   ],
+   "why": "{organised by WWF}."
+  },
+  {
+   "q": "We should ___ the environment for future generations.",
+   "o": [
+    "protect",
+    "pollute",
+    "destroy",
+    "endanger"
+   ],
+   "why": "{protect}: bảo vệ."
+  }
+ ]
 }

@@ -103,34 +103,605 @@
   ]
  },
  "writing": {
-  "task": "Viết đoạn 90-120 từ về ưu điểm của học trực tuyến.",
+  "task": "Viết đoạn 120-150 từ về lợi ích của học kết hợp (blended learning).",
   "outline": [
    [
     "Câu mở đoạn",
-    "Nêu chủ đề.",
-    "Online learning has several advantages for students."
+    "Định nghĩa ngắn.",
+    "Blended learning, which mixes online study with face-to-face classes, has many benefits."
    ],
    [
-    "Ưu điểm 1",
-    "Linh hoạt thời gian.",
-    "First, students can study at any time that suits them."
+    "Lợi ích 1",
+    "Chủ động thời gian, xem lại được.",
+    "Firstly, students can watch online lessons as many times as they need."
    ],
    [
-    "Ưu điểm 2",
-    "Tiết kiệm đi lại.",
-    "Second, they do not have to spend time travelling."
+    "Lợi ích 2",
+    "Lớp học có thời gian thảo luận.",
+    "Secondly, class time can be used for discussion and teamwork."
    ],
    [
-    "Ưu điểm 3",
-    "Xem lại bài.",
-    "Third, they can watch recorded lessons again."
+    "Lợi ích 3",
+    "Rèn kỹ năng số, tự học.",
+    "Finally, it helps students develop digital skills and study independently."
    ],
    [
     "Câu kết",
-    "Lưu ý.",
-    "However, they need to be disciplined to avoid distractions."
+    "Nhắc lại.",
+    "For these reasons, I think blended learning is a good way to study."
    ]
   ],
-  "model": "Online learning has several advantages for students. First, they can study at any time that suits them, so it is easier to make their own schedule. Second, they do not have to spend time travelling to class, which saves both time and money. Third, they can watch recorded lessons again if there is something that they do not understand. They can also find a lot of useful materials on the Internet. In addition, students who are shy may feel more comfortable when they type their questions. However, they need to be disciplined to avoid distractions such as games and social media, and they should take breaks to protect their eyes."
- }
+  "model": "Blended learning, which mixes online study with face-to-face classes, has many benefits. Firstly, students can watch online lessons at home as many times as they need, so those who learn more slowly do not have to worry. They can also choose a time that suits their schedule. Secondly, class time can be used for discussion, teamwork and practice, and teachers can help the students who have difficulties. Finally, this method helps students develop digital skills and learn how to study independently, which will be very useful at university. Of course, there are some problems, such as poor internet connection or distraction from games. However, with a clear plan, these problems can be solved. For these reasons, I believe blended learning is an effective way to study."
+ },
+ "pron": {
+  "focus": "trọng âm câu",
+  "how": [
+   "Trong câu, **từ mang nghĩa** được đọc nhấn: danh từ, động từ chính, tính từ, trạng từ, từ để hỏi, từ phủ định.",
+   "**Từ ngữ pháp** đọc nhẹ, lướt: mạo từ, giới từ, đại từ, trợ động từ, liên từ.",
+   "Trong các câu dưới, từ tô đậm là từ được nhấn."
+  ],
+  "groups": [
+   [
+    "Từ thường được nhấn",
+    [
+     [
+      "homework",
+      "/ˈhoʊmˌwɜrk/",
+      "bài tập (danh từ)"
+     ],
+     [
+      "prepare",
+      "/prɪˈper/",
+      "chuẩn bị (động từ chính)"
+     ],
+     [
+      "useful",
+      "/ˈjusfəl/",
+      "hữu ích (tính từ)"
+     ],
+     [
+      "never",
+      "/ˈnevər/",
+      "không bao giờ (phủ định)"
+     ]
+    ]
+   ],
+   [
+    "Từ thường đọc lướt",
+    [
+     [
+      "the",
+      "/ðə/",
+      "mạo từ"
+     ],
+     [
+      "to",
+      "/tə/",
+      "giới từ"
+     ],
+     [
+      "can",
+      "/kən/",
+      "trợ động từ"
+     ],
+     [
+      "and",
+      "/ənd/",
+      "liên từ"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "I can **watch** the **videos** at **home**.",
+    "Tớ có thể xem video ở nhà."
+   ],
+   [
+    "**What** do you **think** of **online** **learning**?",
+    "Cậu nghĩ gì về học trực tuyến?"
+   ],
+   [
+    "We **don't** **use** our **phones** in the **exam**.",
+    "Chúng tớ không dùng điện thoại khi thi."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Which word is usually NOT stressed in a sentence?",
+    "o": [
+     "the",
+     "teacher",
+     "study",
+     "new"
+    ],
+    "why": "Mạo từ đọc lướt."
+   },
+   {
+    "q": "In \"She studies English at night\", which word is usually weak?",
+    "o": [
+     "at",
+     "studies",
+     "English",
+     "night"
+    ],
+    "why": "Giới từ {at} đọc nhẹ."
+   },
+   {
+    "q": "Which words are usually stressed in \"Can you send me the lesson?\"",
+    "o": [
+     "send, lesson",
+     "can, you",
+     "me, the",
+     "you, me"
+    ],
+    "why": "Động từ chính và danh từ được nhấn."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Chuẩn bị cho tiết học đảo ngược",
+  "audio": "unit/listen-8.mp3",
+  "lines": [
+   [
+    "A",
+    "Hi Minh. Have you prepared for tomorrow's history lesson?",
+    "Chào Minh. Cậu chuẩn bị bài sử ngày mai chưa?"
+   ],
+   [
+    "B",
+    "Not yet. What do we have to do?",
+    "Chưa. Phải làm gì thế?"
+   ],
+   [
+    "A",
+    "Our teacher wants us to watch a short video at home before class.",
+    "Cô muốn mình xem một video ngắn ở nhà trước khi lên lớp."
+   ],
+   [
+    "B",
+    "How long is it?",
+    "Video dài bao lâu?"
+   ],
+   [
+    "A",
+    "About ten minutes. Then we write down two questions about it.",
+    "Khoảng mười phút. Rồi mình ghi hai câu hỏi về nó."
+   ],
+   [
+    "B",
+    "And what will we do in class?",
+    "Thế trên lớp làm gì?"
+   ],
+   [
+    "A",
+    "We'll discuss the questions in groups. I like it because we have more time to talk.",
+    "Mình thảo luận các câu hỏi theo nhóm. Tớ thích vì có nhiều thời gian trao đổi hơn."
+   ],
+   [
+    "B",
+    "OK. I'll watch it tonight after dinner.",
+    "Được. Tối nay ăn cơm xong tớ xem."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What must they do before class?",
+    "o": [
+     "Watch a short video",
+     "Read a whole book",
+     "Take a test",
+     "Write an essay"
+    ],
+    "why": "{watch a short video at home before class}."
+   },
+   {
+    "q": "How long is the video?",
+    "o": [
+     "About ten minutes",
+     "About two minutes",
+     "About an hour",
+     "Half an hour"
+    ],
+    "why": "{About ten minutes}."
+   },
+   {
+    "q": "How many questions do they write down?",
+    "o": [
+     "Two",
+     "Ten",
+     "Five",
+     "None"
+    ],
+    "why": "{two questions}."
+   },
+   {
+    "q": "Why does A like this way of learning?",
+    "o": [
+     "There is more time to talk in class.",
+     "There is no homework.",
+     "The video is funny.",
+     "Classes are shorter."
+    ],
+    "why": "{we have more time to talk}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Hướng dẫn cài ứng dụng học",
+  "lines": [
+   [
+    "A",
+    "Can you show me how to install this study app?",
+    "Cậu chỉ tớ cài ứng dụng học này được không?"
+   ],
+   [
+    "B",
+    "Sure. First, open the app store and type its name.",
+    "Được. Đầu tiên mở kho ứng dụng và gõ tên nó."
+   ],
+   [
+    "A",
+    "OK. What next?",
+    "Rồi. Tiếp theo?"
+   ],
+   [
+    "B",
+    "Then tap the install button. After that, create an account and you can start.",
+    "Bấm nút cài đặt. Sau đó tạo tài khoản là dùng được."
+   ]
+  ],
+  "phrases": [
+   [
+    "Can you show me how to …?",
+    "Chỉ tớ cách … được không?"
+   ],
+   [
+    "First, …",
+    "Đầu tiên, …"
+   ],
+   [
+    "Then … / After that …",
+    "Rồi … / Sau đó …"
+   ],
+   [
+    "Finally, …",
+    "Cuối cùng, …"
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Trường học hiện đại",
+  "paras": [
+   [
+    "In many modern schools, students learn with tablets and interactive boards, and they often work on projects in groups.",
+    "Ở nhiều trường hiện đại, học sinh học bằng máy tính bảng và bảng tương tác, và thường làm dự án theo nhóm."
+   ],
+   [
+    "Some classes also take place outdoors, where children can learn from the real world.",
+    "Một số giờ học còn diễn ra ngoài trời để các em học từ đời thực."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What do students often work on in groups?",
+    "o": [
+     "projects",
+     "exams",
+     "uniforms",
+     "bus tickets"
+    ],
+    "why": "{work on projects in groups}."
+   },
+   {
+    "q": "Where do some classes also take place?",
+    "o": [
+     "outdoors",
+     "on planes",
+     "in shops",
+     "underground"
+    ],
+    "why": "{take place outdoors}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which word is usually stressed?",
+     "o": [
+      "library",
+      "a",
+      "of",
+      "to"
+     ],
+     "why": "Danh từ được nhấn."
+    },
+    {
+     "q": "In \"I will call you tonight\", which words are stressed?",
+     "o": [
+      "call, tonight",
+      "I, will",
+      "will, you",
+      "you, I"
+     ],
+     "why": "Động từ chính và trạng từ."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "In a ___ classroom, students study new lessons at home first.",
+     "o": [
+      "flipped",
+      "outdoor",
+      "digital-free",
+      "real"
+     ],
+     "why": "{flipped classroom}: lớp học đảo ngược."
+    },
+    {
+     "q": "Phone games can be a ___ when you study.",
+     "o": [
+      "distraction",
+      "discussion",
+      "strategy",
+      "material"
+     ],
+     "why": "{distraction}: thứ làm mất tập trung."
+    },
+    {
+     "q": "I can't ___ on my homework with the TV on.",
+     "o": [
+      "concentrate",
+      "exchange",
+      "prepare",
+      "schedule"
+     ],
+     "why": "{concentrate on}: tập trung vào."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "The girl ___ sits next to me is good at maths.",
+     "o": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "why": "Người, làm chủ ngữ → {who}."
+    },
+    {
+     "q": "This is the app ___ helps me learn words.",
+     "o": [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     "why": "Vật → {which}."
+    },
+    {
+     "q": "The boy ___ laptop was stolen is very sad.",
+     "o": [
+      "whose",
+      "who",
+      "which",
+      "that"
+     ],
+     "why": "Sở hữu → {whose}."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "Blended learning mixes online lessons with ___ classes.",
+   "o": [
+    "face-to-face",
+    "real-estate",
+    "single-use",
+    "remote-control"
+   ],
+   "why": "{face-to-face}: trực tiếp."
+  },
+  {
+   "q": "Our teacher gives us the reading ___ before the lesson.",
+   "o": [
+    "material",
+    "distraction",
+    "teamwork",
+    "schedule of"
+   ],
+   "why": "{material}: tài liệu."
+  },
+  {
+   "q": "We had a lively ___ about the video.",
+   "o": [
+    "discussion",
+    "device",
+    "resource",
+    "focus"
+   ],
+   "why": "{discussion}: cuộc thảo luận."
+  },
+  {
+   "q": "You need a good ___ to remember new words.",
+   "o": [
+    "strategy",
+    "distraction",
+    "outdoor",
+    "exchange"
+   ],
+   "why": "{strategy}: chiến lược."
+  },
+  {
+   "q": "Group work improves our ___ skills.",
+   "o": [
+    "teamwork",
+    "online",
+    "digital-free",
+    "prepare"
+   ],
+   "why": "{teamwork skills}."
+  },
+  {
+   "q": "A tablet is a ___ device.",
+   "o": [
+    "digital",
+    "digit",
+    "digitally",
+    "digits"
+   ],
+   "why": "Cần tính từ."
+  },
+  {
+   "q": "Which word is usually weak in a sentence?",
+   "o": [
+    "of",
+    "book",
+    "happy",
+    "quickly"
+   ],
+   "why": "Giới từ đọc lướt."
+  },
+  {
+   "q": "Which word is usually stressed in a sentence?",
+   "o": [
+    "where",
+    "the",
+    "to",
+    "and"
+   ],
+   "why": "Từ để hỏi được nhấn."
+  },
+  {
+   "q": "In \"The students are reading in the library\", which pair is stressed?",
+   "o": [
+    "reading, library",
+    "the, are",
+    "are, in",
+    "in, the"
+   ],
+   "why": "Động từ chính và danh từ."
+  },
+  {
+   "q": "The man ___ teaches us physics is very funny.",
+   "o": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ],
+   "why": "Người → {who}."
+  },
+  {
+   "q": "The website ___ I often use is free.",
+   "o": [
+    "that",
+    "who",
+    "whose",
+    "where"
+   ],
+   "why": "Vật → {that / which}."
+  },
+  {
+   "q": "She is the student ___ project won the prize.",
+   "o": [
+    "whose",
+    "who",
+    "which",
+    "that"
+   ],
+   "why": "{whose project}: dự án của bạn ấy."
+  },
+  {
+   "q": "The laptop ___ is on the desk belongs to Nam.",
+   "o": [
+    "which",
+    "who",
+    "whose",
+    "where"
+   ],
+   "why": "Vật làm chủ ngữ → {which}."
+  },
+  {
+   "q": "My brother, ___ lives in Hue, studies online.",
+   "o": [
+    "who",
+    "that",
+    "which",
+    "whose"
+   ],
+   "why": "Mệnh đề có dấu phẩy, chỉ người → {who}, không dùng {that}."
+  },
+  {
+   "q": "Choose the correct sentence.",
+   "o": [
+    "The book which I bought is useful.",
+    "The book which I bought it is useful.",
+    "The book who I bought is useful.",
+    "The book, that I bought, is useful."
+   ],
+   "why": "Không lặp {it}; vật không dùng {who}; sau dấu phẩy không dùng {that}."
+  },
+  {
+   "q": "\"Can you show me how to use this app?\" - \"___\"",
+   "o": [
+    "Sure. First, open it.",
+    "You're welcome.",
+    "I'm sorry to hear that.",
+    "See you later."
+   ],
+   "why": "Bắt đầu hướng dẫn."
+  },
+  {
+   "q": "Which word shows the last step?",
+   "o": [
+    "Finally",
+    "First",
+    "Next",
+    "Before"
+   ],
+   "why": "{Finally}: cuối cùng."
+  },
+  {
+   "q": "In the listening, they will discuss the questions ___.",
+   "o": [
+    "in groups",
+    "online at night",
+    "alone at home",
+    "with their parents"
+   ],
+   "why": "{in groups}."
+  },
+  {
+   "q": "Some modern classes take place ___.",
+   "o": [
+    "outdoors",
+    "outdoor of",
+    "out door at",
+    "outside of space"
+   ],
+   "why": "{outdoors}: ở ngoài trời."
+  },
+  {
+   "q": "Students should ___ for the lesson at home.",
+   "o": [
+    "prepare",
+    "preparation",
+    "prepared",
+    "preparing"
+   ],
+   "why": "Sau {should} là động từ nguyên mẫu."
+  }
+ ]
 }

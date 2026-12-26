@@ -108,34 +108,574 @@
   ]
  },
  "writing": {
-  "task": "Viết đoạn 90-120 từ: How to be a responsible tourist.",
+  "task": "Viết quảng cáo web 120-150 từ cho một chuyến du lịch sinh thái đến một làng gần Hội An.",
   "outline": [
    [
-    "Câu mở đoạn",
-    "Nêu chủ đề.",
-    "There are several ways to be a responsible tourist."
+    "Tiêu đề, lời mời",
+    "Gây chú ý.",
+    "Come and discover the green side of Hoi An!"
    ],
    [
-    "Cách 1",
-    "Thiên nhiên.",
-    "First, do not leave litter or damage plants."
+    "Hoạt động",
+    "Làm gì ở đó.",
+    "You can ride a bike through rice fields and paddle a basket boat."
    ],
    [
-    "Cách 2",
-    "Người dân.",
-    "Second, respect local customs and ask before taking photos."
+    "Ăn ở",
+    "Ăn gì, ở đâu.",
+    "You will stay in a family homestay and cook with local people."
    ],
    [
-    "Cách 3",
-    "Kinh tế địa phương.",
-    "Third, buy local products and use local services."
+    "Cam kết xanh",
+    "Bảo vệ môi trường.",
+    "We use no single-use plastic."
    ],
    [
-    "Câu kết",
-    "Lợi ích.",
-    "If we follow these rules, tourism will benefit everyone."
+    "Liên hệ",
+    "Kêu gọi đặt tour.",
+    "Book now and get a free cooking class!"
    ]
   ],
-  "model": "There are several ways to be a responsible tourist. First, we should protect nature. We must not leave litter, pick flowers or disturb wild animals. It is a good idea to stay on marked paths and to save water and electricity. Second, we should respect local people and their customs. For example, we ought to dress properly when visiting temples and ask before taking photos of anyone. Third, we can support the local economy by buying handmade souvenirs, eating local food and hiring local guides. If we follow these simple rules, tourism will benefit both visitors and local communities, and beautiful places will be preserved for the future."
- }
+  "model": "Come and discover the green side of Hoi An!\nDo you want to escape the crowded streets? Join our two-day ecotour to a quiet village near the old town. In the morning, you will ride a bike past green rice fields and water buffaloes. Then local fishermen will teach you how to paddle a basket boat through the coconut palm forest. In the afternoon, you can pick fresh vegetables and learn to cook traditional dishes with a village family. At night, you will sleep in a comfortable homestay and listen to folk songs. We use no single-use plastic, and part of your money goes to the village school. The price is reasonable, and children get a discount. Book now and receive a free cooking class!"
+ },
+ "pron": {
+  "focus": "ngữ điệu câu (lên và xuống giọng)",
+  "how": [
+   "**Xuống giọng** ở cuối: câu kể, câu hỏi có từ để hỏi ({Where, What, How}), câu mệnh lệnh.",
+   "**Lên giọng** ở cuối: câu hỏi Yes/No ({Are you ready?}).",
+   "Câu liệt kê: lên giọng ở các món đầu, xuống ở món cuối."
+  ],
+  "groups": [
+   [
+    "Từ để luyện",
+    [
+     [
+      "tourist",
+      "/ˈtʊrəst/",
+      "khách du lịch"
+     ],
+     [
+      "village",
+      "/ˈvɪlədʒ/",
+      "ngôi làng"
+     ],
+     [
+      "mountain",
+      "/ˈmaʊntən/",
+      "núi"
+     ],
+     [
+      "souvenir",
+      "/ˌsuvəˈnɪr/",
+      "quà lưu niệm"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "We are going to visit a cave.",
+    "Chúng ta sẽ thăm một hang động. (xuống giọng)"
+   ],
+   [
+    "Where can we stay?",
+    "Mình ở đâu được? (xuống giọng)"
+   ],
+   [
+    "Have you been to Hoi An?",
+    "Cậu đến Hội An chưa? (lên giọng)"
+   ],
+   [
+    "We can swim, fish, and ride bikes.",
+    "Mình có thể bơi, câu cá và đạp xe. (lên, lên, xuống)"
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Which question usually has a rising intonation?",
+    "o": [
+     "Do you like camping?",
+     "Where do you live?",
+     "What is this?",
+     "How are you going?"
+    ],
+    "why": "Câu hỏi Yes/No lên giọng."
+   },
+   {
+    "q": "Which sentence usually has a falling intonation?",
+    "o": [
+     "What time does the tour start?",
+     "Is it far?",
+     "Can we swim here?",
+     "Are you ready?"
+    ],
+    "why": "Câu hỏi có từ để hỏi xuống giọng."
+   },
+   {
+    "q": "In \"We need water, food, and a map\", the voice falls on ___.",
+    "o": [
+     "map",
+     "water",
+     "food",
+     "need"
+    ],
+    "why": "Món cuối trong danh sách xuống giọng."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Tour sinh thái Đồng bằng sông Cửu Long",
+  "audio": "unit/listen-10.mp3",
+  "lines": [
+   [
+    "A",
+    "Good morning, everyone. My name is Hung, and I will be your guide on this Mekong Delta ecotour.",
+    "Chào cả đoàn. Tôi là Hùng, hướng dẫn viên chuyến du lịch sinh thái Đồng bằng sông Cửu Long."
+   ],
+   [
+    "A",
+    "Today we will visit Cai Rang floating market early in the morning.",
+    "Hôm nay ta thăm chợ nổi Cái Răng từ sáng sớm."
+   ],
+   [
+    "A",
+    "After that, we will cycle to a fruit garden and have lunch with a local family.",
+    "Sau đó đạp xe đến vườn trái cây và ăn trưa cùng một gia đình địa phương."
+   ],
+   [
+    "A",
+    "In the afternoon, you can learn how to make coconut candy.",
+    "Buổi chiều, các bạn học làm kẹo dừa."
+   ],
+   [
+    "A",
+    "Please don't throw rubbish into the river, and ask before you take photos of people.",
+    "Xin đừng vứt rác xuống sông, và hỏi trước khi chụp ảnh người khác."
+   ],
+   [
+    "A",
+    "If you buy souvenirs from local people, you will help their village.",
+    "Nếu mua quà lưu niệm của người dân, các bạn sẽ giúp được làng họ."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Where will the group go first?",
+    "o": [
+     "Cai Rang floating market",
+     "A fruit garden",
+     "A local family's house",
+     "A candy workshop"
+    ],
+    "why": "{early in the morning}."
+   },
+   {
+    "q": "How will they get to the fruit garden?",
+    "o": [
+     "By bike",
+     "By bus",
+     "By plane",
+     "On horseback"
+    ],
+    "why": "{we will cycle}."
+   },
+   {
+    "q": "What can they learn in the afternoon?",
+    "o": [
+     "How to make coconut candy",
+     "How to row a boat",
+     "How to grow rice",
+     "How to cook noodles"
+    ],
+    "why": "{make coconut candy}."
+   },
+   {
+    "q": "What should they do before taking photos of people?",
+    "o": [
+     "Ask them",
+     "Pay the guide",
+     "Buy a souvenir",
+     "Turn off the camera"
+    ],
+    "why": "{ask before you take photos}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Xin lời khuyên cho chuyến đi",
+  "lines": [
+   [
+    "A",
+    "I'm going to Sa Pa next week. What should I take?",
+    "Tuần sau tớ đi Sa Pa. Nên mang gì?"
+   ],
+   [
+    "B",
+    "If I were you, I would take warm clothes and good shoes.",
+    "Nếu là cậu, tớ sẽ mang áo ấm và giày tốt."
+   ],
+   [
+    "A",
+    "Where should I stay?",
+    "Nên ở đâu?"
+   ],
+   [
+    "B",
+    "You should try a homestay. If you stay there, you will learn about local culture.",
+    "Cậu nên thử homestay. Ở đó cậu sẽ hiểu thêm văn hoá địa phương."
+   ]
+  ],
+  "phrases": [
+   [
+    "If I were you, I would …",
+    "Nếu là cậu, tớ sẽ …"
+   ],
+   [
+    "You should try …",
+    "Cậu nên thử …"
+   ],
+   [
+    "Don't forget to …",
+    "Đừng quên …"
+   ],
+   [
+    "Thanks for the tips.",
+    "Cảm ơn mấy mẹo nhé."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Các kiểu du lịch",
+  "paras": [
+   [
+    "There are many kinds of tourism. Beach tourism is for people who like the sea, and cultural tourism is for people who love history and festivals.",
+    "Có nhiều kiểu du lịch. Du lịch biển cho người thích biển, du lịch văn hoá cho người mê lịch sử và lễ hội."
+   ],
+   [
+    "Ecotourism takes visitors to natural places, protects the environment and brings income to local people.",
+    "Du lịch sinh thái đưa khách đến nơi thiên nhiên, bảo vệ môi trường và mang thu nhập cho người dân."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Who is cultural tourism for?",
+    "o": [
+     "People who love history and festivals",
+     "People who only like swimming",
+     "People who never travel",
+     "People who hate history"
+    ],
+    "why": "{for people who love history and festivals}."
+   },
+   {
+    "q": "Ecotourism brings income to ___.",
+    "o": [
+     "local people",
+     "big factories only",
+     "airlines only",
+     "film stars"
+    ],
+    "why": "{brings income to local people}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which has a rising intonation?",
+     "o": [
+      "Is the water clean?",
+      "Why is it famous?",
+      "Close the gate.",
+      "It is beautiful."
+     ],
+     "why": "Câu hỏi Yes/No."
+    },
+    {
+     "q": "Commands such as \"Don't touch the plants\" usually end with a ___ tone.",
+     "o": [
+      "falling",
+      "rising",
+      "very high",
+      "silent"
+     ],
+     "why": "Mệnh lệnh xuống giọng."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "The island is a popular tourist ___.",
+     "o": [
+      "destination",
+      "impact",
+      "craft",
+      "waste"
+     ],
+     "why": "{tourist destination}: điểm đến."
+    },
+    {
+     "q": "Tourism can have a bad ___ on nature.",
+     "o": [
+      "impact",
+      "income",
+      "guide",
+      "profit"
+     ],
+     "why": "{have an impact on}."
+    },
+    {
+     "q": "Buying local ___ helps village workers.",
+     "o": [
+      "crafts",
+      "waste",
+      "caves",
+      "impacts"
+     ],
+     "why": "{crafts}: đồ thủ công."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "If we recycle more, we ___ less waste.",
+     "o": [
+      "will produce",
+      "produced",
+      "would produce",
+      "produces"
+     ],
+     "why": "Loại 1: {If + hiện tại đơn, will + V}."
+    },
+    {
+     "q": "If I ___ rich, I would travel around the world.",
+     "o": [
+      "were",
+      "am",
+      "will be",
+      "have been"
+     ],
+     "why": "Loại 2: {If + quá khứ, would + V}."
+    },
+    {
+     "q": "If it ___ tomorrow, we will not go hiking.",
+     "o": [
+      "rains",
+      "rained",
+      "will rain",
+      "would rain"
+     ],
+     "why": "Mệnh đề {if} loại 1 dùng hiện tại đơn."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "___ is travel that protects nature and helps local people.",
+   "o": [
+    "Ecotourism",
+    "Deforestation",
+    "Pollution",
+    "Extinction"
+   ],
+   "why": "{ecotourism}: du lịch sinh thái."
+  },
+  {
+   "q": "Tourists should be ___ and not leave rubbish behind.",
+   "o": [
+    "responsible",
+    "responsibility",
+    "responsibly",
+    "response"
+   ],
+   "why": "Sau {be} cần tính từ."
+  },
+  {
+   "q": "We stayed at a ___ with a local family.",
+   "o": [
+    "homestay",
+    "brochure",
+    "souvenir",
+    "destination"
+   ],
+   "why": "{homestay}."
+  },
+  {
+   "q": "I read a ___ about the tour before booking it.",
+   "o": [
+    "brochure",
+    "cave",
+    "craft",
+    "profit"
+   ],
+   "why": "{brochure}: tờ giới thiệu."
+  },
+  {
+   "q": "The ___ showed us around the cave.",
+   "o": [
+    "guide",
+    "guest of",
+    "income",
+    "waste"
+   ],
+   "why": "{tour guide}."
+  },
+  {
+   "q": "Tourism brings ___ to many villages.",
+   "o": [
+    "income",
+    "impact of",
+    "explore",
+    "preserve"
+   ],
+   "why": "{bring income}: mang thu nhập."
+  },
+  {
+   "q": "We must ___ our traditional culture.",
+   "o": [
+    "preserve",
+    "waste",
+    "crowd",
+    "hunt"
+   ],
+   "why": "{preserve}: gìn giữ."
+  },
+  {
+   "q": "Which usually has a rising intonation?",
+   "o": [
+    "Can I take a photo?",
+    "Where is the cave?",
+    "What did you buy?",
+    "How much is it?"
+   ],
+   "why": "Yes/No question."
+  },
+  {
+   "q": "\"Where are you going?\" usually ends with a ___ tone.",
+   "o": [
+    "falling",
+    "rising",
+    "flat and silent",
+    "rising then rising"
+   ],
+   "why": "Câu hỏi có từ để hỏi xuống giọng."
+  },
+  {
+   "q": "If you ___ the village, you will love it.",
+   "o": [
+    "visit",
+    "visited",
+    "will visit",
+    "would visit"
+   ],
+   "why": "Loại 1."
+  },
+  {
+   "q": "If they build a resort here, many birds ___ their homes.",
+   "o": [
+    "will lose",
+    "would lose",
+    "lost",
+    "loses"
+   ],
+   "why": "Loại 1, khả năng thật."
+  },
+  {
+   "q": "If I were you, I ___ a raincoat.",
+   "o": [
+    "would take",
+    "will take",
+    "take",
+    "took"
+   ],
+   "why": "Lời khuyên: {If I were you, I would}."
+  },
+  {
+   "q": "If we had a car, we ___ to the mountains every weekend.",
+   "o": [
+    "would drive",
+    "will drive",
+    "drive",
+    "drove"
+   ],
+   "why": "Loại 2: hiện không có xe."
+  },
+  {
+   "q": "I ___ join the tour if I had more time.",
+   "o": [
+    "would",
+    "will",
+    "am",
+    "did"
+   ],
+   "why": "Mệnh đề {if} dùng quá khứ → {would}."
+  },
+  {
+   "q": "Unless you hurry, you ___ the boat.",
+   "o": [
+    "will miss",
+    "would miss",
+    "missed",
+    "miss not"
+   ],
+   "why": "{Unless} = {if … not}, loại 1."
+  },
+  {
+   "q": "\"What should I take to Sa Pa?\" - \"___\"",
+   "o": [
+    "If I were you, I would take warm clothes.",
+    "Yes, I should.",
+    "You're welcome.",
+    "It was great."
+   ],
+   "why": "Đưa lời khuyên."
+  },
+  {
+   "q": "Don't ___ to ask before taking photos.",
+   "o": [
+    "forget",
+    "remind",
+    "remember not",
+    "miss out"
+   ],
+   "why": "{Don't forget to …}."
+  },
+  {
+   "q": "In the listening, the group will have lunch with ___.",
+   "o": [
+    "a local family",
+    "the boat driver",
+    "a film star",
+    "their teacher"
+   ],
+   "why": "{have lunch with a local family}."
+  },
+  {
+   "q": "Cultural tourism is for people who love ___.",
+   "o": [
+    "history and festivals",
+    "only shopping",
+    "factories",
+    "traffic"
+   ],
+   "why": "{history and festivals}."
+  },
+  {
+   "q": "The beach gets very ___ in July.",
+   "o": [
+    "crowded",
+    "entertaining of",
+    "crowd",
+    "crowding to"
+   ],
+   "why": "Cần tính từ: {crowded}."
+  }
+ ]
 }

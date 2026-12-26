@@ -103,34 +103,601 @@
   ]
  },
  "writing": {
-  "task": "Viết đoạn 90-120 từ giới thiệu một tổ chức quốc tế (UNICEF).",
+  "task": "Viết đoạn 120-150 từ: What are the benefits for Viet Nam of being a member of international organisations?",
   "outline": [
    [
-    "Giới thiệu",
-    "Tên, năm thành lập.",
-    "UNICEF is a United Nations organisation which was set up in 1946."
+    "Câu mở đoạn",
+    "Nêu ý chung.",
+    "Joining international organisations has brought Viet Nam many benefits."
    ],
    [
-    "Mục tiêu",
-    "Làm vì ai.",
-    "Its main goal is to protect children's rights."
+    "Lợi ích 1",
+    "Kinh tế, thương mại.",
+    "Firstly, the country can trade more easily and attract more investment."
    ],
    [
-    "Hoạt động",
-    "2-3 việc.",
-    "It provides vaccines, clean water and education for children."
+    "Lợi ích 2",
+    "Y tế, giáo dục.",
+    "Secondly, organisations such as UNICEF support health care and education."
    ],
    [
-    "Ở Việt Nam",
-    "Liên hệ.",
-    "In Viet Nam, it has supported many programmes for children."
+    "Lợi ích 3",
+    "Hợp tác, hoà bình.",
+    "Finally, Viet Nam can work with other countries to keep peace."
    ],
    [
     "Câu kết",
-    "Cảm nghĩ.",
-    "I think its work is very meaningful."
+    "Tóm lại.",
+    "In short, membership helps Viet Nam develop faster and play a bigger role in the world."
    ]
   ],
-  "model": "UNICEF is a United Nations organisation which was set up in 1946. Today it works in more than 190 countries and territories. Its main goal is to protect children's rights and to help every child grow up healthy and safe. For example, it provides vaccines, clean water and school materials, especially in poor areas and after natural disasters. In Viet Nam, it has supported many programmes to improve health care and education for children. It also helps people to understand that all children should be treated fairly. I think its work is very meaningful because children are the future of every country."
- }
+  "model": "Joining international organisations has brought Viet Nam many benefits. Firstly, the country can trade more easily with other members and attract more foreign investment. As a result, more jobs are created, and Vietnamese products become more competitive. Secondly, organisations such as UNICEF and FAO support projects in health care, education and farming. These projects improve the quality of life, especially for children and people in remote areas. Finally, Viet Nam can cooperate with other countries to deal with global problems such as poverty and climate change, and it can also take part in peacekeeping. Through this cooperation, the country learns new skills and makes more friends. In short, membership helps Viet Nam develop faster and play a more important role in the world."
+ },
+ "pron": {
+  "focus": "trọng âm từ có hơn ba âm tiết",
+  "how": [
+   "Đuôi **-tion**: nhấn ngay **trước đuôi**: {eduCAtion, inforMAtion}.",
+   "Đuôi **-ity, -ogy, -omy**: nhấn âm **thứ ba đếm từ cuối**: {acTIVity, techNOLogy, eCONomy}.",
+   "Từ dài thường còn một trọng âm phụ, đọc nhẹ hơn trọng âm chính."
+  ],
+  "groups": [
+   [
+    "Trước đuôi -tion",
+    [
+     [
+      "education",
+      "/ˌedʒəˈkeɪʃən/",
+      "giáo dục"
+     ],
+     [
+      "information",
+      "/ˌɪnfərˈmeɪʃən/",
+      "thông tin"
+     ],
+     [
+      "organisation",
+      "/ˌɔrɡənəˈzeɪʃən/",
+      "tổ chức"
+     ]
+    ]
+   ],
+   [
+    "-ity, -ogy, -omy",
+    [
+     [
+      "activity",
+      "/ækˈtɪvəti/",
+      "hoạt động"
+     ],
+     [
+      "community",
+      "/kəmˈjunəti/",
+      "cộng đồng"
+     ],
+     [
+      "technology",
+      "/tekˈnɑlədʒi/",
+      "công nghệ"
+     ],
+     [
+      "economy",
+      "/ɪˈkɑnəmi/",
+      "nền kinh tế"
+     ]
+    ]
+   ],
+   [
+    "Nhớ riêng",
+    [
+     [
+      "international",
+      "/ˌɪntərˈnæʃənəl/",
+      "quốc tế"
+     ],
+     [
+      "development",
+      "/dɪˈveləpmənt/",
+      "sự phát triển"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "The **organisation** supports **education** in our **community**.",
+    "Tổ chức hỗ trợ giáo dục trong cộng đồng mình."
+   ],
+   [
+    "**Technology** helps the **economy** grow.",
+    "Công nghệ giúp kinh tế tăng trưởng."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "In \"education\", which syllable has the main stress?",
+    "o": [
+     "the third",
+     "the first",
+     "the second",
+     "the fourth"
+    ],
+    "why": "{e-du-CA-tion}: ngay trước -tion."
+   },
+   {
+    "q": "In \"technology\", which syllable has the main stress?",
+    "o": [
+     "the second",
+     "the first",
+     "the third",
+     "the fourth"
+    ],
+    "why": "{tech-NOL-o-gy}."
+   },
+   {
+    "q": "Which word has its main stress on the second syllable?",
+    "o": [
+     "activity",
+     "education",
+     "information",
+     "international"
+    ],
+    "why": "{ac-TIV-i-ty}."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Việt Nam với thế giới",
+  "audio": "unit/listen-7.mp3",
+  "lines": [
+   [
+    "A",
+    "Today we are going to talk about Viet Nam's relations with the world.",
+    "Hôm nay chúng ta nói về quan hệ của Việt Nam với thế giới."
+   ],
+   [
+    "A",
+    "Viet Nam became a member of the United Nations in nineteen seventy-seven.",
+    "Việt Nam gia nhập Liên Hợp Quốc năm 1977."
+   ],
+   [
+    "A",
+    "In nineteen ninety-five, it joined ASEAN, the Association of Southeast Asian Nations.",
+    "Năm 1995, Việt Nam gia nhập ASEAN, Hiệp hội các nước Đông Nam Á."
+   ],
+   [
+    "A",
+    "Three years later, in nineteen ninety-eight, it became a member of APEC.",
+    "Ba năm sau, năm 1998, Việt Nam thành thành viên APEC."
+   ],
+   [
+    "A",
+    "Then in two thousand and seven, Viet Nam joined the World Trade Organisation.",
+    "Rồi năm 2007, Việt Nam gia nhập Tổ chức Thương mại Thế giới."
+   ],
+   [
+    "A",
+    "Membership has helped the country to attract more investment and to sell more goods abroad.",
+    "Làm thành viên giúp đất nước thu hút thêm đầu tư và bán thêm hàng ra nước ngoài."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "When did Viet Nam join the United Nations?",
+    "o": [
+     "In 1977",
+     "In 1995",
+     "In 1998",
+     "In 2007"
+    ],
+    "why": "{nineteen seventy-seven}."
+   },
+   {
+    "q": "Which organisation did Viet Nam join in 1995?",
+    "o": [
+     "ASEAN",
+     "APEC",
+     "WTO",
+     "UNICEF"
+    ],
+    "why": "{it joined ASEAN}."
+   },
+   {
+    "q": "When did Viet Nam join the World Trade Organisation?",
+    "o": [
+     "In 2007",
+     "In 1977",
+     "In 2017",
+     "In 1998"
+    ],
+    "why": "{two thousand and seven}."
+   },
+   {
+    "q": "What has membership helped the country to do?",
+    "o": [
+     "Attract more investment",
+     "Reduce its exports",
+     "Close its market",
+     "Stop trading"
+    ],
+    "why": "{to attract more investment}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Thảo luận và chọn chương trình",
+  "lines": [
+   [
+    "A",
+    "Which programme should we support in our area?",
+    "Mình nên ủng hộ chương trình nào ở địa phương?"
+   ],
+   [
+    "B",
+    "I suggest the reading programme because many children don't have books.",
+    "Tớ đề xuất chương trình đọc sách vì nhiều em không có sách."
+   ],
+   [
+    "A",
+    "That's a good point, but clean water is more urgent, I think.",
+    "Ý hay, nhưng tớ nghĩ nước sạch cấp bách hơn."
+   ],
+   [
+    "B",
+    "You're right. Let's choose clean water first.",
+    "Cậu nói đúng. Mình chọn nước sạch trước."
+   ]
+  ],
+  "phrases": [
+   [
+    "I suggest … because …",
+    "Tớ đề xuất … vì …"
+   ],
+   [
+    "That's a good point, but …",
+    "Ý hay, nhưng …"
+   ],
+   [
+    "… is more urgent / important than …",
+    "… cấp bách / quan trọng hơn …"
+   ],
+   [
+    "Let's choose …",
+    "Mình chọn … đi."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "FAO ở Việt Nam",
+  "paras": [
+   [
+    "FAO is the Food and Agriculture Organization of the United Nations. Its main aim is to end hunger.",
+    "FAO là Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc. Mục tiêu chính là xoá đói."
+   ],
+   [
+    "In Viet Nam, FAO supports projects in farming, forestry and fishing, and helps farmers to use safer methods.",
+    "Ở Việt Nam, FAO hỗ trợ các dự án nông, lâm, ngư nghiệp và giúp nông dân dùng phương pháp an toàn hơn."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What is FAO's main aim?",
+    "o": [
+     "To end hunger",
+     "To organise concerts",
+     "To build airports",
+     "To sell computers"
+    ],
+    "why": "{Its main aim is to end hunger}."
+   },
+   {
+    "q": "Which area does FAO support in Viet Nam?",
+    "o": [
+     "Farming, forestry and fishing",
+     "Fashion and music",
+     "Space travel",
+     "Football"
+    ],
+    "why": "{farming, forestry and fishing}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which word is stressed differently?",
+     "o": [
+      "information",
+      "activity",
+      "community",
+      "economy"
+     ],
+     "why": "{inforMAtion} nhấn âm 3, ba từ kia âm 2."
+    },
+    {
+     "q": "In \"organisation\", the main stress is on the ___ syllable.",
+     "o": [
+      "fourth",
+      "first",
+      "second",
+      "fifth"
+     ],
+     "why": "{or-ga-ni-ZA-tion}."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "The UN works to keep ___ in the world.",
+     "o": [
+      "peace",
+      "poverty",
+      "trade",
+      "aim"
+     ],
+     "why": "{keep peace}: giữ hoà bình."
+    },
+    {
+     "q": "We need to ___ with other countries.",
+     "o": [
+      "cooperate",
+      "invest",
+      "promote",
+      "develop"
+     ],
+     "why": "{cooperate with}: hợp tác với."
+    },
+    {
+     "q": "Millions of people still live in ___.",
+     "o": [
+      "poverty",
+      "quality",
+      "economy",
+      "trade"
+     ],
+     "why": "{live in poverty}."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "This is ___ programme of the year.",
+     "o": [
+      "the most successful",
+      "more successful",
+      "most successfuller",
+      "the successfulest"
+     ],
+     "why": "Tính từ dài, so sánh nhất: {the most + adj}."
+    },
+    {
+     "q": "Life in the city is ___ than in the village.",
+     "o": [
+      "more expensive",
+      "expensiver",
+      "most expensive",
+      "as expensive"
+     ],
+     "why": "Có {than} → so sánh hơn."
+    },
+    {
+     "q": "Today is ___ day of my holiday.",
+     "o": [
+      "the best",
+      "the better",
+      "the goodest",
+      "more good"
+     ],
+     "why": "{good - better - the best}."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "UNICEF is an international ___.",
+   "o": [
+    "organisation",
+    "organise",
+    "organiser of",
+    "organised"
+   ],
+   "why": "Cần danh từ."
+  },
+  {
+   "q": "Foreign companies ___ a lot of money in Viet Nam.",
+   "o": [
+    "invest",
+    "aim",
+    "promote",
+    "join"
+   ],
+   "why": "{invest money in}."
+  },
+  {
+   "q": "The ___ of the programme is to help poor children.",
+   "o": [
+    "aim",
+    "member",
+    "trade",
+    "peace"
+   ],
+   "why": "{aim}: mục tiêu."
+  },
+  {
+   "q": "Viet Nam is an active ___ of ASEAN.",
+   "o": [
+    "member",
+    "goal",
+    "economy",
+    "vaccine"
+   ],
+   "why": "{member of}: thành viên."
+  },
+  {
+   "q": "Children get ___ to protect them from diseases.",
+   "o": [
+    "vaccines",
+    "poverty",
+    "goals",
+    "quality"
+   ],
+   "why": "{vaccine}: vắc-xin."
+  },
+  {
+   "q": "Climate change is a ___ problem.",
+   "o": [
+    "global",
+    "globe",
+    "globally",
+    "globalise"
+   ],
+   "why": "Cần tính từ."
+  },
+  {
+   "q": "In which word is the main stress on the second syllable?",
+   "o": [
+    "economy",
+    "information",
+    "education",
+    "international"
+   ],
+   "why": "{e-CON-o-my}."
+  },
+  {
+   "q": "In which word is the main stress on the third syllable?",
+   "o": [
+    "education",
+    "community",
+    "activity",
+    "technology"
+   ],
+   "why": "{e-du-CA-tion}."
+  },
+  {
+   "q": "Which word is stressed differently?",
+   "o": [
+    "development",
+    "education",
+    "information",
+    "organisation"
+   ],
+   "why": "{deVELopment} nhấn âm 2; ba từ kia nhấn trước -tion."
+  },
+  {
+   "q": "Mount Everest is ___ mountain in the world.",
+   "o": [
+    "the highest",
+    "higher",
+    "the higher",
+    "most high"
+   ],
+   "why": "So sánh nhất: {the highest}."
+  },
+  {
+   "q": "A car is ___ than a bike.",
+   "o": [
+    "faster",
+    "fast",
+    "the fastest",
+    "more fast"
+   ],
+   "why": "Tính từ ngắn: {-er than}."
+  },
+  {
+   "q": "This exercise is ___ than that one.",
+   "o": [
+    "more difficult",
+    "difficulter",
+    "the most difficult",
+    "difficult"
+   ],
+   "why": "{more + adj dài}."
+  },
+  {
+   "q": "My marks are ___ than last term.",
+   "o": [
+    "better",
+    "gooder",
+    "best",
+    "more good"
+   ],
+   "why": "{good → better}."
+  },
+  {
+   "q": "The weather today is ___ than yesterday.",
+   "o": [
+    "worse",
+    "badder",
+    "worst",
+    "more bad"
+   ],
+   "why": "{bad → worse}."
+  },
+  {
+   "q": "She is ___ student in our class.",
+   "o": [
+    "the most hard-working",
+    "more hard-working",
+    "the more hard-working",
+    "most hard-working than"
+   ],
+   "why": "So sánh nhất trong một nhóm: {the most}."
+  },
+  {
+   "q": "\"Which project should we choose?\" - \"___\"",
+   "o": [
+    "I suggest the clean water project.",
+    "You're welcome.",
+    "I'm fine, thanks.",
+    "It was yesterday."
+   ],
+   "why": "Đề xuất: {I suggest …}."
+  },
+  {
+   "q": "Which sentence politely disagrees?",
+   "o": [
+    "That's a good point, but I think water is more urgent.",
+    "You are completely wrong.",
+    "Yes, exactly.",
+    "Let's go home."
+   ],
+   "why": "Công nhận rồi mới nêu ý khác."
+  },
+  {
+   "q": "In the listening, Viet Nam joined APEC in ___.",
+   "o": [
+    "1998",
+    "1977",
+    "1995",
+    "2007"
+   ],
+   "why": "{nineteen ninety-eight}."
+  },
+  {
+   "q": "FAO mainly works to end ___.",
+   "o": [
+    "hunger",
+    "music",
+    "tourism",
+    "sport"
+   ],
+   "why": "{to end hunger}."
+  },
+  {
+   "q": "The organisation helps to ___ economic growth.",
+   "o": [
+    "promote",
+    "suffer",
+    "member",
+    "peace"
+   ],
+   "why": "{promote growth}: thúc đẩy tăng trưởng."
+  }
+ ]
 }
