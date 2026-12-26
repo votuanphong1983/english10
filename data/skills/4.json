@@ -137,5 +137,561 @@
    ]
   ],
   "model": "Dear Sir or Madam,\nI am writing to apply for the volunteer position advertised on your website. I am a grade 10 student and I would love to help disadvantaged children in my area. I can speak English fairly well and I enjoy working with young people. I am also patient and hard-working. Last year, I helped to organise a book donation at my school, so I have some experience of teamwork. I am free at weekends and during the summer holiday. I look forward to hearing from you.\nYours faithfully,\nAn Nguyen"
- }
+ },
+ "pron": {
+  "focus": "trọng âm danh từ và động từ hai âm tiết viết giống nhau",
+  "how": [
+   "Cùng một cách viết, **danh từ** thường nhấn âm **đầu**, **động từ** nhấn âm **sau**: {a REcord} (kỷ lục) nhưng {to reCORD} (ghi âm).",
+   "Nhìn từ đứng trước: sau {a, an, the} là danh từ; sau {to, will, can} là động từ."
+  ],
+  "groups": [
+   [
+    "Danh từ: nhấn âm 1",
+    [
+     [
+      "a record",
+      "/ə ˈrekərd/",
+      "một kỷ lục, hồ sơ"
+     ],
+     [
+      "a present",
+      "/ə ˈprezənt/",
+      "một món quà"
+     ],
+     [
+      "an increase",
+      "/ən ˈɪnkris/",
+      "sự tăng lên"
+     ],
+     [
+      "an export",
+      "/ən ˈekspɔrt/",
+      "hàng xuất khẩu"
+     ]
+    ]
+   ],
+   [
+    "Động từ: nhấn âm 2",
+    [
+     [
+      "to record",
+      "/tə rɪˈkɔrd/",
+      "ghi lại"
+     ],
+     [
+      "to present",
+      "/tə prɪˈzent/",
+      "trình bày, trao tặng"
+     ],
+     [
+      "to increase",
+      "/tə ɪnˈkris/",
+      "tăng lên"
+     ],
+     [
+      "to export",
+      "/tə ɪkˈspɔrt/",
+      "xuất khẩu"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "We want to **record** a **record** number of donations.",
+    "Chúng tớ muốn ghi lại số quyên góp kỷ lục."
+   ],
+   [
+    "I will **present** the **present** to the children.",
+    "Tớ sẽ trao món quà cho các em nhỏ."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "In \"I want to record a song\", where is the stress in \"record\"?",
+    "o": [
+     "on the second syllable",
+     "on the first syllable",
+     "on both syllables",
+     "on no syllable"
+    ],
+    "why": "Sau {to} là động từ → nhấn âm 2."
+   },
+   {
+    "q": "In \"She gave me a present\", where is the stress in \"present\"?",
+    "o": [
+     "on the first syllable",
+     "on the second syllable",
+     "on both syllables",
+     "on no syllable"
+    ],
+    "why": "Sau {a} là danh từ → nhấn âm 1."
+   },
+   {
+    "q": "In which sentence is \"increase\" stressed on the second syllable?",
+    "o": [
+     "Prices will increase.",
+     "There is an increase in prices.",
+     "We saw a big increase.",
+     "The increase is small."
+    ],
+    "why": "Sau {will} là động từ → {inCREASE}."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Tuyển tình nguyện viên",
+  "audio": "unit/listen-4.mp3",
+  "lines": [
+   [
+    "A",
+    "Attention, please. The Green Hope Centre is looking for teenage volunteers this summer.",
+    "Xin chú ý. Trung tâm Green Hope đang tìm tình nguyện viên tuổi teen cho mùa hè này."
+   ],
+   [
+    "A",
+    "We help elderly people who live alone in our community.",
+    "Chúng tôi giúp các cụ già sống một mình trong khu phố."
+   ],
+   [
+    "A",
+    "Volunteers will deliver meals, clean houses and read newspapers to them.",
+    "Tình nguyện viên sẽ giao cơm, dọn nhà và đọc báo cho các cụ."
+   ],
+   [
+    "A",
+    "You need to be at least sixteen years old, patient and friendly.",
+    "Bạn cần ít nhất mười sáu tuổi, kiên nhẫn và thân thiện."
+   ],
+   [
+    "A",
+    "We work on Tuesday and Saturday mornings.",
+    "Chúng tôi làm việc sáng thứ Ba và thứ Bảy."
+   ],
+   [
+    "A",
+    "To apply, send an email to the centre before the end of May.",
+    "Muốn đăng ký, gửi email cho trung tâm trước cuối tháng Năm."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Who does the centre help?",
+    "o": [
+     "Elderly people who live alone",
+     "Young children",
+     "Homeless animals",
+     "Foreign tourists"
+    ],
+    "why": "{elderly people who live alone}."
+   },
+   {
+    "q": "How old must volunteers be?",
+    "o": [
+     "At least sixteen",
+     "Under sixteen",
+     "At least eighteen",
+     "Any age"
+    ],
+    "why": "{at least sixteen years old}."
+   },
+   {
+    "q": "When do volunteers work?",
+    "o": [
+     "Tuesday and Saturday mornings",
+     "Every evening",
+     "Sunday afternoons",
+     "Monday and Friday"
+    ],
+    "why": "{Tuesday and Saturday mornings}."
+   },
+   {
+    "q": "How can you apply?",
+    "o": [
+     "By email",
+     "By phone",
+     "In person",
+     "By post"
+    ],
+    "why": "{send an email to the centre}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Đề nghị giúp đỡ và đáp lại",
+  "lines": [
+   [
+    "A",
+    "Excuse me, shall I help you carry those bags?",
+    "Xin lỗi, để cháu xách giúp mấy cái túi nhé?"
+   ],
+   [
+    "B",
+    "That's very kind of you. Thank you.",
+    "Cháu tốt quá. Cảm ơn cháu."
+   ],
+   [
+    "A",
+    "Would you like me to call a taxi for you?",
+    "Bác có muốn cháu gọi taxi không ạ?"
+   ],
+   [
+    "B",
+    "No, thanks. I can manage. My house is just over there.",
+    "Thôi, cảm ơn cháu. Bác lo được. Nhà bác ngay kia."
+   ]
+  ],
+  "phrases": [
+   [
+    "Shall I …?",
+    "Để mình … nhé?"
+   ],
+   [
+    "Can I help you with …?",
+    "Mình giúp … được không?"
+   ],
+   [
+    "That's very kind of you.",
+    "Bạn tốt quá."
+   ],
+   [
+    "No, thanks. I can manage.",
+    "Không cần đâu, mình lo được."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Tổ chức Save the Children",
+  "paras": [
+   [
+    "Save the Children is an international organisation that started in the United Kingdom in 1919.",
+    "Save the Children là tổ chức quốc tế thành lập ở Anh năm 1919."
+   ],
+   [
+    "It works to give children health care, education and protection, especially after wars and natural disasters.",
+    "Tổ chức giúp trẻ em được chăm sóc sức khoẻ, học hành và bảo vệ, nhất là sau chiến tranh và thiên tai."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Where did Save the Children start?",
+    "o": [
+     "In the United Kingdom",
+     "In Viet Nam",
+     "In Japan",
+     "In Australia"
+    ],
+    "why": "{started in the United Kingdom}."
+   },
+   {
+    "q": "Whom does it help?",
+    "o": [
+     "Children",
+     "Farmers",
+     "Scientists",
+     "Singers"
+    ],
+    "why": "{give children health care, education and protection}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which \"export\" is stressed on the second syllable?",
+     "o": [
+      "We export rice.",
+      "Rice is a key export.",
+      "The export grew.",
+      "It is an export."
+     ],
+     "why": "Chỉ câu đầu {export} là động từ."
+    },
+    {
+     "q": "\"a record\" is stressed on the ___ syllable.",
+     "o": [
+      "first",
+      "second",
+      "third",
+      "last two"
+     ],
+     "why": "Danh từ → âm 1."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "Many people ___ money to help flood victims.",
+     "o": [
+      "donate",
+      "apply",
+      "suffer",
+      "deliver"
+     ],
+     "why": "{donate money}: quyên tiền."
+    },
+    {
+     "q": "Children without parents may live in an ___.",
+     "o": [
+      "orphanage",
+      "announcement",
+      "announce",
+      "organic"
+     ],
+     "why": "{orphanage}: trại trẻ mồ côi."
+    },
+    {
+     "q": "She decided to ___ for the volunteer job.",
+     "o": [
+      "apply",
+      "donate",
+      "support",
+      "boost"
+     ],
+     "why": "{apply for}: nộp đơn xin."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "I ___ home when I saw an old man fall.",
+     "o": [
+      "was walking",
+      "walked",
+      "walk",
+      "am walking"
+     ],
+     "why": "Hành động đang diễn ra thì việc khác xen vào → quá khứ tiếp diễn."
+    },
+    {
+     "q": "While we were cleaning the beach, it ___ to rain.",
+     "o": [
+      "started",
+      "was starting",
+      "starts",
+      "has started"
+     ],
+     "why": "Việc xen ngang → quá khứ đơn."
+    },
+    {
+     "q": "Last summer, Nam ___ in a remote village for two weeks.",
+     "o": [
+      "worked",
+      "was work",
+      "works",
+      "has worked"
+     ],
+     "why": "{Last summer}, đã kết thúc → quá khứ đơn."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "Volunteers do not get paid, but their work is very ___.",
+   "o": [
+    "meaningful",
+    "remote",
+    "nervous",
+    "harmful"
+   ],
+   "why": "{meaningful}: ý nghĩa."
+  },
+  {
+   "q": "They live in a ___ area far from the city.",
+   "o": [
+    "remote",
+    "generous",
+    "confident",
+    "meaningful"
+   ],
+   "why": "{remote}: xa xôi."
+  },
+  {
+   "q": "Our club wants to ___ money for poor students.",
+   "o": [
+    "raise",
+    "rise",
+    "grow",
+    "lift"
+   ],
+   "why": "{raise money}: gây quỹ."
+  },
+  {
+   "q": "She is very ___. She often gives things to others.",
+   "o": [
+    "generous",
+    "remote",
+    "disadvantaged",
+    "elderly"
+   ],
+   "why": "{generous}: hào phóng."
+  },
+  {
+   "q": "We should respect and help ___ people.",
+   "o": [
+    "elderly",
+    "old-age",
+    "elder of",
+    "elders people"
+   ],
+   "why": "{elderly people}: người cao tuổi."
+  },
+  {
+   "q": "The centre made an ___ about the new programme.",
+   "o": [
+    "announcement",
+    "orphanage",
+    "donation",
+    "application of"
+   ],
+   "why": "{make an announcement}: ra thông báo."
+  },
+  {
+   "q": "Which word is stressed on the first syllable?",
+   "o": [
+    "a present",
+    "to present",
+    "to increase",
+    "to record"
+   ],
+   "why": "Danh từ {a PREsent}."
+  },
+  {
+   "q": "Which word is stressed on the second syllable?",
+   "o": [
+    "to export",
+    "an export",
+    "a record",
+    "an increase"
+   ],
+   "why": "Động từ {to exPORT}."
+  },
+  {
+   "q": "In \"There was an increase\", \"increase\" is a ___.",
+   "o": [
+    "noun, stressed on the first syllable",
+    "verb, stressed on the first syllable",
+    "noun, stressed on the second syllable",
+    "verb, stressed on the second syllable"
+   ],
+   "why": "Sau {an} là danh từ → nhấn âm 1."
+  },
+  {
+   "q": "I ___ TV when the phone rang.",
+   "o": [
+    "was watching",
+    "watched",
+    "am watching",
+    "watch"
+   ],
+   "why": "Đang xem thì điện thoại reo."
+  },
+  {
+   "q": "When the teacher came in, we ___ about the trip.",
+   "o": [
+    "were talking",
+    "talk",
+    "are talking",
+    "have talked"
+   ],
+   "why": "Lúc thầy vào thì đang nói."
+  },
+  {
+   "q": "While my mum ___, my dad was washing the car.",
+   "o": [
+    "was cooking",
+    "cooks",
+    "has cooked",
+    "is cooking"
+   ],
+   "why": "Hai việc song song trong quá khứ."
+  },
+  {
+   "q": "He ___ his leg while he was playing football.",
+   "o": [
+    "broke",
+    "was breaking",
+    "breaks",
+    "has broken"
+   ],
+   "why": "Việc xảy ra đột ngột → quá khứ đơn."
+  },
+  {
+   "q": "What ___ you doing at 8 p.m. last night?",
+   "o": [
+    "were",
+    "did",
+    "are",
+    "was"
+   ],
+   "why": "Mốc giờ cụ thể trong quá khứ → {were you doing}."
+  },
+  {
+   "q": "We ___ the orphanage last Sunday.",
+   "o": [
+    "visited",
+    "were visit",
+    "visit",
+    "have visited"
+   ],
+   "why": "{last Sunday} → quá khứ đơn."
+  },
+  {
+   "q": "\"Shall I carry your bag?\" - \"___\"",
+   "o": [
+    "That's very kind of you.",
+    "Yes, you shall.",
+    "Never mind me.",
+    "Here you aren't."
+   ],
+   "why": "Cảm ơn lời đề nghị giúp."
+  },
+  {
+   "q": "Which sentence offers help?",
+   "o": [
+    "Can I help you with that?",
+    "Where do you live?",
+    "What did you do?",
+    "Do you like music?"
+   ],
+   "why": "{Can I help you …?}."
+  },
+  {
+   "q": "In the listening, volunteers will ___ meals.",
+   "o": [
+    "deliver",
+    "sell",
+    "grow",
+    "throw"
+   ],
+   "why": "{deliver meals}."
+  },
+  {
+   "q": "Save the Children started in ___.",
+   "o": [
+    "1919",
+    "1819",
+    "1999",
+    "2019"
+   ],
+   "why": "{in 1919}."
+  },
+  {
+   "q": "Volunteering can ___ your confidence.",
+   "o": [
+    "boost",
+    "donate",
+    "apply",
+    "suffer"
+   ],
+   "why": "{boost confidence}."
+  }
+ ]
 }

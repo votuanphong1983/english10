@@ -103,34 +103,595 @@
   ]
  },
  "writing": {
-  "task": "Viết đoạn 90-120 từ: Should men and women have equal job opportunities?",
+  "task": "Viết đoạn 120-150 từ: Can women be good surgeons? (Phụ nữ có làm bác sĩ phẫu thuật giỏi được không?)",
   "outline": [
    [
     "Câu mở đoạn",
-    "Nêu quan điểm.",
-    "I strongly believe that men and women should have equal job opportunities."
+    "Nêu ý kiến.",
+    "I strongly believe that women can be excellent surgeons."
    ],
    [
     "Lý do 1",
-    "Năng lực không tuỳ giới.",
-    "Firstly, ability does not depend on gender."
+    "Cẩn thận, khéo tay.",
+    "Firstly, many women are careful and have skilful hands."
    ],
    [
     "Lý do 2",
-    "Lợi cho kinh tế.",
-    "Secondly, the economy benefits when more people can use their talents."
+    "Giỏi lắng nghe bệnh nhân.",
+    "Secondly, they can listen to patients and explain things clearly."
    ],
    [
-    "Lý do 3",
-    "Hạnh phúc cá nhân.",
-    "Finally, people are happier when they can choose the job they love."
+    "Phản biện",
+    "Sức bền có thể rèn luyện.",
+    "Some people say the job is too tiring, but strength can be built with training."
    ],
    [
     "Câu kết",
     "Khẳng định lại.",
-    "Therefore, everyone must be treated equally at work."
+    "For these reasons, girls should be encouraged to follow this career."
    ]
   ],
-  "model": "I strongly believe that men and women should have equal job opportunities. Firstly, ability does not depend on gender. A woman can be an excellent pilot, and a man can be a very caring nurse. Secondly, the economy benefits when more people are able to use their talents. If half of the population cannot do certain jobs, a country loses many skilled workers. Finally, people are happier when they can choose the job they love. This also helps families because both parents can share the responsibility of earning money. Therefore, everyone must be treated equally at work and should be paid fairly for what they do."
- }
+  "model": "I strongly believe that women can be excellent surgeons. Firstly, many women are careful and have skilful hands, which are very important in an operating room. A small mistake can be dangerous, so a surgeon must pay attention to every detail. Secondly, they can listen to patients and explain things clearly, so patients feel less worried before an operation. Some people say that the job is too tiring for women because operations can last for many hours. However, strength and patience can be built with training, and both men and women feel tired after a long day. What really matters is knowledge, practice and a calm mind. For these reasons, I think girls who love medicine should be encouraged to follow this career, and they should be given the same opportunities as boys."
+ },
+ "pron": {
+  "focus": "trọng âm tính từ và động từ ba âm tiết",
+  "how": [
+   "Nhiều tính từ, động từ ba âm tiết nhấn âm **đầu**: {DIFficult, POPular, CELebrate, ORganise}.",
+   "Một số nhấn âm **giữa**, nhất là khi đầu từ là tiền tố: {imPORtant, exPENsive, enCOURage, conSIDer}."
+  ],
+  "groups": [
+   [
+    "Nhấn âm 1",
+    [
+     [
+      "difficult",
+      "/ˈdɪfɪkəlt/",
+      "khó"
+     ],
+     [
+      "popular",
+      "/ˈpɑpjələr/",
+      "phổ biến"
+     ],
+     [
+      "physical",
+      "/ˈfɪzɪkəl/",
+      "thuộc thể chất"
+     ],
+     [
+      "celebrate",
+      "/ˈseləˌbreɪt/",
+      "ăn mừng"
+     ],
+     [
+      "organise",
+      "/ˈɔrɡəˌnaɪz/",
+      "tổ chức"
+     ]
+    ]
+   ],
+   [
+    "Nhấn âm 2",
+    [
+     [
+      "important",
+      "/ɪmˈpɔrtənt/",
+      "quan trọng"
+     ],
+     [
+      "expensive",
+      "/ɪkˈspensɪv/",
+      "đắt"
+     ],
+     [
+      "encourage",
+      "/ɪnˈkɜrɪdʒ/",
+      "khuyến khích"
+     ],
+     [
+      "consider",
+      "/kənˈsɪdər/",
+      "cân nhắc"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "It is **important** to **encourage** girls.",
+    "Khuyến khích các bạn gái là điều quan trọng."
+   ],
+   [
+    "Football is **popular** but **difficult**.",
+    "Bóng đá phổ biến nhưng khó."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Which word is stressed on the first syllable?",
+    "o": [
+     "popular",
+     "important",
+     "expensive",
+     "consider"
+    ],
+    "why": "{POPular}."
+   },
+   {
+    "q": "Which word is stressed on the second syllable?",
+    "o": [
+     "encourage",
+     "celebrate",
+     "difficult",
+     "organise"
+    ],
+    "why": "{enCOURage}."
+   },
+   {
+    "q": "Which word has a different stress pattern?",
+    "o": [
+     "important",
+     "physical",
+     "difficult",
+     "popular"
+    ],
+    "why": "{imPORtant} nhấn âm 2."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Người phụ nữ đầu tiên bay vào vũ trụ",
+  "audio": "unit/listen-6.mp3",
+  "lines": [
+   [
+    "A",
+    "Today I'd like to talk about Valentina Tereshkova.",
+    "Hôm nay mình muốn kể về Valentina Tereshkova."
+   ],
+   [
+    "A",
+    "She was born in Russia in nineteen thirty-seven.",
+    "Bà sinh ở Nga năm 1937."
+   ],
+   [
+    "A",
+    "When she was young, she worked in a textile factory, and her hobby was parachute jumping.",
+    "Hồi trẻ bà làm ở nhà máy dệt, sở thích là nhảy dù."
+   ],
+   [
+    "A",
+    "In nineteen sixty-three, she became the first woman to fly into space.",
+    "Năm 1963, bà trở thành người phụ nữ đầu tiên bay vào vũ trụ."
+   ],
+   [
+    "A",
+    "Her flight lasted almost three days, and she went around the Earth forty-eight times.",
+    "Chuyến bay kéo dài gần ba ngày, bà bay quanh Trái Đất bốn mươi tám vòng."
+   ],
+   [
+    "A",
+    "Her story shows that women can do jobs that people once thought were only for men.",
+    "Câu chuyện của bà cho thấy phụ nữ làm được những việc từng bị coi là chỉ dành cho đàn ông."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Where did Tereshkova work when she was young?",
+    "o": [
+     "In a textile factory",
+     "In a hospital",
+     "At a school",
+     "On a farm"
+    ],
+    "why": "{worked in a textile factory}."
+   },
+   {
+    "q": "What was her hobby?",
+    "o": [
+     "Parachute jumping",
+     "Swimming",
+     "Painting",
+     "Cooking"
+    ],
+    "why": "{her hobby was parachute jumping}."
+   },
+   {
+    "q": "When did she fly into space?",
+    "o": [
+     "In 1963",
+     "In 1937",
+     "In 1969",
+     "In 1993"
+    ],
+    "why": "{In nineteen sixty-three}; 1937 là năm sinh."
+   },
+   {
+    "q": "How long did her flight last?",
+    "o": [
+     "Almost three days",
+     "Forty-eight days",
+     "One day",
+     "Three weeks"
+    ],
+    "why": "{almost three days}; 48 là số vòng bay."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Đồng ý và không đồng ý",
+  "lines": [
+   [
+    "A",
+    "I think men make better pilots than women.",
+    "Tớ nghĩ đàn ông làm phi công giỏi hơn phụ nữ."
+   ],
+   [
+    "B",
+    "I'm afraid I don't agree. Women can be excellent pilots if they are trained well.",
+    "Tớ e là không đồng ý. Phụ nữ được đào tạo tốt thì lái rất giỏi."
+   ],
+   [
+    "A",
+    "You may be right. Training is what matters.",
+    "Có lẽ cậu đúng. Quan trọng là được đào tạo."
+   ],
+   [
+    "B",
+    "Exactly. Everyone should be given a chance.",
+    "Chính xác. Ai cũng nên được trao cơ hội."
+   ]
+  ],
+  "phrases": [
+   [
+    "I completely agree.",
+    "Tớ hoàn toàn đồng ý."
+   ],
+   [
+    "I'm afraid I don't agree.",
+    "Tớ e là không đồng ý."
+   ],
+   [
+    "You may be right, but …",
+    "Có thể cậu đúng, nhưng …"
+   ],
+   [
+    "Exactly.",
+    "Chính xác."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Bóng đá nữ",
+  "paras": [
+   [
+    "For a long time, women's football was not taken seriously, and in England women were even stopped from playing on major grounds.",
+    "Suốt một thời gian dài bóng đá nữ bị coi nhẹ, ở Anh phụ nữ còn bị cấm đá trên các sân lớn."
+   ],
+   [
+    "Today millions of women play. In 2023, Viet Nam's women's team played in the FIFA Women's World Cup for the first time.",
+    "Ngày nay hàng triệu phụ nữ chơi bóng. Năm 2023, đội tuyển nữ Việt Nam lần đầu dự World Cup."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "When did Viet Nam's women first play in the World Cup?",
+    "o": [
+     "In 2023",
+     "In 1999",
+     "In 2010",
+     "In 1963"
+    ],
+    "why": "{In 2023}."
+   },
+   {
+    "q": "How was women's football treated long ago?",
+    "o": [
+     "It was not taken seriously.",
+     "It was the most popular sport.",
+     "Only women could play football.",
+     "It was taught in every school."
+    ],
+    "why": "{not taken seriously}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which word is stressed differently?",
+     "o": [
+      "expensive",
+      "popular",
+      "difficult",
+      "physical"
+     ],
+     "why": "{exPENsive} nhấn âm 2."
+    },
+    {
+     "q": "Which word is stressed differently?",
+     "o": [
+      "organise",
+      "encourage",
+      "consider",
+      "important"
+     ],
+     "why": "{ORganise} nhấn âm 1."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "Men and women should be treated ___.",
+     "o": [
+      "equally",
+      "equal",
+      "equality",
+      "equals"
+     ],
+     "why": "Bổ nghĩa động từ → trạng từ."
+    },
+    {
+     "q": "A ___ puts out fires.",
+     "o": [
+      "firefighter",
+      "surgeon",
+      "pilot",
+      "nurse"
+     ],
+     "why": "{firefighter}: lính cứu hoả."
+    },
+    {
+     "q": "Girls should be ___ to study science.",
+     "o": [
+      "encouraged",
+      "limited",
+      "treated",
+      "contributed"
+     ],
+     "why": "{encourage sb to V}."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "This problem can ___ easily.",
+     "o": [
+      "be solved",
+      "solve",
+      "be solve",
+      "solved"
+     ],
+     "why": "{can + be + V3}."
+    },
+    {
+     "q": "Children must ___ from violence.",
+     "o": [
+      "be protected",
+      "protect",
+      "protected",
+      "be protect"
+     ],
+     "why": "{must + be + V3}."
+    },
+    {
+     "q": "Choose the passive: \"We should give girls more chances.\"",
+     "o": [
+      "Girls should be given more chances.",
+      "Girls should give more chances.",
+      "Girls should be gave more chances.",
+      "Girls are should given more chances."
+     ],
+     "why": "{should + be + V3}."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "Gender ___ means men and women have the same rights.",
+   "o": [
+    "equality",
+    "equal",
+    "equally",
+    "unequal"
+   ],
+   "why": "Cần danh từ."
+  },
+  {
+   "q": "A ___ performs operations in hospital.",
+   "o": [
+    "surgeon",
+    "pilot",
+    "firefighter",
+    "victim"
+   ],
+   "why": "{surgeon}: bác sĩ phẫu thuật."
+  },
+  {
+   "q": "He teaches young children at a ___.",
+   "o": [
+    "kindergarten",
+    "hospital",
+    "airport",
+    "factory"
+   ],
+   "why": "{kindergarten}: trường mầm non."
+  },
+  {
+   "q": "Domestic ___ must be stopped.",
+   "o": [
+    "violence",
+    "victim",
+    "violent",
+    "equality"
+   ],
+   "why": "{domestic violence}."
+  },
+  {
+   "q": "A pilot needs good ___.",
+   "o": [
+    "eyesight",
+    "kindergarten",
+    "violence",
+    "chores"
+   ],
+   "why": "{eyesight}: thị lực."
+  },
+  {
+   "q": "An ___ travels into space.",
+   "o": [
+    "astronaut",
+    "nurse",
+    "artist",
+    "audience"
+   ],
+   "why": "{astronaut}: phi hành gia."
+  },
+  {
+   "q": "Which word is stressed on the first syllable?",
+   "o": [
+    "celebrate",
+    "consider",
+    "encourage",
+    "expensive"
+   ],
+   "why": "{CELebrate}."
+  },
+  {
+   "q": "Which word is stressed on the second syllable?",
+   "o": [
+    "consider",
+    "organise",
+    "popular",
+    "physical"
+   ],
+   "why": "{conSIDer}."
+  },
+  {
+   "q": "Which word is stressed on the second syllable?",
+   "o": [
+    "expensive",
+    "difficult",
+    "celebrate",
+    "popular"
+   ],
+   "why": "{exPENsive}."
+  },
+  {
+   "q": "Homework must ___ before class.",
+   "o": [
+    "be done",
+    "do",
+    "done",
+    "be did"
+   ],
+   "why": "{must be + V3}."
+  },
+  {
+   "q": "The room should ___ every day.",
+   "o": [
+    "be cleaned",
+    "clean",
+    "be cleaning",
+    "cleaned"
+   ],
+   "why": "{should be + V3}."
+  },
+  {
+   "q": "Women can ___ the same jobs as men.",
+   "o": [
+    "do",
+    "be done",
+    "done",
+    "be do"
+   ],
+   "why": "Chủ ngữ tự làm → chủ động."
+  },
+  {
+   "q": "Mobile phones may not ___ during the exam.",
+   "o": [
+    "be used",
+    "use",
+    "be use",
+    "using"
+   ],
+   "why": "{may not be + V3}."
+  },
+  {
+   "q": "Choose the passive: \"They will offer her the job.\"",
+   "o": [
+    "She will be offered the job.",
+    "She will offer the job.",
+    "The job will offer her.",
+    "She will be offer the job."
+   ],
+   "why": "{will be + V3}."
+  },
+  {
+   "q": "Choose the passive: \"Parents can teach boys to cook.\"",
+   "o": [
+    "Boys can be taught to cook.",
+    "Boys can teach to cook.",
+    "Boys can be teach to cook.",
+    "Boys can taught to cook."
+   ],
+   "why": "{can be + taught}."
+  },
+  {
+   "q": "\"Women can't be good engineers.\" - \"___\"",
+   "o": [
+    "I'm afraid I don't agree.",
+    "You're welcome.",
+    "Yes, please.",
+    "Nice to see you."
+   ],
+   "why": "Phản đối lịch sự."
+  },
+  {
+   "q": "\"Everyone should have equal chances.\" - \"___\"",
+   "o": [
+    "I completely agree.",
+    "Never mind.",
+    "Not at all, thanks.",
+    "Here you are."
+   ],
+   "why": "Đồng ý."
+  },
+  {
+   "q": "Tereshkova was the first woman to fly into ___.",
+   "o": [
+    "space",
+    "Russia",
+    "a factory",
+    "the sea"
+   ],
+   "why": "{into space}."
+  },
+  {
+   "q": "In 2023, Viet Nam's women's team played in the ___.",
+   "o": [
+    "World Cup",
+    "Olympic swimming final",
+    "music festival",
+    "space station"
+   ],
+   "why": "{FIFA Women's World Cup}."
+  },
+  {
+   "q": "Girls should be given equal ___ to education.",
+   "o": [
+    "access",
+    "excess",
+    "success",
+    "process"
+   ],
+   "why": "{access to}: quyền tiếp cận."
+  }
+ ]
 }

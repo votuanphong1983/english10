@@ -132,5 +132,572 @@
    ]
   ],
   "model": "The laptop is one of the most useful inventions for students. Firstly, we can use it to search for information quickly and to take online courses. It has made learning much easier than before. Secondly, it is light and portable, so we can study almost anywhere, such as in the library or on a train. We can also install software for writing, drawing or practising English. Finally, it helps us relax by listening to music and keep in touch with friends who live far away. However, we should not spend too much time looking at the screen because this is bad for our eyes."
- }
+ },
+ "pron": {
+  "focus": "trọng âm danh từ ba âm tiết",
+  "how": [
+   "Nhiều danh từ ba âm tiết nhấn âm **đầu**: {BATtery, CAMera, INternet}.",
+   "Danh từ đuôi **-tion, -sion** nhấn âm **ngay trước đuôi**: {inVENtion}. Đuôi **-eer** thì nhấn chính nó: {engiNEER}.",
+   "Vẫn có từ phải nhớ riêng, ví dụ {comPUter, asSIStant} nhấn âm giữa."
+  ],
+  "groups": [
+   [
+    "Nhấn âm 1",
+    [
+     [
+      "battery",
+      "/ˈbætəri/",
+      "pin"
+     ],
+     [
+      "camera",
+      "/ˈkæmərə/",
+      "máy ảnh"
+     ],
+     [
+      "internet",
+      "/ˈɪntərˌnet/",
+      "mạng in-tơ-nét"
+     ]
+    ]
+   ],
+   [
+    "Nhấn âm 2",
+    [
+     [
+      "computer",
+      "/kəmˈpjutər/",
+      "máy tính"
+     ],
+     [
+      "invention",
+      "/ɪnˈvenʃən/",
+      "phát minh"
+     ],
+     [
+      "assistant",
+      "/əˈsɪstənt/",
+      "trợ lý"
+     ]
+    ]
+   ],
+   [
+    "Nhấn âm 3",
+    [
+     [
+      "engineer",
+      "/ˌendʒəˈnɪr/",
+      "kỹ sư"
+     ]
+    ]
+   ]
+  ],
+  "sentences": [
+   [
+    "The **engineer** has a new **invention**.",
+    "Kỹ sư có một phát minh mới."
+   ],
+   [
+    "My **computer** and **camera** need a new **battery**.",
+    "Máy tính và máy ảnh của tớ cần pin mới."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Which word is stressed on the first syllable?",
+    "o": [
+     "battery",
+     "computer",
+     "invention",
+     "engineer"
+    ],
+    "why": "{BATtery}."
+   },
+   {
+    "q": "Which word is stressed on the second syllable?",
+    "o": [
+     "invention",
+     "camera",
+     "internet",
+     "battery"
+    ],
+    "why": "{inVENtion}: trước đuôi -tion."
+   },
+   {
+    "q": "Which word is stressed on the last syllable?",
+    "o": [
+     "engineer",
+     "assistant",
+     "camera",
+     "computer"
+    ],
+    "why": "Đuôi {-eer} mang trọng âm."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Người máy hút bụi",
+  "audio": "unit/listen-5.mp3",
+  "lines": [
+   [
+    "A",
+    "What's that round thing moving on the floor?",
+    "Cái gì tròn tròn đang chạy trên sàn thế?"
+   ],
+   [
+    "B",
+    "It's our new robot vacuum cleaner. My parents bought it last week.",
+    "Robot hút bụi mới nhà tớ. Bố mẹ tớ mua tuần trước."
+   ],
+   [
+    "A",
+    "Is it easy to use?",
+    "Dùng có dễ không?"
+   ],
+   [
+    "B",
+    "Very easy. I just press a button on my phone, and it starts cleaning.",
+    "Rất dễ. Tớ chỉ bấm một nút trên điện thoại là nó dọn."
+   ],
+   [
+    "A",
+    "Can it climb stairs?",
+    "Nó leo cầu thang được không?"
+   ],
+   [
+    "B",
+    "No, it can't. But it can recognise furniture and go around it.",
+    "Không. Nhưng nó nhận ra đồ đạc và đi vòng qua."
+   ],
+   [
+    "A",
+    "What happens when the battery is low?",
+    "Hết pin thì sao?"
+   ],
+   [
+    "B",
+    "It goes back to its station and charges itself.",
+    "Nó tự về trạm sạc."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "When did B's parents buy the robot?",
+    "o": [
+     "Last week",
+     "Last year",
+     "Yesterday",
+     "Two months ago"
+    ],
+    "why": "{bought it last week}."
+   },
+   {
+    "q": "How does B start it?",
+    "o": [
+     "By pressing a button on the phone",
+     "By talking to it",
+     "By pushing it",
+     "With a remote on the wall"
+    ],
+    "why": "{press a button on my phone}."
+   },
+   {
+    "q": "What can't the robot do?",
+    "o": [
+     "Climb stairs",
+     "Clean the floor",
+     "Recognise furniture",
+     "Charge itself"
+    ],
+    "why": "{Can it climb stairs? No}."
+   },
+   {
+    "q": "What does it do when the battery is low?",
+    "o": [
+     "It goes back to charge itself.",
+     "It stops in the middle of the room.",
+     "It calls B's parents.",
+     "It works more slowly all day."
+    ],
+    "why": "{goes back to its station and charges itself}."
+   }
+  ]
+ },
+ "comm": {
+  "title": "Mua một thiết bị",
+  "lines": [
+   [
+    "A",
+    "Good morning. Can I help you?",
+    "Chào bạn. Tôi giúp gì được?"
+   ],
+   [
+    "B",
+    "Yes, please. I'm looking for a laptop for studying.",
+    "Vâng. Em đang tìm một chiếc laptop để học."
+   ],
+   [
+    "A",
+    "How about this one? It's light and the battery lasts all day.",
+    "Chiếc này thì sao? Nhẹ và pin dùng cả ngày."
+   ],
+   [
+    "B",
+    "It looks nice. How much is it?",
+    "Trông đẹp đấy ạ. Giá bao nhiêu ạ?"
+   ]
+  ],
+  "phrases": [
+   [
+    "I'm looking for …",
+    "Em đang tìm …"
+   ],
+   [
+    "How about this one?",
+    "Cái này thì sao?"
+   ],
+   [
+    "How much is it?",
+    "Giá bao nhiêu?"
+   ],
+   [
+    "I'll take it.",
+    "Em lấy cái này."
+   ]
+  ]
+ },
+ "culture": {
+  "title": "Người máy ASIMO và Sophia",
+  "paras": [
+   [
+    "ASIMO was a robot made by the Japanese company Honda. It could walk, climb stairs and carry things.",
+    "ASIMO là người máy của hãng Honda, Nhật Bản. Nó biết đi, leo cầu thang và bê đồ."
+   ],
+   [
+    "Sophia is a robot from a company in Hong Kong. She looks like a woman, shows facial expressions and answers questions.",
+    "Sophia là người máy của một công ty ở Hồng Kông. Cô trông giống phụ nữ, biểu lộ nét mặt và trả lời câu hỏi."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Who made ASIMO?",
+    "o": [
+     "Honda",
+     "Apple",
+     "Samsung",
+     "Nokia"
+    ],
+    "why": "{made by the Japanese company Honda}."
+   },
+   {
+    "q": "What can Sophia do?",
+    "o": [
+     "Show facial expressions",
+     "Fly to space",
+     "Cook dinner",
+     "Drive a bus"
+    ],
+    "why": "{shows facial expressions and answers questions}."
+   }
+  ]
+ },
+ "review": [
+  [
+   "Phát âm",
+   [
+    {
+     "q": "Which word is stressed differently?",
+     "o": [
+      "computer",
+      "battery",
+      "camera",
+      "internet"
+     ],
+     "why": "{comPUter} nhấn âm 2."
+    },
+    {
+     "q": "Which word is stressed differently?",
+     "o": [
+      "internet",
+      "invention",
+      "assistant",
+      "computer"
+     ],
+     "why": "{INternet} nhấn âm 1."
+    }
+   ]
+  ],
+  [
+   "Từ vựng",
+   [
+    {
+     "q": "Scientists do ___ in a laboratory.",
+     "o": [
+      "experiments",
+      "batteries",
+      "devices for",
+      "access"
+     ],
+     "why": "{do experiments}: làm thí nghiệm."
+    },
+    {
+     "q": "I need to ___ my phone. The battery is low.",
+     "o": [
+      "charge",
+      "install",
+      "solve",
+      "design"
+     ],
+     "why": "{charge}: sạc."
+    },
+    {
+     "q": "You have to ___ this app before using it.",
+     "o": [
+      "install",
+      "invent",
+      "charge",
+      "experiment"
+     ],
+     "why": "{install}: cài đặt."
+    }
+   ]
+  ],
+  [
+   "Ngữ pháp",
+   [
+    {
+     "q": "Scientists ___ many useful robots so far.",
+     "o": [
+      "have invented",
+      "invented",
+      "invent",
+      "are inventing"
+     ],
+     "why": "{so far} → hiện tại hoàn thành."
+    },
+    {
+     "q": "I enjoy ___ new apps.",
+     "o": [
+      "trying",
+      "to try",
+      "try",
+      "tried"
+     ],
+     "why": "{enjoy + V-ing}."
+    },
+    {
+     "q": "We use laptops ___ information.",
+     "o": [
+      "to search for",
+      "searching",
+      "search for",
+      "searched"
+     ],
+     "why": "Chỉ mục đích → {to V}."
+    }
+   ]
+  ]
+ ],
+ "test": [
+  {
+   "q": "A smartphone is a very ___ device.",
+   "o": [
+    "useful",
+    "use",
+    "used to",
+    "using"
+   ],
+   "why": "Cần tính từ: {useful}."
+  },
+  {
+   "q": "AI stands for artificial ___.",
+   "o": [
+    "intelligence",
+    "invention",
+    "inventor",
+    "information"
+   ],
+   "why": "{artificial intelligence}."
+  },
+  {
+   "q": "A ___ computer is easy to carry.",
+   "o": [
+    "portable",
+    "solar",
+    "harmful",
+    "remote"
+   ],
+   "why": "{portable}: xách tay."
+  },
+  {
+   "q": "___ energy comes from the sun.",
+   "o": [
+    "Solar",
+    "Portable",
+    "Software",
+    "Digital"
+   ],
+   "why": "{solar energy}."
+  },
+  {
+   "q": "The keyboard and screen are parts of the ___.",
+   "o": [
+    "hardware",
+    "software",
+    "access",
+    "experiment"
+   ],
+   "why": "{hardware}: phần cứng."
+  },
+  {
+   "q": "The robot can ___ faces.",
+   "o": [
+    "recognise",
+    "stain",
+    "charge",
+    "install"
+   ],
+   "why": "{recognise faces}."
+  },
+  {
+   "q": "Which word is stressed on the first syllable?",
+   "o": [
+    "camera",
+    "computer",
+    "assistant",
+    "invention"
+   ],
+   "why": "{CAMera}."
+  },
+  {
+   "q": "Which word is stressed on the second syllable?",
+   "o": [
+    "computer",
+    "battery",
+    "internet",
+    "camera"
+   ],
+   "why": "{comPUter}."
+  },
+  {
+   "q": "Which word is stressed on the third syllable?",
+   "o": [
+    "engineer",
+    "battery",
+    "invention",
+    "assistant"
+   ],
+   "why": "{engiNEER}."
+  },
+  {
+   "q": "She ___ her new laptop since Monday.",
+   "o": [
+    "has used",
+    "used",
+    "uses",
+    "is using"
+   ],
+   "why": "{since} → hiện tại hoàn thành."
+  },
+  {
+   "q": "___ you ever seen a talking robot?",
+   "o": [
+    "Have",
+    "Did",
+    "Do",
+    "Are"
+   ],
+   "why": "{ever} + V3 → {Have you ever seen}."
+  },
+  {
+   "q": "They ___ this machine in 2015.",
+   "o": [
+    "invented",
+    "have invented",
+    "invent",
+    "has invented"
+   ],
+   "why": "Có mốc {in 2015} → quá khứ đơn."
+  },
+  {
+   "q": "I haven't finished my project ___.",
+   "o": [
+    "yet",
+    "already",
+    "since",
+    "ever"
+   ],
+   "why": "{yet} đứng cuối câu phủ định."
+  },
+  {
+   "q": "My dad decided ___ a smart TV.",
+   "o": [
+    "to buy",
+    "buying",
+    "buy",
+    "bought"
+   ],
+   "why": "{decide + to V}."
+  },
+  {
+   "q": "Would you mind ___ me how to use it?",
+   "o": [
+    "showing",
+    "to show",
+    "show",
+    "shown"
+   ],
+   "why": "{mind + V-ing}."
+  },
+  {
+   "q": "Robots can help us ___ time.",
+   "o": [
+    "save",
+    "saving",
+    "saved",
+    "to saving"
+   ],
+   "why": "{help sb + V}."
+  },
+  {
+   "q": "___ the piano with an app is fun.",
+   "o": [
+    "Learning",
+    "Learn",
+    "Learned",
+    "Learns"
+   ],
+   "why": "Danh động từ làm chủ ngữ."
+  },
+  {
+   "q": "\"I'm looking for a tablet.\" - \"___\"",
+   "o": [
+    "How about this one?",
+    "You're welcome.",
+    "I'm fine, thanks.",
+    "See you."
+   ],
+   "why": "Người bán giới thiệu."
+  },
+  {
+   "q": "In the listening, the robot cannot ___.",
+   "o": [
+    "climb stairs",
+    "charge itself",
+    "clean the floor",
+    "go around furniture"
+   ],
+   "why": "{No, it can't}."
+  },
+  {
+   "q": "ASIMO was made in ___.",
+   "o": [
+    "Japan",
+    "France",
+    "Viet Nam",
+    "Canada"
+   ],
+   "why": "Honda là công ty Nhật."
+  }
+ ]
 }
