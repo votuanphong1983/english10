@@ -1,0 +1,12 @@
+{"title":"Quá khứ đơn hay hiện tại hoàn thành?","questions":[
+{"q": "She ___ to the gym since January.", "o": ["has gone", "went", "goes", "is going"], "why": "{since January} → {has gone}."},
+{"q": "We ___ a health talk last Friday.", "o": ["attended", "have attended", "attend", "has attended"], "why": "{last Friday} → quá khứ đơn."},
+{"q": "I ___ never ___ such a healthy meal.", "o": ["have / eaten", "did / eat", "was / eating", "has / eaten"], "why": "{never} (tính đến nay), chủ ngữ {I} → {have eaten}."},
+{"q": "When ___ you start doing yoga?", "o": ["did", "have", "do", "were"], "why": "Hỏi {When} về thời điểm đã qua → {did}."},
+{"q": "He has slept badly ___ three weeks.", "o": ["for", "since", "ago", "in"], "why": "{three weeks} là khoảng thời gian → {for}."},
+{"q": "My mum ___ breakfast yet, so she is hungry.", "o": ["hasn't had", "hasn't having", "doesn't had", "haven't had"], "why": "{yet} → hiện tại hoàn thành, {my mum} đi với {has}."},
+{"q": "In 2022, the doctor ___ him to change his diet.", "o": ["advised", "has advised", "advises", "have advised"], "why": "{In 2022} → quá khứ đơn."},
+{"q": "So far this year, I ___ two health books.", "o": ["have read", "will read", "am reading", "had been read"], "why": "{So far this year} → {have read}."},
+{"q": "Tom ___ his leg two years ago, but it is fine now.", "o": ["broke", "has broken", "breaks", "was break"], "why": "{two years ago} → {broke}."},
+{"q": "\"I started exercising in May and I still do it\" means:", "o": ["I have exercised since May.", "I exercised in May only.", "I have exercised for May.", "I will exercise in May."], "why": "Bắt đầu trong quá khứ và vẫn tiếp tục → {have exercised since May}."}
+]}
