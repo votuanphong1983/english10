@@ -1,6 +1,7 @@
 // Mèo Bơ dạy Anh 10 - web tĩnh, không backend, tiến độ lưu trong localStorage của máy đang dùng.
 import { timeline } from "./timeline.js";
 import { fullSentence } from "./text.js";
+import * as longPlayer from "./player.js";
 
 const app = document.getElementById("app");
 const KEY = "english10.v1";
@@ -42,6 +43,7 @@ const stopSound = () => { player.pause(); window.speechSynthesis?.cancel(); acti
 player.addEventListener("ended", stopSound);
 function speak(text, lang, btn) {
   stopSound();
+  longPlayer.pause();
   activeBtn = btn; btn.classList.add("on");
   const fallback = () => {
     if (!window.speechSynthesis) return stopSound();
@@ -139,9 +141,12 @@ async function lesson(id) {
   const meta = idx.lessons.find((l) => l.id === id);
   if (!meta) return lessons();
   const data = await load(`data/lessons/${id}.json`);
+  const audioInfo = await load(`audio/bai/${id}.json`).catch(() => null); // chưa sinh file thì bài vẫn đọc bình thường
+  const cards = {};
   app.innerHTML = `<h1>${meta.emoji} ${esc(meta.title)}</h1><p class="sub">${esc(meta.sub)}</p>` +
-    (data.image ? `<img class="cover" src="img/${data.image}" alt="" width="800" height="600">` : "");
-  for (const b of data.blocks) {
+    (data.image ? `<img class="cover" src="img/${data.image}" alt="" width="800" height="600">` : "") +
+    (audioInfo ? `<a class="btn ghost dl" href="audio/bai/${id}.mp3" download="Meo Bo - ${esc(meta.title)}.mp3">⬇️ Tải về nghe offline (${(audioInfo.bytes / 1048576).toFixed(1).replace(".", ",")} MB · ${Math.round(audioInfo.duration / 60)} phút)</a>` : "");
+  for (const [n, b] of data.blocks.entries()) {
     const card = document.createElement("section");
     card.className = `card ${b.type}`;
     if (b.type === "quiz") {
@@ -149,6 +154,7 @@ async function lesson(id) {
       b.questions.forEach((q) => card.appendChild(questionView(q)));
     } else card.innerHTML = BLOCKS[b.type](b);
     app.appendChild(card);
+    cards[n] = card;
   }
   const i = idx.lessons.indexOf(meta);
   const next = idx.lessons[i + 1];
@@ -158,6 +164,15 @@ async function lesson(id) {
     (next ? `<a class="btn alt" data-done href="#/lesson/${next.id}">➡️ Bài tiếp: ${esc(next.title)}</a>` : "");
   end.querySelectorAll("[data-done]").forEach((a) => a.addEventListener("click", () => { store.lessons[id] = true; save(); }));
   app.appendChild(end);
+  // route() đã đổi sang trang khác trong lúc chờ tải thì không gắn thanh phát nữa
+  if (audioInfo && location.hash === `#/lesson/${id}` && audioInfo.blocks.every((b) => cards[b.i])) {
+    longPlayer.mount({
+      id, title: meta.title, image: data.image ? `img/${data.image}` : "img/hero.jpg", info: audioInfo, cards,
+      end: [meta.quiz && { href: `#/quiz/${meta.quiz}`, label: "🎯 Làm trắc nghiệm" }, next && { href: `#/lesson/${next.id}`, label: `➡️ Bài tiếp: ${esc(next.title)}` }].filter(Boolean),
+      onPlay: stopSound,
+      onEnd: () => { store.lessons[id] = true; save(); },
+    });
+  }
 }
 
 async function quizMenu() {
@@ -175,7 +190,7 @@ async function quizMenu() {
     `<button class="btn ghost" id="reset">🗑️ Xoá tiến độ trên máy này</button>`;
   app.querySelector("#reset").addEventListener("click", () => {
     if (!confirm("Xoá hết tiến độ đã lưu trên máy này?")) return;
-    store = { q: {}, lessons: {}, best: {} }; save(); route();
+    store = { q: {}, lessons: {}, best: {} }; save(); longPlayer.clearPositions(); route();
   });
 }
 
@@ -260,6 +275,7 @@ async function unit(n) {
 const ROUTES = { "": home, lessons, lesson, quiz: (id) => (id ? quiz(id) : quizMenu()), units, unit };
 async function route() {
   stopSound();
+  longPlayer.unmount();
   const [name = "", arg] = location.hash.replace(/^#\/?/, "").split("/");
   const tab = { "": "home", lesson: "lessons", unit: "units" }[name] || name;
   document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("on", a.dataset.tab === tab));
