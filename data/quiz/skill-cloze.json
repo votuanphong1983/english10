@@ -1,0 +1,12 @@
+{"title":"Điền đoạn văn","questions":[
+{"q": "There isn't ___ time left.", "o": ["much", "many", "few", "a few"], "why": "{time} không đếm được."},
+{"q": "She has a ___ of friends online.", "o": ["number", "amount", "deal", "plenty"], "why": "{a number of} + đếm được."},
+{"q": "It takes a great ___ of patience.", "o": ["deal", "number", "many", "plenty"], "why": "{a great deal of} + không đếm được."},
+{"q": "The man to ___ I spoke was very helpful.", "o": ["whom", "who", "which", "that"], "why": "Sau giới từ {to}, chỉ người."},
+{"q": "The village, ___ my mother was born, is very peaceful.", "o": ["where", "which", "that", "whose"], "why": "Nơi chốn."},
+{"q": "We had ___ a good time that we didn't want to leave.", "o": ["such", "so", "very", "too"], "why": "{such + a + adj + noun... that}."},
+{"q": "The box was ___ heavy that I couldn't lift it.", "o": ["so", "such", "too", "enough"], "why": "{so + adj + that}."},
+{"q": "___ of the two answers is correct.", "o": ["Neither", "None", "No", "Not"], "why": "{Neither of the two}."},
+{"q": "Online courses are becoming ___ popular.", "o": ["increasingly", "increase", "increasing", "increased"], "why": "Trạng từ bổ nghĩa cho {popular}."},
+{"q": "Students can learn ___ their own pace.", "o": ["at", "in", "on", "with"], "why": "{at one's own pace}."}
+]}

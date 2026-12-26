@@ -1,0 +1,10 @@
+{"title":"Bị động khuyết thiếu","questions":[
+{"q": "Homework must ___ before Friday.", "o": ["be handed in", "hand in", "be hand in", "handed in"], "why": "{must be + V3}."},
+{"q": "This app can ___ for free.", "o": ["be downloaded", "download", "be downloading", "downloaded"], "why": "App được tải."},
+{"q": "Wild animals should not ___ as pets.", "o": ["be kept", "keep", "be keep", "kept"], "why": "{keep - kept - kept}."},
+{"q": "A lot of water could ___ if we fixed the pipes.", "o": ["be saved", "save", "saved", "be saving"], "why": "Nước được tiết kiệm."},
+{"q": "___ the meeting be held online?", "o": ["Will", "Is", "Does", "Has"], "why": "Trước {be held} cần modal."},
+{"q": "Girls ___ be stopped from going to school.", "o": ["must not", "not must", "don't must", "must not to"], "why": "Phủ định: {must not}."},
+{"q": "All students will ___ a tablet.", "o": ["be given", "give", "be gave", "giving"], "why": "Học sinh được phát máy."},
+{"q": "These rules may ___ next term.", "o": ["be changed", "change to", "be change", "changing"], "why": "{may be + V3}."}
+]}

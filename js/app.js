@@ -3,6 +3,7 @@ import { timeline } from "./timeline.js";
 import { fullSentence } from "./text.js";
 import * as longPlayer from "./player.js";
 import * as vocab from "./vocab.js";
+import * as exam from "./exam.js";
 
 const app = document.getElementById("app");
 const KEY = "english10.v1";
@@ -107,6 +108,7 @@ async function home() {
   app.innerHTML =
     `<div class="card hero"><img src="img/hero.jpg" alt="Mèo Bơ và cỗ máy thời gian" width="800" height="600">` +
     `<h1>${rich(idx.home.title)}</h1><p>${rich(idx.home.intro)}</p>` +
+    `<a class="btn exam-cta" href="#/exam">🏁 Ôn thi Học kỳ 1 · Học kỳ 2</a>` +
     `<a class="btn" href="#/lesson/${next.id}">🚀 Học bài: ${esc(next.title)}</a>` +
     `<a class="btn alt" href="#/quiz/mix">🎲 Làm thử 10 câu trộn</a></div>` +
     `<div class="card"><h2>Sổ chiến tích 🏆</h2><p>Trả lời đúng <b>${done}/${qs.length}</b> câu</p><div class="bar"><i style="width:${(100 * done) / qs.length}%"></i></div>` +
@@ -115,7 +117,8 @@ async function home() {
 
 async function lessons() {
   const idx = await getIndex();
-  app.innerHTML = `<h1>📖 Bài giảng</h1><p class="sub">Đi theo thứ tự từ trên xuống là dễ nhất.</p>` + idx.lessons.map(lessonTile).join("");
+  app.innerHTML = `<h1>📖 Bài giảng</h1><p class="sub">Đi theo thứ tự từ trên xuống là dễ nhất.</p>` +
+    idx.groups.map((g) => `<h2 class="group">${esc(g.title)}</h2>` + idx.lessons.filter((l) => (l.group || "") === g.id).map(lessonTile).join("")).join("");
 }
 
 const WHO = { bo: ["🐱", "Mèo Bơ"], ti: ["👦", "Tí"], na: ["👧", "Na"], me: ["👩", "Mẹ"] };
@@ -269,17 +272,18 @@ async function unit(n) {
 }
 
 // ---------- điều hướng ----------
-const ROUTES = { "": home, cards: (arg) => vocab.cards(app, arg), lessons, lesson, quiz: (id) => (id ? quiz(id) : quizMenu()), units, unit };
+const ROUTES = { "": home, exam: (a, b, c) => exam.exam(app, a, b, c), cards: (arg) => vocab.cards(app, arg), lessons, lesson, quiz: (id) => (id ? quiz(id) : quizMenu()), units, unit };
 async function route() {
   stopSound();
   longPlayer.unmount();
-  const [name = "", arg] = location.hash.replace(/^#\/?/, "").split("/");
+  exam.unmount();
+  const [name = "", arg, arg2, arg3] = location.hash.replace(/^#\/?/, "").split("/");
   const tab = { "": "home", lesson: "lessons", unit: "units" }[name] || name;
   document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("on", a.dataset.tab === tab));
   scrollTo(0, 0);
   try {
     await voicesReady;
-    await (ROUTES[name] || home)(arg);
+    await (ROUTES[name] || home)(arg, arg2, arg3);
     await vocab.decorate(name, arg, app);
   } catch (err) {
     console.error(err);

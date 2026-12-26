@@ -1,0 +1,12 @@
+{"title":"Should have + V3","questions":[
+{"q": "I failed the test. I should have ___ harder.", "o": ["studied", "study", "studying", "to study"], "why": "{should have + V3}."},
+{"q": "We missed the bus. We ___ have got up earlier.", "o": ["should", "must", "would", "will"], "why": "Lời tiếc: nên dậy sớm."},
+{"q": "It was wrong of you to lie. You ___ have lied.", "o": ["shouldn't", "should", "couldn't", "mustn't"], "why": "{shouldn't have + V3}."},
+{"q": "She isn't here. She must have ___ home.", "o": ["gone", "go", "went", "going"], "why": "V3 của {go} là {gone}."},
+{"q": "Why did you walk? I could have ___ you a lift.", "o": ["given", "gave", "give", "giving"], "why": "V3 của {give}."},
+{"q": "Which means \"I regret not helping her\"?", "o": ["I should have helped her.", "I shouldn't have helped her.", "I must have helped her.", "I should help her."], "why": "Tiếc vì không giúp."},
+{"q": "You ought ___ more vegetables.", "o": ["to eat", "eat", "eating", "have eaten"], "why": "{ought to + V}."},
+{"q": "He shouldn't have ___ so much money on games.", "o": ["spent", "spend", "spending", "spends"], "why": "V3 của {spend}."},
+{"q": "The lights are off. They ___ have gone to bed.", "o": ["must", "should", "can't", "need"], "why": "Đoán chắc → {must have}."},
+{"q": "You should have ___ me the truth.", "o": ["told", "tell", "telling", "tells"], "why": "{told} là V3 của {tell}."}
+]}

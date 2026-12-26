@@ -1,0 +1,12 @@
+{"title":"Đảo ngữ","questions":[
+{"q": "Barely ___ asleep when the alarm went off.", "o": ["had I fallen", "I had fallen", "did I fell", "I fell"], "why": "{Barely had + S + V3}."},
+{"q": "Scarcely had she opened the door ___ the cat ran out.", "o": ["when", "than", "then", "that"], "why": "{Scarcely... when}."},
+{"q": "No sooner ___ the news than he phoned his parents.", "o": ["had he heard", "he had heard", "has he heard", "he heard"], "why": "{No sooner had + S + V3}."},
+{"q": "Not only ___ the windows, but he also mopped the floor.", "o": ["did he clean", "he cleaned", "cleaned he", "did he cleaned"], "why": "{did + S + V nguyên mẫu}."},
+{"q": "Never ___ such beautiful music.", "o": ["have I heard", "I have heard", "I heard", "heard I"], "why": "{Never have + S + V3}."},
+{"q": "Hardly had the game begun when it ___ to snow.", "o": ["started", "had started", "has started", "starting"], "why": "Việc xảy ra sau → quá khứ đơn."},
+{"q": "No sooner had we sat down than the lights ___ out.", "o": ["went", "had gone", "go", "have gone"], "why": "Sau {than} là quá khứ đơn."},
+{"q": "Not only ___ helpful, but it is also cheap.", "o": ["is the app", "the app is", "does the app", "the app does"], "why": "Đảo {be} lên trước chủ ngữ."},
+{"q": "Never before ___ so many volunteers in our town.", "o": ["have we had", "we have had", "we had", "had we have"], "why": "{Never before have we + V3}."},
+{"q": "Which sentence is correct?", "o": ["Hardly had he arrived when the meeting began.", "Hardly he had arrived when the meeting began.", "Hardly had he arrived than the meeting began.", "Hardly did he arrived when the meeting began."], "why": "Đảo {had} và đi với {when}."}
+]}

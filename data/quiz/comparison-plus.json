@@ -1,0 +1,10 @@
+{"title":"Bẫy so sánh","questions":[
+{"q": "Today is ___ hotter than yesterday.", "o": ["far", "very", "too", "so"], "why": "{far + so sánh hơn}."},
+{"q": "My bag is not as heavy ___ yours.", "o": ["as", "than", "like", "so"], "why": "{not as ... as}."},
+{"q": "It is one of the most famous ___ in Asia.", "o": ["caves", "cave", "of caves", "caving"], "why": "Số nhiều sau {one of}."},
+{"q": "The ___ we leave, the sooner we arrive.", "o": ["earlier", "early", "earliest", "more early"], "why": "{The earlier..., the sooner...}."},
+{"q": "This is the ___ day of my life.", "o": ["happiest", "happier", "most happiest", "more happy"], "why": "{happy → happiest}."},
+{"q": "Her English is ___ than mine.", "o": ["better", "gooder", "more good", "best"], "why": "{good → better}."},
+{"q": "Buses are ___ expensive than taxis.", "o": ["less", "fewer", "little", "least"], "why": "{less + tính từ + than}."},
+{"q": "No one in my class is ___ than Minh.", "o": ["taller", "tallest", "the taller", "as tall"], "why": "{No one... taller than} = Minh cao nhất."}
+]}

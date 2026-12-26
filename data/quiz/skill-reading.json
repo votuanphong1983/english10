@@ -1,0 +1,12 @@
+{"title":"Đọc hiểu","questions":[
+{"q": "\"Mainly about\" asks for the ___.", "o": ["main idea", "smallest detail", "last sentence", "writer's name"], "why": "Hỏi ý chính."},
+{"q": "\"Closest in meaning\" asks for a ___.", "o": ["synonym", "opposite", "title", "reason"], "why": "Từ đồng nghĩa."},
+{"q": "\"OPPOSITE in meaning\" asks for an ___.", "o": ["antonym", "synonym", "example", "opinion"], "why": "Từ trái nghĩa."},
+{"q": "\"Which is TRUE according to the passage?\" You should ___.", "o": ["check each option against the text", "choose the longest option", "use your own opinion", "read only the title"], "why": "Soi với bài."},
+{"q": "\"It can be inferred\" means you must ___.", "o": ["draw a conclusion from the text", "copy a sentence", "count the paragraphs", "translate everything"], "why": "Suy luận từ bài."},
+{"q": "Lan is very reliable: she always does what she promises. \"Reliable\" means ___.", "o": ["trustworthy", "lazy", "noisy", "wealthy"], "why": "Đoán từ vế sau dấu hai chấm."},
+{"q": "Tom bought a kite and flew it all day. \"It\" refers to ___.", "o": ["the kite", "Tom", "the day", "the shop"], "why": "Thay vào thử."},
+{"q": "The roads were congested, so we moved very slowly. \"Congested\" means ___.", "o": ["crowded", "empty", "clean", "wide"], "why": "Đi chậm vì đông."},
+{"q": "Some people like it; others, however, do not. \"Others\" refers to other ___.", "o": ["people", "things to like", "passages", "reasons"], "why": "Đối lại với {Some people}."},
+{"q": "Words like \"all\" and \"never\" in an option are often ___.", "o": ["a warning sign", "always correct", "the main idea", "synonyms"], "why": "Khẳng định tuyệt đối thường sai."}
+]}

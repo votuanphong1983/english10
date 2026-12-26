@@ -1,0 +1,10 @@
+{"title":"Có phẩy hay không","questions":[
+{"q": "Uncle Nam, ___ works in Japan, will come home soon.", "o": ["who", "that", "which", "whom he"], "why": "Người, có phẩy → {who}."},
+{"q": "The book ___ you lent me is great.", "o": ["which", "who", "whose", "where"], "why": "Vật, làm tân ngữ → {which}."},
+{"q": "This is Lan, ___ brother is in my class.", "o": ["whose", "who", "who's", "which"], "why": "Anh của Lan → {whose}."},
+{"q": "It rained all week, ___ spoiled our trip.", "o": ["which", "that", "what", "it"], "why": "{, which} thay cả việc trước."},
+{"q": "The town ___ I was born is small.", "o": ["where", "which", "who", "whose"], "why": "Nơi chốn → {where}."},
+{"q": "Ha Long Bay, ___ is in Quang Ninh, is famous.", "o": ["which", "that", "where", "who"], "why": "Có phẩy, làm chủ ngữ → {which}."},
+{"q": "People ___ recycle help the planet.", "o": ["who", "which", "whose", "whom"], "why": "Người làm chủ ngữ."},
+{"q": "The teacher to ___ I spoke was kind.", "o": ["whom", "who", "that", "which"], "why": "Sau giới từ chỉ người → {whom}."}
+]}

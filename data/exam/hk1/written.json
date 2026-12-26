@@ -1,0 +1,535 @@
+{
+ "forms": [
+  {
+   "q": "The new ramp makes the library ___ to people in wheelchairs.",
+   "root": "ACCESS",
+   "a": [
+    "accessible"
+   ],
+   "why": "{make + vật + tính từ} → **accessible**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "Alexander Graham Bell is often called the ___ of the telephone.",
+   "root": "INVENT",
+   "a": [
+    "inventor"
+   ],
+   "why": "Người phát minh → đuôi **-or**: {inventor}.",
+   "k": "f-people"
+  },
+  {
+   "q": "We were touched by the ___ of the villagers, who shared their food with us.",
+   "root": "GENEROUS",
+   "a": [
+    "generosity"
+   ],
+   "why": "Sau {the} cần danh từ: **generosity**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "The volunteers worked ___ all night to move families to safety.",
+   "root": "TIRE",
+   "a": [
+    "tirelessly"
+   ],
+   "why": "Làm không biết mệt: trạng từ **tirelessly**. Đừng viết {tiredly} (làm một cách mệt mỏi), nghĩa ngược với tinh thần cứu người.",
+   "k": "f-adv"
+  },
+  {
+   "q": "The centre offers free classes for children with learning ___.",
+   "root": "ABLE",
+   "a": [
+    "disabilities"
+   ],
+   "why": "**learning disabilities** = khuyết tật học tập, dùng số nhiều.",
+   "k": "f-prefix"
+  },
+  {
+   "q": "Smartphones are among the most important ___ of our time.",
+   "root": "INVENT",
+   "a": [
+    "inventions"
+   ],
+   "why": "{among + số nhiều} → **inventions**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "She sang so ___ that the whole audience stood up.",
+   "root": "BEAUTY",
+   "a": [
+    "beautifully"
+   ],
+   "why": "Bổ nghĩa cho {sang} → trạng từ.",
+   "k": "f-adv"
+  },
+  {
+   "q": "Plastic waste is seriously harmful to the ___.",
+   "root": "ENVIRONMENTAL",
+   "a": [
+    "environment"
+   ],
+   "why": "Sau {the} → danh từ **environment**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "Parents should teach children to take ___ for their own rooms.",
+   "root": "RESPONSIBLE",
+   "a": [
+    "responsibility"
+   ],
+   "why": "**take responsibility for**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "The band gave an amazing ___ at the school festival.",
+   "root": "PERFORM",
+   "a": [
+    "performance"
+   ],
+   "why": "Sau {an amazing} → danh từ **performance**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "Solar power is a ___ source of energy.",
+   "root": "SUSTAIN",
+   "a": [
+    "sustainable"
+   ],
+   "why": "Trước danh từ {source} → tính từ **sustainable**.",
+   "k": "f-adj"
+  },
+  {
+   "q": "Many ___ joined the race to raise money for the hospital.",
+   "root": "PARTICIPATE",
+   "a": [
+    "participants"
+   ],
+   "why": "{Many} + người → **participants** (số nhiều).",
+   "k": "f-people"
+  },
+  {
+   "q": "The show was so ___ that some people fell asleep.",
+   "root": "BORE",
+   "a": [
+    "boring"
+   ],
+   "why": "Vật **gây** chán → {-ing}.",
+   "k": "f-adj"
+  },
+  {
+   "q": "Thanks to the ___ of the internet, we can learn from anywhere.",
+   "root": "DEVELOP",
+   "a": [
+    "development"
+   ],
+   "why": "{the ___ of} → danh từ **development**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "He is a very ___ musician who can play five instruments.",
+   "root": "TALENT",
+   "a": [
+    "talented"
+   ],
+   "why": "Trước danh từ → tính từ **talented**.",
+   "k": "f-adj"
+  },
+  {
+   "q": "Recycling helps to reduce ___.",
+   "root": "POLLUTE",
+   "a": [
+    "pollution"
+   ],
+   "why": "Sau {reduce} cần danh từ **pollution**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "Our whole ___ joined the clean-up last Sunday.",
+   "root": "NEIGHBOUR",
+   "a": [
+    "neighbourhood",
+    "neighborhood"
+   ],
+   "why": "Cả **khu xóm** cùng dọn → {neighbourhood}. Đuôi {-hood} chỉ một cộng đồng, một giai đoạn.",
+   "k": "f-noun"
+  },
+  {
+   "q": "The robot can be ___ controlled with a phone.",
+   "root": "EASY",
+   "a": [
+    "easily"
+   ],
+   "why": "Bổ nghĩa cho {controlled} → trạng từ **easily**.",
+   "k": "f-adv"
+  },
+  {
+   "q": "It is ___ to leave food out in such hot weather.",
+   "root": "HEALTH",
+   "a": [
+    "unhealthy"
+   ],
+   "why": "Đồ ăn để ngoài trời nóng: **không** lành mạnh → {unhealthy}. Nhớ xét nghĩa để thêm tiền tố.",
+   "k": "f-prefix"
+  },
+  {
+   "q": "All the money from the concert will go to a local ___ for homeless people.",
+   "root": "CHARITABLE",
+   "a": [
+    "charity"
+   ],
+   "why": "Sau {a local} cần danh từ: **charity**.",
+   "k": "f-noun"
+  },
+  {
+   "q": "It is very ___ of you to share your lunch with the new student.",
+   "root": "THOUGHT",
+   "a": [
+    "thoughtful"
+   ],
+   "k": "f-adj",
+   "why": "{very ___ of you} → tính từ khen: **thoughtful** (chu đáo)."
+  },
+  {
+   "q": "The ___ of this machine saved workers hours of hard labour.",
+   "root": "INVENT",
+   "a": [
+    "invention"
+   ],
+   "k": "f-noun",
+   "why": "{The ___ of} → danh từ chỉ sự việc / vật: **invention**."
+  },
+  {
+   "q": "The club needs more ___ to help at the weekend market.",
+   "root": "VOLUNTARY",
+   "a": [
+    "volunteers"
+   ],
+   "k": "f-people",
+   "why": "{more} + người, đếm được → **volunteers**."
+  },
+  {
+   "q": "Please drive ___ because there are children playing nearby.",
+   "root": "CARE",
+   "a": [
+    "carefully"
+   ],
+   "k": "f-adv",
+   "why": "Bổ nghĩa cho {drive} → trạng từ **carefully**."
+  },
+  {
+   "q": "It is ___ to expect one person to do all the housework.",
+   "root": "FAIR",
+   "a": [
+    "unfair"
+   ],
+   "k": "f-prefix",
+   "why": "Bắt một người làm hết thì **không công bằng** → {unfair}."
+  }
+ ],
+ "rewrites": [
+  {
+   "src": "As soon as the concert began, it started to rain.",
+   "pre": "Hardly",
+   "post": "when it started to rain.",
+   "a": [
+    "had the concert begun",
+    "had the concert started"
+   ],
+   "why": "**Hardly had + S + V3 + when...**",
+   "l": "inversion",
+   "k": "inversion"
+  },
+  {
+   "src": "She didn't phone the organisers, and now she is sorry.",
+   "pre": "She should",
+   "post": ".",
+   "a": [
+    "have phoned the organisers",
+    "have called the organisers",
+    "have phoned them",
+    "have called them"
+   ],
+   "why": "**should have + V3**: đáng lẽ nên làm mà không làm.",
+   "l": "should-have",
+   "k": "should"
+  },
+  {
+   "src": "A technician is going to check our computers.",
+   "pre": "We are going to have",
+   "post": ".",
+   "a": [
+    "our computers checked"
+   ],
+   "why": "**have + vật + V3** (tối đa 5 chữ).",
+   "l": "causative",
+   "k": "causative"
+  },
+  {
+   "src": "He wore a mask so that people would not recognise him.",
+   "pre": "He wore a mask to avoid",
+   "post": ".",
+   "a": [
+    "being recognised",
+    "being recognized",
+    "being recognised by people",
+    "being recognized by people"
+   ],
+   "why": "**avoid + being + V3**: tránh **bị** nhận ra.",
+   "l": "verb-patterns",
+   "k": "ving"
+  },
+  {
+   "src": "\"Why don't we plant some trees?\" said Nam.",
+   "pre": "Nam suggested",
+   "post": ".",
+   "a": [
+    "planting some trees",
+    "planting trees",
+    "that we plant some trees",
+    "that we should plant trees",
+    "we should plant some trees",
+    "we plant some trees"
+   ],
+   "why": "**suggest + V-ing** (hoặc {suggest that we should...}).",
+   "l": "verb-patterns",
+   "k": "ving"
+  },
+  {
+   "src": "Immediately after he opened the window, the lights went out.",
+   "pre": "No sooner",
+   "post": "than the lights went out.",
+   "a": [
+    "had he opened the window",
+    "had he opened it"
+   ],
+   "why": "**No sooner had + S + V3 + than...**. Chú ý: {no sooner} đi với {than}.",
+   "l": "inversion",
+   "k": "inversion"
+  },
+  {
+   "src": "They must paint the classroom before September.",
+   "pre": "The classroom",
+   "post": "before September.",
+   "a": [
+    "must be painted"
+   ],
+   "why": "Bị động khuyết thiếu: **must be + V3**.",
+   "l": "passive",
+   "k": "passive"
+  },
+  {
+   "src": "I last saw Nam two years ago.",
+   "pre": "I haven't",
+   "post": ".",
+   "a": [
+    "seen Nam for two years",
+    "seen Nam in two years"
+   ],
+   "why": "{last + quá khứ} → {haven't + V3 + for}.",
+   "l": "present-perfect",
+   "k": "perfect"
+  },
+  {
+   "src": "It was wrong of you to leave the tap running.",
+   "pre": "You shouldn't",
+   "post": ".",
+   "a": [
+    "have left the tap running",
+    "have left the tap on"
+   ],
+   "why": "**shouldn't have + V3**: đã làm, mà không nên.",
+   "l": "should-have",
+   "k": "should"
+  },
+  {
+   "src": "The man is very kind. He lives next door.",
+   "pre": "The man",
+   "post": "is very kind.",
+   "a": [
+    "who lives next door",
+    "that lives next door",
+    "living next door"
+   ],
+   "why": "Mệnh đề quan hệ {who lives}, hoặc rút gọn {living}.",
+   "l": "reduced-relative",
+   "k": "reduced"
+  },
+  {
+   "src": "This is the first time I have joined a charity walk.",
+   "pre": "I have never",
+   "post": "before.",
+   "a": [
+    "joined a charity walk"
+   ],
+   "why": "{the first time} = **never ... before**.",
+   "l": "present-perfect",
+   "k": "perfect"
+  },
+  {
+   "src": "She didn't only write the song; she also sang it.",
+   "pre": "Not only",
+   "post": ", but she also sang it.",
+   "a": [
+    "did she write the song",
+    "did she write it"
+   ],
+   "why": "**Not only + did + S + V**: đảo ngữ, động từ về nguyên mẫu.",
+   "l": "inversion",
+   "k": "inversion"
+  },
+  {
+   "src": "Someone repaired my bike yesterday; I paid for it.",
+   "pre": "I had",
+   "post": "yesterday.",
+   "a": [
+    "my bike repaired",
+    "my bike fixed"
+   ],
+   "why": "**had + vật + V3**.",
+   "l": "causative",
+   "k": "causative"
+  },
+  {
+   "src": "\"Don't forget to charge the tablet,\" Mum said to me.",
+   "pre": "Mum reminded me",
+   "post": ".",
+   "a": [
+    "to charge the tablet"
+   ],
+   "why": "**remind somebody to V**.",
+   "l": "verb-patterns",
+   "k": "tov"
+  },
+  {
+   "src": "It is a waste that we didn't record the performance.",
+   "pre": "We should",
+   "post": ".",
+   "a": [
+    "have recorded the performance",
+    "have recorded it"
+   ],
+   "why": "**should have + V3**.",
+   "l": "should-have",
+   "k": "should"
+  },
+  {
+   "src": "The first moment she heard the news, she burst into tears.",
+   "pre": "Barely",
+   "post": "when she burst into tears.",
+   "a": [
+    "had she heard the news"
+   ],
+   "why": "**Barely had + S + V3 + when...**",
+   "l": "inversion",
+   "k": "inversion"
+  },
+  {
+   "src": "I regret not joining the music club.",
+   "pre": "I should",
+   "post": ".",
+   "a": [
+    "have joined the music club",
+    "have joined the club"
+   ],
+   "why": "Tiếc vì đã không làm → **should have + V3**.",
+   "l": "should-have",
+   "k": "should"
+  },
+  {
+   "src": "They asked a designer to make their website.",
+   "pre": "They got",
+   "post": ".",
+   "a": [
+    "their website made",
+    "a designer to make it"
+   ],
+   "why": "**get + người + to V** hoặc **get + vật + V3**.",
+   "l": "causative",
+   "k": "causative"
+  },
+  {
+   "src": "He doesn't like it when people interrupt him.",
+   "pre": "He dislikes",
+   "post": ".",
+   "a": [
+    "being interrupted",
+    "being interrupted by people",
+    "people interrupting him"
+   ],
+   "why": "**dislike + being + V3**: ghét **bị** ngắt lời.",
+   "l": "verb-patterns",
+   "k": "ving"
+  },
+  {
+   "src": "The robot which was designed by our team won first prize.",
+   "pre": "The robot",
+   "post": "won first prize.",
+   "a": [
+    "designed by our team"
+   ],
+   "why": "Rút gọn mệnh đề quan hệ bị động: bỏ {which was}, giữ **V3**.",
+   "l": "reduced-relative",
+   "k": "reduced"
+  },
+  {
+   "src": "The moment we left the house, it began to snow.",
+   "pre": "No sooner",
+   "post": "than it began to snow.",
+   "a": [
+    "had we left the house",
+    "had we left home"
+   ],
+   "why": "**No sooner had + S + V3 + than...**",
+   "l": "inversion",
+   "k": "inversion"
+  },
+  {
+   "src": "I regret not asking the teacher for help.",
+   "pre": "I should",
+   "post": "for help.",
+   "a": [
+    "have asked the teacher",
+    "have asked my teacher"
+   ],
+   "why": "Tiếc vì không hỏi → **should have asked**.",
+   "l": "should-have",
+   "k": "should"
+  },
+  {
+   "src": "Someone is going to paint our house next week. We will pay them.",
+   "pre": "We are going to have",
+   "post": "next week.",
+   "a": [
+    "our house painted"
+   ],
+   "why": "**have + vật + V3**.",
+   "l": "causative",
+   "k": "causative"
+  },
+  {
+   "src": "They left early because they didn't want to miss the bus.",
+   "pre": "They left early to avoid",
+   "post": "the bus.",
+   "a": [
+    "missing"
+   ],
+   "why": "**avoid + V-ing**.",
+   "l": "verb-patterns",
+   "k": "ving"
+  },
+  {
+   "src": "\"Would you like to join our band?\" Tom said to me.",
+   "pre": "Tom invited me",
+   "post": "band.",
+   "a": [
+    "to join their",
+    "to join his",
+    "to join the"
+   ],
+   "why": "**invite somebody to V**; {our} đổi thành {their / his}.",
+   "l": "verb-patterns",
+   "k": "tov"
+  }
+ ]
+}

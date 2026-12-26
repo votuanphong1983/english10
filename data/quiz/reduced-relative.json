@@ -1,0 +1,12 @@
+{"title":"Rút gọn mệnh đề quan hệ","questions":[
+{"q": "The woman ___ to the teacher is my mother.", "o": ["talking", "talked", "talks", "talk"], "why": "Chủ động → {V-ing}."},
+{"q": "The house ___ in 1990 is still strong.", "o": ["built", "building", "builds", "build"], "why": "Nhà được xây → V3."},
+{"q": "Do you know the girl ___ next to Nam?", "o": ["sitting", "sat down by", "sits", "is sit"], "why": "{who is sitting} rút thành {sitting}."},
+{"q": "The app ___ by my cousin helps people learn words.", "o": ["designed", "designing", "designs", "design"], "why": "Được thiết kế → V3."},
+{"q": "He was the last person ___ the room.", "o": ["to leave", "left", "leaves", "leave"], "why": "{the last... to V}."},
+{"q": "Most of the people ___ to the party came late.", "o": ["invited", "inviting", "invite", "invites"], "why": "Được mời → V3."},
+{"q": "The dog ___ in the yard is very friendly.", "o": ["running", "ran", "runs", "run"], "why": "Chó tự chạy → {V-ing}."},
+{"q": "Books ___ from the library must be returned on time.", "o": ["borrowed", "borrowing", "borrow", "borrows"], "why": "Sách được mượn → V3."},
+{"q": "She is the only student ___ full marks.", "o": ["to get", "got", "gets", "get"], "why": "{the only... to V}."},
+{"q": "Choose the short form of: \"the boy who was chosen\"", "o": ["the boy chosen", "the boy choosing", "the boy chose", "the boy to chose"], "why": "Bị động → giữ V3."}
+]}

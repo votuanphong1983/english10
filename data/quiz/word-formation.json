@@ -1,0 +1,12 @@
+{"title":"Dạng đúng của từ","questions":[
+{"q": "Air ___ is a serious problem in big cities.", "o": ["pollution", "pollute", "polluted", "pollutant"], "why": "{Air pollution} = ô nhiễm không khí."},
+{"q": "Children with physical ___ need our support.", "o": ["disabilities", "able", "ably", "enable"], "why": "{physical disabilities} = khuyết tật thể chất."},
+{"q": "The new software is very ___ for students.", "o": ["useful", "use", "usefully", "usage"], "why": "{be very + adjective}."},
+{"q": "Volunteers worked ___ to rebuild the school.", "o": ["tirelessly", "tired", "tiring", "tiredness"], "why": "Bổ nghĩa cho {worked} → trạng từ."},
+{"q": "The ___ of the show was excellent.", "o": ["performance", "perform", "performer", "performing"], "why": "Sau {The}, trước {of}: danh từ chỉ việc."},
+{"q": "It is ___ to finish all this work in one hour.", "o": ["impossible", "possible not", "possibility", "unpossible"], "why": "Phủ định của {possible} là {impossible}."},
+{"q": "Thirty ___ took part in the singing contest.", "o": ["participants", "participate", "participation", "participant"], "why": "Người, số nhiều → {participants}."},
+{"q": "We must protect the natural ___.", "o": ["environment", "environmental", "environmentally", "environ"], "why": "Sau tính từ {natural} → danh từ."},
+{"q": "Doing chores teaches children to be ___.", "o": ["responsible", "responsibility", "responsibly", "response"], "why": "{to be + adjective}."},
+{"q": "Mr. Lam has given a lot of money to ___.", "o": ["charity", "charitable", "charitably", "charm"], "why": "{give money to charity}."}
+]}

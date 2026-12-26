@@ -1,0 +1,12 @@
+{"title":"V-ing, to V hay V trần?","questions":[
+{"q": "I regret ___ you that your application was not successful.", "o": ["to inform", "informing", "inform", "informed"], "why": "Báo tin buồn lúc này → {regret to inform}."},
+{"q": "Do you remember ___ to this village when you were five?", "o": ["coming", "to come", "come", "came"], "why": "Kỷ niệm cũ → {remember coming}."},
+{"q": "After talking about pollution, the speaker went on ___ some solutions.", "o": ["to suggest", "suggesting", "suggest", "suggested"], "why": "Chuyển sang ý mới → {go on to V}."},
+{"q": "The doctor advised him ___ more water.", "o": ["to drink", "drinking", "drink", "drank"], "why": "{advise somebody to V}."},
+{"q": "I heard the baby ___ all night.", "o": ["crying", "to cry", "cried", "cries"], "why": "Khóc kéo dài cả đêm → {V-ing}."},
+{"q": "The film was so sad that it made me ___.", "o": ["cry", "to cry", "crying", "cried"], "why": "{make somebody + V}."},
+{"q": "She tried hard ___ the exam, and she did.", "o": ["to pass", "passing", "pass", "passed"], "why": "Cố gắng để đạt được → {try to V}."},
+{"q": "I can't stand ___ in long queues.", "o": ["waiting", "to waiting", "wait", "waited"], "why": "{can't stand + V-ing}."},
+{"q": "We are used to ___ our own lunch to school.", "o": ["bringing", "bring", "brought", "brings"], "why": "{be used to + V-ing} = đã quen."},
+{"q": "Would you like ___ us at the concert?", "o": ["to join", "joining", "join", "joined"], "why": "{would like + to V}."}
+]}

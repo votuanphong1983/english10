@@ -1,0 +1,12 @@
+{"title":"Have / get sth done","questions":[
+{"q": "He had his watch ___ last week.", "o": ["repaired", "repair", "to repair", "repairing"], "why": "{had + vật + V3}."},
+{"q": "You need to get your passport ___.", "o": ["renewed", "renew", "renewing", "to renew"], "why": "Hộ chiếu được gia hạn → V3."},
+{"q": "The teacher had the students ___ the classroom.", "o": ["tidy", "to tidy", "tidied", "tidies"], "why": "{have + người + V}."},
+{"q": "I finally got my dad ___ me a guitar.", "o": ["to buy", "buy", "bought", "buys"], "why": "{get + người + to V}."},
+{"q": "They are having a new kitchen ___.", "o": ["built", "build", "building", "to build"], "why": "Bếp được xây → V3."},
+{"q": "Where did you have your dress ___?", "o": ["made", "make", "making", "to make"], "why": "Váy được may → {made}."},
+{"q": "\"A dentist checked my teeth\" means:", "o": ["I had my teeth checked.", "I had checked my teeth.", "I had my teeth check.", "My teeth had me checked."], "why": "{had + vật + V3}."},
+{"q": "We must have this window ___ before winter.", "o": ["fixed", "fix", "fixing", "to fix"], "why": "Cửa sổ được sửa."},
+{"q": "She got a neighbour ___ her plants while she was away.", "o": ["to water", "water", "watered", "watering"], "why": "{get + người + to V}."},
+{"q": "Which sentence means someone else does the job?", "o": ["I will have my room painted.", "I will paint my room.", "I have painted my room.", "I am painting my room."], "why": "Chỉ {have + vật + V3} là nhờ người khác."}
+]}

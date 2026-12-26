@@ -1,0 +1,12 @@
+{"title":"Sắp xếp câu","questions":[
+{"q": "In a letter, which sentence usually comes first?", "o": ["I am writing to ask for your help.", "I look forward to hearing from you.", "Best wishes,", "Thanks again for everything."], "why": "Nêu lý do viết trước."},
+{"q": "In a letter, which sentence usually comes last?", "o": ["I look forward to hearing from you.", "I am writing about your advertisement.", "My name is Lan and I am sixteen.", "First, let me tell you about myself."], "why": "Câu chào kết."},
+{"q": "Which word shows the sentence adds one more point?", "o": ["Moreover", "However", "Therefore", "Instead"], "why": "{Moreover} = hơn nữa."},
+{"q": "Which word shows a contrast with the sentence before?", "o": ["However", "Besides", "Similarly", "Therefore"], "why": "{However} = tuy nhiên."},
+{"q": "Which word introduces a result?", "o": ["Therefore", "For example", "Firstly", "Although"], "why": "{Therefore} = vì vậy."},
+{"q": "\"These devices save time.\" What should come before it?", "o": ["A sentence naming some devices", "A concluding sentence", "A greeting", "A question about the weather"], "why": "{These devices} chỉ ngược về câu trước."},
+{"q": "Which is usually a topic sentence?", "o": ["Technology has changed the way we study.", "For instance, we can watch videos.", "This is why I like it.", "Also, it is cheap."], "why": "Ý chung, khái quát."},
+{"q": "\"Sure. What's the matter?\" comes after ___.", "o": ["a request for help", "a goodbye", "a thank-you", "an answer"], "why": "Nhận lời rồi hỏi chuyện gì."},
+{"q": "\"To begin with\" introduces ___.", "o": ["the first point", "the conclusion", "a contrast", "a result"], "why": "Mở ý đầu tiên."},
+{"q": "\"All in all\" introduces ___.", "o": ["the conclusion", "an example", "the first point", "a question"], "why": "{All in all} = tóm lại."}
+]}

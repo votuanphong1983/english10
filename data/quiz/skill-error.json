@@ -1,0 +1,12 @@
+{"title":"Tìm lỗi sai","questions":[
+{"q": "Find the error: \"I have seen that film last night.\"", "o": ["have seen", "that film", "last night"], "why": "Có {last night} → {saw}."},
+{"q": "Find the error: \"The number of students are rising.\"", "o": ["are", "The number of", "rising"], "why": "{The number of} → động từ số ít."},
+{"q": "Find the error: \"She speaks English very good.\"", "o": ["good", "speaks", "very"], "why": "Phải là {well}."},
+{"q": "Find the error: \"If it rains, we would stay home.\"", "o": ["would stay", "If", "rains"], "why": "Loại 1 → {will stay}."},
+{"q": "Find the error: \"He is interested for science.\"", "o": ["for", "He is", "science"], "why": "{interested in}."},
+{"q": "Find the error: \"My mother made me to study.\"", "o": ["to study", "made", "My mother"], "why": "{make somebody + V}."},
+{"q": "Find the error: \"Despite it was cold, they swam.\"", "o": ["Despite", "was cold", "swam"], "why": "Phải là {Although}."},
+{"q": "Find the error: \"This is the girl which won the prize.\"", "o": ["which", "This is", "the prize"], "why": "Người → {who}."},
+{"q": "Find the error: \"We must protecting the forest.\"", "o": ["protecting", "We must", "the forest"], "why": "{must + V}."},
+{"q": "Find the error: \"They have lived here since ten years.\"", "o": ["since", "have lived", "here"], "why": "Khoảng thời gian → {for}."}
+]}
