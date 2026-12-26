@@ -7,7 +7,7 @@
     "accessible"
    ],
    "why": "{make + vật + tính từ} → **accessible**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Cần từ loại gì trong mẫu {make + vật + ___}?"
   },
   {
    "q": "Alexander Graham Bell is often called the ___ of the telephone.",
@@ -16,7 +16,7 @@
     "inventor"
    ],
    "why": "Người phát minh → đuôi **-or**: {inventor}.",
-   "k": "f-people"
+   "k": "f-people", "h": "Cần một **người** làm ra phát minh (đứng sau {the}, trước {of})."
   },
   {
    "q": "We were touched by the ___ of the villagers, who shared their food with us.",
@@ -25,7 +25,7 @@
     "generosity"
    ],
    "why": "Sau {the} cần danh từ: **generosity**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Sau {the} và trước {of}: cần từ loại gì?"
   },
   {
    "q": "The volunteers worked ___ all night to move families to safety.",
@@ -34,7 +34,7 @@
     "tirelessly"
    ],
    "why": "Làm không biết mệt: trạng từ **tirelessly**. Đừng viết {tiredly} (làm một cách mệt mỏi), nghĩa ngược với tinh thần cứu người.",
-   "k": "f-adv"
+   "k": "f-adv", "h": "Từ này bổ nghĩa cho động từ {worked}."
   },
   {
    "q": "The centre offers free classes for children with learning ___.",
@@ -43,7 +43,7 @@
     "disabilities"
    ],
    "why": "**learning disabilities** = khuyết tật học tập, dùng số nhiều.",
-   "k": "f-prefix"
+   "k": "f-prefix", "h": "Trẻ cần lớp miễn phí vì có khó khăn: xét tiền tố đổi nghĩa và từ loại (sau {learning}, số nhiều?)."
   },
   {
    "q": "Smartphones are among the most important ___ of our time.",
@@ -52,7 +52,7 @@
     "inventions"
    ],
    "why": "{among + số nhiều} → **inventions**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Sau {the most important ... of}: danh từ, nhớ xét số ít hay số nhiều."
   },
   {
    "q": "She sang so ___ that the whole audience stood up.",
@@ -61,7 +61,7 @@
     "beautifully"
    ],
    "why": "Bổ nghĩa cho {sang} → trạng từ.",
-   "k": "f-adv"
+   "k": "f-adv", "h": "Bổ nghĩa cho động từ {sang}."
   },
   {
    "q": "Plastic waste is seriously harmful to the ___.",
@@ -70,7 +70,7 @@
     "environment"
    ],
    "why": "Sau {the} → danh từ **environment**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Sau {the}: cần danh từ, chỉ thế giới quanh ta."
   },
   {
    "q": "Parents should teach children to take ___ for their own rooms.",
@@ -79,7 +79,7 @@
     "responsibility"
    ],
    "why": "**take responsibility for**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Cụm {take ___ for}: cần danh từ."
   },
   {
    "q": "The band gave an amazing ___ at the school festival.",
@@ -88,7 +88,7 @@
     "performance"
    ],
    "why": "Sau {an amazing} → danh từ **performance**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Sau {an amazing}: danh từ."
   },
   {
    "q": "Solar power is a ___ source of energy.",
@@ -97,7 +97,7 @@
     "sustainable"
    ],
    "why": "Trước danh từ {source} → tính từ **sustainable**.",
-   "k": "f-adj"
+   "k": "f-adj", "h": "Trước danh từ {source}: tính từ."
   },
   {
    "q": "Many ___ joined the race to raise money for the hospital.",
@@ -106,7 +106,7 @@
     "participants"
    ],
    "why": "{Many} + người → **participants** (số nhiều).",
-   "k": "f-people"
+   "k": "f-people", "h": "Chỉ **người**, đứng sau {Many} nên xét số nhiều."
   },
   {
    "q": "The show was so ___ that some people fell asleep.",
@@ -115,7 +115,7 @@
     "boring"
    ],
    "why": "Vật **gây** chán → {-ing}.",
-   "k": "f-adj"
+   "k": "f-adj", "h": "Sau {so}, mô tả buổi diễn **gây ra** cảm giác."
   },
   {
    "q": "Thanks to the ___ of the internet, we can learn from anywhere.",
@@ -124,7 +124,7 @@
     "development"
    ],
    "why": "{the ___ of} → danh từ **development**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Sau {the} và trước {of}: danh từ."
   },
   {
    "q": "He is a very ___ musician who can play five instruments.",
@@ -133,7 +133,7 @@
     "talented"
    ],
    "why": "Trước danh từ → tính từ **talented**.",
-   "k": "f-adj"
+   "k": "f-adj", "h": "Trước {musician}: tính từ tả người có năng khiếu."
   },
   {
    "q": "Recycling helps to reduce ___.",
@@ -142,7 +142,7 @@
     "pollution"
    ],
    "why": "Sau {reduce} cần danh từ **pollution**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Sau {reduce} (tân ngữ): danh từ."
   },
   {
    "q": "Our whole ___ joined the clean-up last Sunday.",
@@ -152,7 +152,7 @@
     "neighborhood"
    ],
    "why": "Cả **khu xóm** cùng dọn → {neighbourhood}. Đuôi {-hood} chỉ một cộng đồng, một giai đoạn.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "{Our whole ___}: danh từ chỉ cả khu người ở quanh nhà."
   },
   {
    "q": "The robot can be ___ controlled with a phone.",
@@ -161,7 +161,7 @@
     "easily"
    ],
    "why": "Bổ nghĩa cho {controlled} → trạng từ **easily**.",
-   "k": "f-adv"
+   "k": "f-adv", "h": "Bổ nghĩa cho động từ {controlled}."
   },
   {
    "q": "It is ___ to leave food out in such hot weather.",
@@ -170,7 +170,7 @@
     "unhealthy"
    ],
    "why": "Đồ ăn để ngoài trời nóng: **không** lành mạnh → {unhealthy}. Nhớ xét nghĩa để thêm tiền tố.",
-   "k": "f-prefix"
+   "k": "f-prefix", "h": "Để đồ ăn ngoài trời nóng thì tốt hay không tốt cho người? Cần tính từ, chú ý tiền tố."
   },
   {
    "q": "All the money from the concert will go to a local ___ for homeless people.",
@@ -179,7 +179,7 @@
     "charity"
    ],
    "why": "Sau {a local} cần danh từ: **charity**.",
-   "k": "f-noun"
+   "k": "f-noun", "h": "Sau {a local}: danh từ chỉ một tổ chức."
   },
   {
    "q": "It is very ___ of you to share your lunch with the new student.",
@@ -187,7 +187,7 @@
    "a": [
     "thoughtful"
    ],
-   "k": "f-adj",
+   "k": "f-adj", "h": "Sau {It is very}: tính từ khen người.",
    "why": "{very ___ of you} → tính từ khen: **thoughtful** (chu đáo)."
   },
   {
@@ -196,7 +196,7 @@
    "a": [
     "invention"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {The} và trước {of this machine}: danh từ.",
    "why": "{The ___ of} → danh từ chỉ sự việc / vật: **invention**."
   },
   {
@@ -205,7 +205,7 @@
    "a": [
     "volunteers"
    ],
-   "k": "f-people",
+   "k": "f-people", "h": "Sau {more}, chỉ **người**, số nhiều.",
    "why": "{more} + người, đếm được → **volunteers**."
   },
   {
@@ -214,7 +214,7 @@
    "a": [
     "carefully"
    ],
-   "k": "f-adv",
+   "k": "f-adv", "h": "Bổ nghĩa cho động từ {drive}.",
    "why": "Bổ nghĩa cho {drive} → trạng từ **carefully**."
   },
   {
@@ -223,7 +223,7 @@
    "a": [
     "unfair"
    ],
-   "k": "f-prefix",
+   "k": "f-prefix", "h": "Một người làm hết việc nhà có hợp lý không? Cần tính từ, chú ý tiền tố.",
    "why": "Bắt một người làm hết thì **không công bằng** → {unfair}."
   }
  ],
@@ -238,7 +238,7 @@
    ],
    "why": "**Hardly had + S + V3 + when...**",
    "l": "inversion",
-   "k": "inversion"
+   "k": "inversion", "h": "Cấu trúc đảo ngữ {Hardly + trợ động từ + S + V3 + when}."
   },
   {
    "src": "She didn't phone the organisers, and now she is sorry.",
@@ -252,7 +252,7 @@
    ],
    "why": "**should have + V3**: đáng lẽ nên làm mà không làm.",
    "l": "should-have",
-   "k": "should"
+   "k": "should", "h": "Tiếc vì đã không làm: cấu trúc {should} + {have} + {V3}."
   },
   {
    "src": "A technician is going to check our computers.",
@@ -263,7 +263,7 @@
    ],
    "why": "**have + vật + V3** (tối đa 5 chữ).",
    "l": "causative",
-   "k": "causative"
+   "k": "causative", "h": "Cấu trúc nhờ làm: {have + vật + V3}."
   },
   {
    "src": "He wore a mask so that people would not recognise him.",
@@ -277,7 +277,7 @@
    ],
    "why": "**avoid + being + V3**: tránh **bị** nhận ra.",
    "l": "verb-patterns",
-   "k": "ving"
+   "k": "ving", "h": "Sau {avoid} là {V-ing}; \"để người ta không nhận ra\" là ý **bị động**."
   },
   {
    "src": "\"Why don't we plant some trees?\" said Nam.",
@@ -293,7 +293,7 @@
    ],
    "why": "**suggest + V-ing** (hoặc {suggest that we should...}).",
    "l": "verb-patterns",
-   "k": "ving"
+   "k": "ving", "h": "Đề nghị: {suggest + V-ing} (hoặc {suggest that + S + V})."
   },
   {
    "src": "Immediately after he opened the window, the lights went out.",
@@ -305,7 +305,7 @@
    ],
    "why": "**No sooner had + S + V3 + than...**. Chú ý: {no sooner} đi với {than}.",
    "l": "inversion",
-   "k": "inversion"
+   "k": "inversion", "h": "{No sooner + had + S + V3 + than}."
   },
   {
    "src": "They must paint the classroom before September.",
@@ -316,7 +316,7 @@
    ],
    "why": "Bị động khuyết thiếu: **must be + V3**.",
    "l": "passive",
-   "k": "passive"
+   "k": "passive", "h": "Bị động với động từ khuyết thiếu: {must be + V3}."
   },
   {
    "src": "I last saw Nam two years ago.",
@@ -328,7 +328,7 @@
    ],
    "why": "{last + quá khứ} → {haven't + V3 + for}.",
    "l": "present-perfect",
-   "k": "perfect"
+   "k": "perfect", "h": "Từ \"lần cuối... cách đây\" chuyển sang hiện tại hoàn thành phủ định + khoảng thời gian."
   },
   {
    "src": "It was wrong of you to leave the tap running.",
@@ -340,7 +340,7 @@
    ],
    "why": "**shouldn't have + V3**: đã làm, mà không nên.",
    "l": "should-have",
-   "k": "should"
+   "k": "should", "h": "Việc đã làm mà không nên: {shouldn't} + {have} + {V3}."
   },
   {
    "src": "The man is very kind. He lives next door.",
@@ -353,7 +353,7 @@
    ],
    "why": "Mệnh đề quan hệ {who lives}, hoặc rút gọn {living}.",
    "l": "reduced-relative",
-   "k": "reduced"
+   "k": "reduced", "h": "Ghép hai câu bằng mệnh đề quan hệ (hoặc rút gọn) nói về người đàn ông."
   },
   {
    "src": "This is the first time I have joined a charity walk.",
@@ -364,7 +364,7 @@
    ],
    "why": "{the first time} = **never ... before**.",
    "l": "present-perfect",
-   "k": "perfect"
+   "k": "perfect", "h": "{This is the first time} chuyển sang {I have never + V3}."
   },
   {
    "src": "She didn't only write the song; she also sang it.",
@@ -376,7 +376,7 @@
    ],
    "why": "**Not only + did + S + V**: đảo ngữ, động từ về nguyên mẫu.",
    "l": "inversion",
-   "k": "inversion"
+   "k": "inversion", "h": "Đảo ngữ với {Not only}: đưa trợ động từ lên trước chủ ngữ, đúng thì quá khứ."
   },
   {
    "src": "Someone repaired my bike yesterday; I paid for it.",
@@ -388,7 +388,7 @@
    ],
    "why": "**had + vật + V3**.",
    "l": "causative",
-   "k": "causative"
+   "k": "causative", "h": "Nhờ sửa và trả tiền: {had + vật + V3}."
   },
   {
    "src": "\"Don't forget to charge the tablet,\" Mum said to me.",
@@ -399,7 +399,7 @@
    ],
    "why": "**remind somebody to V**.",
    "l": "verb-patterns",
-   "k": "tov"
+   "k": "tov", "h": "{remind + người + to V}; lời dặn phủ định \"đừng quên\" đổi thành lời nhắc."
   },
   {
    "src": "It is a waste that we didn't record the performance.",
@@ -411,7 +411,7 @@
    ],
    "why": "**should have + V3**.",
    "l": "should-have",
-   "k": "should"
+   "k": "should", "h": "Tiếc vì đã không làm: {should} + {have} + {V3}."
   },
   {
    "src": "The first moment she heard the news, she burst into tears.",
@@ -422,7 +422,7 @@
    ],
    "why": "**Barely had + S + V3 + when...**",
    "l": "inversion",
-   "k": "inversion"
+   "k": "inversion", "h": "Đảo ngữ {Barely + had + S + V3 + when}."
   },
   {
    "src": "I regret not joining the music club.",
@@ -434,7 +434,7 @@
    ],
    "why": "Tiếc vì đã không làm → **should have + V3**.",
    "l": "should-have",
-   "k": "should"
+   "k": "should", "h": "Hối hận vì đã không làm: {should} + {have} + {V3}."
   },
   {
    "src": "They asked a designer to make their website.",
@@ -446,7 +446,7 @@
    ],
    "why": "**get + người + to V** hoặc **get + vật + V3**.",
    "l": "causative",
-   "k": "causative"
+   "k": "causative", "h": "Cấu trúc nhờ làm: {get + vật + V3} hoặc {get + người + to V}."
   },
   {
    "src": "He doesn't like it when people interrupt him.",
@@ -459,7 +459,7 @@
    ],
    "why": "**dislike + being + V3**: ghét **bị** ngắt lời.",
    "l": "verb-patterns",
-   "k": "ving"
+   "k": "ving", "h": "Sau {dislikes} là {V-ing}; có thể dùng dạng bị động."
   },
   {
    "src": "The robot which was designed by our team won first prize.",
@@ -470,7 +470,7 @@
    ],
    "why": "Rút gọn mệnh đề quan hệ bị động: bỏ {which was}, giữ **V3**.",
    "l": "reduced-relative",
-   "k": "reduced"
+   "k": "reduced", "h": "Rút gọn mệnh đề quan hệ bị động: bỏ {which was}, giữ lại phần nào?"
   },
   {
    "src": "The moment we left the house, it began to snow.",
@@ -482,7 +482,7 @@
    ],
    "why": "**No sooner had + S + V3 + than...**",
    "l": "inversion",
-   "k": "inversion"
+   "k": "inversion", "h": "{No sooner + had + S + V3 + than}."
   },
   {
    "src": "I regret not asking the teacher for help.",
@@ -494,7 +494,7 @@
    ],
    "why": "Tiếc vì không hỏi → **should have asked**.",
    "l": "should-have",
-   "k": "should"
+   "k": "should", "h": "Hối hận vì đã không làm: {should} + {have} + {V3}."
   },
   {
    "src": "Someone is going to paint our house next week. We will pay them.",
@@ -505,7 +505,7 @@
    ],
    "why": "**have + vật + V3**.",
    "l": "causative",
-   "k": "causative"
+   "k": "causative", "h": "Cấu trúc {have + vật + V3}: thuê người làm."
   },
   {
    "src": "They left early because they didn't want to miss the bus.",
@@ -516,7 +516,7 @@
    ],
    "why": "**avoid + V-ing**.",
    "l": "verb-patterns",
-   "k": "ving"
+   "k": "ving", "h": "Sau {avoid} là {V-ing}."
   },
   {
    "src": "\"Would you like to join our band?\" Tom said to me.",
@@ -529,7 +529,7 @@
    ],
    "why": "**invite somebody to V**; {our} đổi thành {their / his}.",
    "l": "verb-patterns",
-   "k": "tov"
+   "k": "tov", "h": "{invite + người + to V}; nhớ đổi {our} cho đúng người nói."
   }
  ]
 }

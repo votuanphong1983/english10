@@ -68,3 +68,27 @@ body.has-exbar{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 .note .chiplink{margin-top:8px}
 .brand{white-space:nowrap}
 @media (max-width:380px){.brand{font-size:19px}.brand small{display:none}.exlink{font-size:14px;padding:5px 10px}}
+
+/* gợi ý theo bậc: nằm dưới các phương án, không che gì */
+.hint{margin-top:8px}
+.hint-btn,.hint-acts button,.lsheet-head button,.lsheet-tabs button{min-height:44px;border:0;border-radius:12px;padding:8px 14px;font:inherit;font-size:15px;font-weight:800;background:#fff3cf;color:var(--ink);cursor:pointer}
+.hint-box{margin-top:8px;background:#fffaea;border:2px solid #f3df9c;border-radius:12px;padding:8px 10px;font-size:16px;line-height:1.55}
+.hint-box{scroll-margin:66px 0 150px}
+.hint-box[hidden]{display:none}
+.hint-box p{margin:0 0 8px}
+.hint-acts{display:flex;flex-wrap:wrap;gap:8px}
+.exq .opt.cut{opacity:.4;text-decoration:line-through}
+.qnum.used{background:#fff3cf}
+.scores .hcount{display:block;font-size:12px;font-weight:400;color:var(--soft)}
+.lsheet{position:fixed;inset:0;z-index:20;background:#2b214099;display:flex;justify-content:center;align-items:flex-end}
+.lsheet-box{width:100%;max-width:640px;height:92%;display:flex;flex-direction:column;background:#fff;border-radius:22px 22px 0 0;overflow:hidden}
+.lsheet-head,.lsheet-tabs{display:flex;gap:8px;padding:8px 10px}
+.lsheet-head button{background:var(--ink);color:#fff}
+.lsheet-tabs{overflow-x:auto;padding-top:0}
+.lsheet-tabs button{white-space:nowrap;background:#eee9f7}
+.lsheet-tabs button.on{background:var(--orange);color:#fff}
+.lsheet iframe{flex:1;width:100%;border:0}
+body.embed header,body.embed nav{display:none}
+body.embed{padding-bottom:16px}
+body.embed .player{bottom:0}
+body.embed.has-player{padding-bottom:170px}

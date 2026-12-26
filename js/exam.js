@@ -1,23 +1,25 @@
 // Ôn thi học kỳ 1 và 2: thi thử (60 phút) và luyện theo dạng. Tiến độ chỉ nằm trong localStorage.
 import * as core from "./exam-core.js";
-const { TERMS, typesOf, FIXED, MINUTES, SECTIONS, shuffle, buildExam, practiceBlocks, grade, isRight, isWritten, questionsOf, checkWritten } = core;
+const { TERMS, typesOf, FIXED, MINUTES, SECTIONS, shuffle, buildExam, practiceBlocks, grade, isRight, isWritten, questionsOf, checkWritten, hintTexts, cutOrder } = core;
 
 const KEY = "english10.exam.v1";
 const ABCD = "ABCD";
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<mark>$1</mark>").replace(/\{(.+?)\}/g, '<span class="e" lang="en">$1</span>');
 
-let store = { attempt: null, history: {}, seen: {}, clock: true };
+const fresh = () => ({ attempt: null, history: {}, seen: {}, clock: true, hints: true, hinted: {}, hintStats: {} });
+let store = fresh();
 try { store = { ...store, ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch { /* dữ liệu hỏng thì bắt đầu lại */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { /* chế độ ẩn danh */ } };
 
 const banks = {};
-let ready = ["hk1"], term = "hk1", bank, TYPES, lessonsIdx, notes;
+let ready = ["hk1"], term = "hk1", bank, TYPES, lessonsIdx, notes, cards;
 async function load(t) {
   const get = async (p) => { const r = await fetch(p); if (!r.ok) throw new Error(`${p}: HTTP ${r.status}`); return r.json(); };
   if (!banks[t]) banks[t] = core.prepare(Object.fromEntries(await Promise.all(core.FILES.map(async (f) => [f, await get(`data/exam/${t}/${f}.json`)]))));
   if (!lessonsIdx) { const idx = await get("data/index.json"); lessonsIdx = idx.lessons; ready = idx.terms; }
   notes ||= await get("data/exam/notes.json");
+  cards ||= await get("data/exam/hints.json");
 }
 const url = (rest = "") => `#/exam/${term}${rest}`;
 const testUrl = (k) => url(`/test/${k === "rand" ? "rand" : k + 1}`);
@@ -37,6 +39,7 @@ function noteHTML(q) {
 let timer = null, root = null, onSheetKey = null;
 export function unmount() {
   clearInterval(timer); timer = null;
+  closeSheet?.();
   document.querySelectorAll(".exbar, .sheet").forEach((el) => el.remove());
   document.body.classList.remove("has-exbar");
   if (onSheetKey) removeEventListener("keydown", onSheetKey);
@@ -70,13 +73,24 @@ function menu() {
     `<h2>Thi thử</h2>${tests}<h2>Luyện theo dạng</h2><p class="sub">Không tính giờ, chấm và giải thích ngay từng câu.</p>` +
     Object.entries(TYPES).map(([id, t]) => {
       const ids = allItems(id), ok = ids.filter((i) => store.seen[i]).length;
-      return tile(url(`/practice/${id}`), t.ico, t.name, `${ids.length} câu`, t.color, `${ok}/${ids.length}`);
-    }).join("") +
+      const n = store.hintStats[`${term}:${id}`];
+      return tile(url(`/practice/${id}`), t.ico, t.name, `${ids.length} câu${n ? ` · 💡 ${n} lượt gợi ý` : ""}`, t.color, `${ok}/${ids.length}`);
+    }).join("") + hintCard() +
     `<button class="btn ghost" id="ex-reset">🗑️ Xoá tiến độ ôn thi trên máy này</button>`;
   root.querySelector("#ex-reset").addEventListener("click", () => {
     if (!confirm("Xoá điểm và bài đang làm dở trên máy này?")) return;
-    store = { attempt: null, history: {}, seen: {}, clock: true }; save(); menu();
+    store = fresh(); save(); menu();
   });
+}
+
+const hintedBlocks = () => Object.keys(TYPES).flatMap((id) => practiceBlocks(bank, id)).filter((b) => b.qs.some((q) => store.hinted[q.id]));
+const hintedCount = () => hintedBlocks().reduce((n, b) => n + b.qs.filter((q) => store.hinted[q.id]).length, 0);
+function hintCard() {
+  const top = Object.entries(TYPES).map(([id, t]) => [t, store.hintStats[`${term}:${id}`] || 0]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  const n = hintedCount();
+  if (!top.length && !n) return "";
+  return `<div class="card" id="hinted"><h2>💡 Dạng hay phải xem gợi ý</h2><p>${top.map(([t, c]) => `${t.ico} ${t.name}: <b>${c}</b>`).join(" · ")}</p>` +
+    (n ? `<a class="btn green" href="${url("/practice/hinted")}">🔁 Ôn lại ${n} câu đã xem gợi ý</a>` : `<p class="sub">Đã ôn xong các câu từng cần gợi ý. Đỉnh!</p>`) + `</div>`;
 }
 
 // ---------- vẽ câu hỏi ----------
@@ -122,14 +136,92 @@ function questionEl(q, n, value, onInput) {
   return el;
 }
 
+// ---------- gợi ý theo bậc ----------
+// used = {lv: số bậc đã mở, cut: số phương án đã loại}; onUse lưu lại mỗi khi mở thêm.
+function hintUI(el, q, used, onUse) {
+  const [h1, h2] = hintTexts(q, cards);
+  const box = document.createElement("div");
+  box.className = "hint";
+  box.innerHTML = `<button class="hint-btn" aria-expanded="false">💡 Gợi ý${used.lv ? " (đã xem)" : ""}</button><div class="hint-box" hidden></div>`;
+  el.querySelector(".after").before(box);
+  const toggle = box.querySelector(".hint-btn"), panel = box.querySelector(".hint-box");
+  const strike = () => {
+    const gone = cutOrder(q).slice(0, used.cut);
+    el.querySelectorAll(".opt").forEach((b, i) => b.classList.toggle("cut", gone.includes(q.o[i])));
+  };
+  const draw = () => {
+    panel.innerHTML = `<p><b>Bậc 1.</b> ${rich(h1)}</p>` + (used.lv > 1 ? `<p><b>Bậc 2.</b> ${rich(h2)}</p>` : "") +
+      (used.cut ? `<p class="sub">✂️ Đã gạch mờ ${used.cut} phương án sai.</p>` : "") + `<div class="hint-acts">` +
+      (used.lv < 2 ? `<button data-h="more">💡 Gợi ý thêm</button>` : "") +
+      (used.lv > 1 && used.cut < cutOrder(q).length ? `<button data-h="cut">✂️ Loại bớt đáp án</button>` : "") +
+      `<button data-h="lesson">📖 Xem bài giảng liên quan</button></div>`;
+  };
+  toggle.addEventListener("click", () => {
+    panel.hidden = !panel.hidden;
+    toggle.setAttribute("aria-expanded", String(!panel.hidden));
+    if (panel.hidden) return;
+    if (!used.lv) { used.lv = 1; onUse(used); toggle.textContent = "💡 Gợi ý (đã xem)"; }
+    draw();
+    panel.scrollIntoView({ block: "nearest" }); // đừng để hộp gợi ý nằm khuất sau thanh thi
+  });
+  panel.addEventListener("click", (e) => {
+    const act = e.target.closest("[data-h]")?.dataset.h;
+    if (!act) return;
+    if (act === "lesson") return lessonSheet(q);
+    if (act === "more") used.lv = 2;
+    if (act === "cut") used.cut++;
+    onUse(used); strike(); draw();
+    panel.scrollIntoView({ block: "nearest" });
+  });
+  strike();
+}
+
+// Ghi thống kê "dạng nào hay phải xem gợi ý" (chỉ trên máy này), mỗi câu tính một lần mỗi lượt làm.
+function countHint(q) {
+  const key = `${term}:${q.type}`;
+  store.hintStats[key] = (store.hintStats[key] || 0) + 1;
+  store.hinted[q.id] = 1;
+}
+
+// Bài giảng / thẻ từ mở trong tờ nổi (iframe của chính web), nên bài đang làm và đồng hồ không mất.
+let closeSheet = null;
+function lessonSheet(q) {
+  const n = notes[q.k];
+  const tabs = [...new Set([n?.l, q.l].filter(Boolean))].map((id) => lessonsIdx.find((l) => l.id === id)).filter(Boolean)
+    .map((l) => ({ hash: `#/lesson/${l.id}`, label: `${l.emoji} ${l.title}` }));
+  if (n?.u) tabs.push({ hash: `#/cards/${n.u}`, label: `🃏 Thẻ từ Unit ${n.u}` });
+  if (!tabs.length) return;
+  const wrap = document.createElement("div");
+  wrap.className = "lsheet";
+  wrap.innerHTML = `<div class="lsheet-box" role="dialog" aria-label="Bài giảng liên quan"><div class="lsheet-head"><button class="lsheet-close">⬅️ Quay lại bài làm</button></div>` +
+    (tabs.length > 1 ? `<div class="lsheet-tabs">${tabs.map((t, i) => `<button data-tab="${i}" class="${i ? "" : "on"}">${esc(t.label)}</button>`).join("")}</div>` : "") +
+    `<iframe title="Bài giảng"></iframe></div>`;
+  const frame = wrap.querySelector("iframe");
+  frame.src = `?embed=1${tabs[0].hash}`;
+  wrap.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => {
+    wrap.querySelectorAll("[data-tab]").forEach((x) => x.classList.toggle("on", x === b));
+    frame.contentWindow.location.replace(`?embed=1${tabs[b.dataset.tab].hash}`);
+  }));
+  // nút Back của điện thoại chỉ đóng tờ này, không rời bài
+  history.pushState({ lsheet: true }, "");
+  const onPop = () => closeSheet?.();
+  const onKey = (e) => { if (e.key === "Escape") history.back(); };
+  closeSheet = () => { wrap.remove(); removeEventListener("popstate", onPop); removeEventListener("keydown", onKey); closeSheet = null; };
+  addEventListener("popstate", onPop);
+  addEventListener("keydown", onKey);
+  wrap.addEventListener("click", (e) => { if (e.target === wrap || e.target.closest(".lsheet-close")) history.back(); });
+  document.body.appendChild(wrap);
+}
+
 // Tô đáp án và giải thích một câu đã chấm.
 function reveal(el, q, value, ok, extra = "") {
   el.querySelectorAll(".opt").forEach((b, i) => {
     b.disabled = true;
-    b.classList.remove("picked");
+    b.classList.remove("picked", "cut");
     if (q.o[i] === q.a) b.classList.add("right");
     else if (q.o[i] === value) b.classList.add("wrong");
   });
+  el.querySelector(".hint")?.remove();
   const input = el.querySelector("input");
   if (input) { input.disabled = true; input.classList.add(ok ? "right" : "wrong"); }
   const model = isWritten(q) ? `<div class="model">Đáp án mẫu: <b lang="en">${esc(q.type === "rewrite" ? `${q.pre} ${q.a[0]}${q.post.length > 1 ? " " : ""}${q.post}` : q.a[0])}</b></div>` : "";
@@ -138,7 +230,7 @@ function reveal(el, q, value, ok, extra = "") {
 
 // ---------- thi thử ----------
 const rng = (seed) => () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-const newAttempt = (k) => ({ k, term, seed: (Math.random() * 2 ** 31) | 0, answers: {}, self: {}, used: 0, last: Date.now(), done: false });
+const newAttempt = (k) => ({ k, term, seed: (Math.random() * 2 ** 31) | 0, answers: {}, self: {}, hinted: {}, hintsOn: store.hints, used: 0, last: Date.now(), done: false });
 const blocksOf = (a) => buildExam(bank, a.k, rng(a.seed));
 const testName = (k) => (k === "rand" ? "Đề ngẫu nhiên" : `Đề số ${k + 1}`);
 
@@ -147,8 +239,10 @@ function intro(k) {
   root.innerHTML = `<h1>📝 ${testName(k)} · ${TERMS[term].short}</h1><div class="card"><p><b>40 câu trắc nghiệm + 10 câu tự luận</b>, mỗi câu 0,2 điểm, thang 10.</p>` +
     `<p>Làm trên một trang dài như tờ đề. Nút <b>Phiếu đáp án</b> ở dưới để tô nhanh và xem câu nào còn trống. Lỡ đóng trang vẫn làm tiếp được.</p>` +
     (h ? `<p class="sub">Điểm cao nhất: ${fmt(h.best)} · đã làm ${h.times} lần</p>` : "") +
+    `<label class="check"><input type="checkbox" id="hints" ${store.hints ? "checked" : ""}> Cho phép gợi ý (không trừ điểm, cuối bài báo câu nào cần gợi ý)</label>` +
     `<label class="check"><input type="checkbox" id="clock" ${store.clock ? "checked" : ""}> Tính giờ ${MINUTES} phút (hết giờ tự nộp)</label>` +
     `<button class="btn" id="start">🚀 Bắt đầu làm bài</button><a class="btn ghost" href="${url()}">Quay lại</a></div>`;
+  root.querySelector("#hints").addEventListener("change", (e) => { store.hints = e.target.checked; save(); });
   root.querySelector("#clock").addEventListener("change", (e) => { store.clock = e.target.checked; save(); });
   root.querySelector("#start").addEventListener("click", () => { store.attempt = newAttempt(k); save(); unmount(); paper(); });
 }
@@ -182,6 +276,12 @@ function paper() {
       const el = questionEl(q, num.get(q.id), a.answers[q.id], (v) => answer(q, v));
       els.set(q.id, el);
       card.appendChild(el);
+      if (a.hintsOn !== false) hintUI(el, q, { ...(a.hinted?.[q.id] || { lv: 0, cut: 0 }) }, (u) => {
+        a.hinted ||= {};
+        if (!a.hinted[q.id]) countHint(q);
+        a.hinted[q.id] = { ...u };
+        save();
+      });
     }
     root.appendChild(card);
   }
@@ -219,7 +319,11 @@ function paper() {
     const g = grade(blocks, a);
     const h = store.history[hkey(a.k)] || { best: 0, times: 0 };
     store.history[hkey(a.k)] = { best: Math.max(h.best, g.score), times: h.times + 1 };
-    for (const q of qs) store.seen[q.id] = isRight(q, a);
+    for (const q of qs) {
+      store.seen[q.id] = isRight(q, a);
+      if (a.hinted?.[q.id]) store.hinted[q.id] = 1;
+      else if (store.seen[q.id]) delete store.hinted[q.id]; // tự làm đúng thì khỏi ôn lại
+    }
     save();
     unmount();
     result();
@@ -263,8 +367,8 @@ function result() {
   root.innerHTML = `<div class="card center"><p class="sub">${testName(a.k)} · ${TERMS[term].short}</p><div class="score" id="score">${face}<br>${fmt(g.score)}/10</div><p>Đúng <b>${g.right}/${g.total}</b> câu</p></div>` +
     `<div class="card"><h2>Bảng điểm theo dạng</h2><table class="scores">` + rows.map((t) => {
       const [ok, n] = g.by[t];
-      return `<tr><td>${names[t].ico} ${names[t].name}</td><td><div class="bar"><i style="width:${(100 * ok) / n}%;${ok / n < 0.7 ? "background:var(--red)" : ""}"></i></div></td><td><b>${ok}/${n}</b></td></tr>`;
-    }).join("") + `</table></div>` +
+      return `<tr><td>${names[t].ico} ${names[t].name}${g.hintBy[t] ? `<span class="hcount">💡 ${g.hintBy[t]} câu cần gợi ý</span>` : ""}</td><td><div class="bar"><i style="width:${(100 * ok) / n}%;${ok / n < 0.7 ? "background:var(--red)" : ""}"></i></div></td><td><b>${ok}/${n}</b></td></tr>`;
+    }).join("") + `</table>` + (g.hinted ? `<p><b>💡 ${g.hinted} câu cần gợi ý</b> (vẫn tính điểm bình thường).</p><a class="btn alt" id="redo-hinted" href="${url("/practice/hinted")}">🔁 Ôn lại câu đã xem gợi ý</a>` : "") + `</div>` +
     (weak.length ? `<div class="card" id="weak"><h2>🎯 Ôn lại phần yếu</h2>` + weak.map(([t, , mine]) => {
       // ưu tiên đúng bài giảng gắn với những câu vừa sai
       const missed = [...new Set(mine.filter((q) => !isRight(q, a)).map((q) => q.l).filter(Boolean))];
@@ -272,7 +376,7 @@ function result() {
       return `<div class="weak"><b>${TYPES[t].ico} ${TYPES[t].name}</b><div>${lessonChips(ids)}${TYPES[t].cards ? `<a class="chiplink" href="#/cards">🃏 Thẻ từ ➜</a>` : ""}<a class="chiplink" href="${url(`/practice/${t}`)}">🔁 Luyện dạng này ➜</a></div></div>`;
     }).join("") + `</div>` : `<div class="card center"><p>Không phần nào dưới 70%. Bơ xin ngả mũ! 🎩</p></div>`) +
     `<a class="btn" id="retry" href="${testUrl(a.k)}">🔁 Làm lại đề</a><a class="btn ghost" href="${url()}">Về trang ôn thi</a>` +
-    `<h2 class="section">Xem lại từng câu</h2><div class="seg"><button class="on" data-f="all">Tất cả</button><button data-f="bad">Chỉ câu sai</button></div><div id="review"></div>`;
+    `<h2 class="section">Xem lại từng câu</h2><div class="seg"><button class="on" data-f="all">Tất cả</button><button data-f="bad">Chỉ câu sai</button>${g.hinted ? `<button data-f="hint">💡 Đã gợi ý</button>` : ""}</div><div id="review"></div>`;
 
   const review = root.querySelector("#review");
   let n = 0;
@@ -286,6 +390,7 @@ function result() {
       const ok = isRight(q, a);
       const el = questionEl(q, n, value, () => {});
       el.dataset.ok = ok ? "1" : "0";
+      el.dataset.hint = a.hinted?.[q.id] ? "1" : "0";
       const self = isWritten(q) && String(value || "").trim() && !checkWritten(q, value);
       reveal(el, q, value, ok, self ? `<label class="check"><input type="checkbox" class="self" ${a.self[q.id] ? "checked" : ""}> Em đã so với đáp án mẫu: câu của em cũng đúng (tính điểm)</label>` : "");
       el.querySelector(".self")?.addEventListener("change", (e) => {
@@ -296,6 +401,7 @@ function result() {
         h.best = Math.max(h.best, grade(blocks, a).score);
         save(); result(); scrollTo(0, y);
       });
+      if (a.hinted?.[q.id]) el.querySelector(".qnum").insertAdjacentHTML("afterend", ` <span class="qnum used">💡 đã xem gợi ý</span>`);
       card.appendChild(el);
     }
     review.appendChild(card);
@@ -303,9 +409,9 @@ function result() {
   const seg = [...root.querySelectorAll("[data-f]")];
   seg.forEach((btn) => btn.addEventListener("click", () => {
     seg.forEach((x) => x.classList.toggle("on", x === btn));
-    const bad = btn.dataset.f === "bad";
-    review.querySelectorAll(".exq").forEach((el) => (el.hidden = bad && el.dataset.ok === "1"));
-    review.querySelectorAll("section").forEach((s) => (s.hidden = bad && !s.querySelector('.exq[data-ok="0"]')));
+    const keep = { all: () => true, bad: (el) => el.dataset.ok === "0", hint: (el) => el.dataset.hint === "1" }[btn.dataset.f];
+    review.querySelectorAll(".exq").forEach((el) => (el.hidden = !keep(el)));
+    review.querySelectorAll("section").forEach((s) => (s.hidden = !s.querySelector(".exq:not([hidden])")));
   }));
 }
 
@@ -326,12 +432,14 @@ function test(arg) {
 
 // ---------- luyện theo dạng ----------
 function practice(type) {
-  const t = TYPES[type];
+  const redo = type === "hinted";
+  const t = redo ? { name: "Câu đã xem gợi ý", ico: "💡", lessons: [] } : TYPES[type];
   if (!t) return menu();
   const done = (b) => b.qs.filter((q) => store.seen[q.id]).length;
   // chưa làm đúng hết thì ra trước
-  const queue = shuffle(practiceBlocks(bank, type)).sort((x, y) => done(x) / x.qs.length - done(y) / y.qs.length);
-  let i = 0, right = 0, total = 0;
+  const queue = shuffle(redo ? hintedBlocks() : practiceBlocks(bank, type)).sort((x, y) => done(x) / x.qs.length - done(y) / y.qs.length);
+  if (!queue.length) { root.innerHTML = `<div class="card center"><p>Chưa có câu nào cần ôn lại. 😺</p><a class="btn" href="${url()}">Về trang ôn thi</a></div>`; return; }
+  let i = 0, right = 0, total = 0, helped = 0;
   const show = () => {
     const b = queue[i];
     root.innerHTML = `<p class="sub">${t.ico} ${t.name} · bài ${i + 1}/${queue.length} · đúng ${right}/${total}</p><div class="bar"><i style="width:${(100 * i) / queue.length}%"></i></div>` +
@@ -342,14 +450,17 @@ function practice(type) {
     let answered = 0;
     b.qs.forEach((q, j) => {
       let locked = false;
+      const used = { lv: 0, cut: 0 };
       const check = (value) => {
         if (locked) return;
         locked = true;
         const ok = isWritten(q) ? checkWritten(q, value) : value === q.a;
-        store.seen[q.id] = ok; save();
+        store.seen[q.id] = ok;
+        if (ok && !used.lv) delete store.hinted[q.id]; // tự làm đúng thì khỏi ôn lại
+        save();
         total++; if (ok) right++; answered++;
         const self = isWritten(q) && !ok ? `<button class="btn ghost self">Câu của em cũng đúng, tính đúng</button>` : "";
-        reveal(el, q, value, ok, self + (isWritten(q) || b.passage ? "" : ""));
+        reveal(el, q, value, ok, self);
         el.querySelector(".self")?.addEventListener("click", (e) => { store.seen[q.id] = true; save(); right++; e.target.replaceWith("Đã tính là đúng ✅"); });
         el.querySelector(".check-btn")?.remove();
         if (answered === b.qs.length) {
@@ -372,15 +483,17 @@ function practice(type) {
         el.querySelector(".after").before(btn);
       }
       card.appendChild(el);
+      hintUI(el, q, used, () => { if (!used.counted) { used.counted = true; helped++; countHint(q); } save(); });
     });
     root.appendChild(card);
     root.insertAdjacentHTML("beforeend", `<p>${lessonChips(t.lessons)}</p><a class="btn ghost" href="${url()}">Về trang ôn thi</a>`);
   };
   const finish = () => {
-    root.innerHTML = `<div class="card center"><div class="score">🏁<br>${right}/${total}</div><p>Hết ${t.name.toLowerCase()} rồi. Giỏi lắm!</p>` +
+    root.innerHTML = `<div class="card center"><div class="score">🏁<br>${right}/${total}</div><p>Hết ${t.name.toLowerCase()} rồi. Giỏi lắm!</p>` + (helped ? `<p>💡 <b>${helped} câu cần gợi ý</b></p><a class="btn alt" href="${url("/practice/hinted")}" id="redo-hinted">🔁 Ôn lại các câu đó</a>` : "") +
       `<a class="btn" href="${url()}">Về trang ôn thi</a></div>`;
   };
   show();
+  root.onclick = (e) => { if (redo && e.target.closest("#redo-hinted")) { e.preventDefault(); practice(type); scrollTo(0, 0); } };
 }
 
 // #/exam[/hk1|hk2], #/exam/<kỳ>/test/1..5|rand, #/exam/<kỳ>/practice/<dạng>
@@ -394,6 +507,7 @@ export async function exam(app, first, mode, arg) {
   await load(t);
   if (location.hash !== hash) return; // đã chuyển sang trang khác trong lúc tải
   unmount();
+  root.onclick = null;
   term = t; bank = banks[t]; TYPES = typesOf(t);
   store.term = t; save();
   if (mode === "test") return test(arg);

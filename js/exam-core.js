@@ -44,11 +44,11 @@ export function prepare(raw) {
 
 // ---------- dựng câu hỏi để hiển thị ----------
 const LETTERS = "abcdef";
-const mcq = (item, rnd) => ({ id: item.id, type: item.type, l: item.l, k: item.k, q: item.q, why: item.why, o: shuffle(item.o, rnd), a: item.o[0] });
+const mcq = (item, rnd) => ({ id: item.id, type: item.type, l: item.l, k: item.k, h: item.h, h2: item.h2, q: item.q, why: item.why, o: shuffle(item.o, rnd), a: item.o[0] });
 
 function errorQ(item, rnd) {
   const parts = [...item.s.matchAll(/\[(.+?)\]/g)].map((m) => m[1]);
-  return { id: item.id, type: "error", l: item.l, k: item.k, sentence: item.s, o: shuffle([...parts, "No error"], rnd),
+  return { id: item.id, type: "error", l: item.l, k: item.k, h: item.h, h2: item.h2, sentence: item.s, o: shuffle([...parts, "No error"], rnd),
     a: item.bad < 0 ? "No error" : parts[item.bad], why: (item.bad < 0 ? "" : `Sửa **${parts[item.bad]}** → **${item.fix}**. `) + item.why };
 }
 
@@ -72,14 +72,14 @@ export function orderQ(item, rnd = Math.random) {
     }
     set.add(label(seq));
   }
-  return { id: item.id, type: "order", l: "skill-ordering", k: item.k, q: HEAD[item.kind], kind: item.kind, head: item.head, foot: item.foot,
+  return { id: item.id, type: "order", l: "skill-ordering", k: item.k, h: item.h, h2: item.h2, q: HEAD[item.kind], kind: item.kind, head: item.head, foot: item.foot,
     lines: shown.map((i, k) => [LETTERS[k], item.s[i]]), o: shuffle([...set], rnd), a: right, why: `Thứ tự đúng: **${right}**. ${item.why}` };
 }
 
 const clozeGroup = (p, start, rnd) => ({ passage: { kind: "cloze", title: p.title, text: p.text, start },
-  qs: p.gaps.map((g, i) => ({ id: `${p.id}:${i}`, pid: p.id, type: "cloze", gapType: g.t, l: "skill-cloze", k: g.k, q: `Chỗ trống (${start + i})`, o: shuffle(g.o, rnd), a: g.o[0], why: g.why })) });
+  qs: p.gaps.map((g, i) => ({ id: `${p.id}:${i}`, pid: p.id, type: "cloze", gapType: g.t, l: "skill-cloze", k: g.k, h: g.h, h2: g.h2, q: `Chỗ trống (${start + i})`, o: shuffle(g.o, rnd), a: g.o[0], why: g.why })) });
 const readingGroup = (p, rnd) => ({ passage: { kind: "reading", title: p.title, paras: p.paras },
-  qs: p.qs.map((q, i) => ({ id: `${p.id}:${i}`, pid: p.id, type: "reading", l: "skill-reading", k: q.k, q: q.q, o: shuffle(q.o, rnd), a: q.o[0], why: q.why })) });
+  qs: p.qs.map((q, i) => ({ id: `${p.id}:${i}`, pid: p.id, type: "reading", l: "skill-reading", k: q.k, h: q.h, h2: q.h2, q: q.q, o: shuffle(q.o, rnd), a: q.o[0], why: q.why })) });
 const written = (item) => ({ ...item });
 
 export const SECTIONS = {
@@ -144,7 +144,14 @@ export function checkWritten(q, value) {
   return q.a.some((a) => norm(a) === v);
 }
 
-// attempt = {answers:{id:value}, self:{id:true}}
+// ---------- gợi ý ----------
+// Bậc 1 viết riêng từng câu (h), bậc 2 theo thẻ kiến thức (data/exam/hints.json), câu nào cần thì ghi đè bằng h2.
+export const hintTexts = (q, cards) => [q.h, q.h2 || cards[q.k]];
+export const MAX_CUT = 2; // luôn còn ít nhất 2 phương án
+// Phương án sai sẽ bị gạch mờ, theo thứ tự cố định cho từng câu (tải lại trang vẫn y nguyên).
+export const cutOrder = (q) => (q.o || []).filter((o) => o !== q.a).sort((x, y) => hash(q.id + x).localeCompare(hash(q.id + y))).slice(0, MAX_CUT);
+
+// attempt = {answers:{id:value}, self:{id:true}, hinted:{id:{lv,cut}}}
 export const questionsOf = (blocks) => blocks.flatMap((b) => b.qs);
 export const isWritten = (q) => q.type === "forms" || q.type === "rewrite";
 export function isRight(q, attempt) {
@@ -154,13 +161,14 @@ export function isRight(q, attempt) {
 }
 export function grade(blocks, attempt) {
   const qs = questionsOf(blocks);
-  const by = {};
-  let right = 0;
+  const by = {}, hintBy = {};
+  let right = 0, hinted = 0;
   for (const q of qs) {
     const t = GROUP(q.type), ok = isRight(q, attempt);
     by[t] ||= [0, 0];
     by[t][1]++;
     if (ok) { by[t][0]++; right++; }
+    if (attempt.hinted?.[q.id]) { hintBy[t] = (hintBy[t] || 0) + 1; hinted++; } // không trừ điểm, chỉ để biết chỗ yếu
   }
-  return { right, total: qs.length, score: Math.round(right * POINT * 10) / 10, by };
+  return { right, total: qs.length, score: Math.round(right * POINT * 10) / 10, by, hinted, hintBy };
 }

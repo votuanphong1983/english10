@@ -6,6 +6,14 @@ import * as vocab from "./vocab.js";
 import * as exam from "./exam.js";
 
 const app = document.getElementById("app");
+// Mở trong tờ nổi "Xem bài giảng liên quan": ẩn thanh điều hướng, chuyển trang không đẻ thêm lịch sử (để nút Back đóng được tờ).
+if (new URLSearchParams(location.search).has("embed")) {
+  document.body.classList.add("embed");
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) { e.preventDefault(); location.replace(a.getAttribute("href")); }
+  });
+}
 const KEY = "english10.v1";
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);

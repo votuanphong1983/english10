@@ -6,7 +6,7 @@
    "a": [
     "equally"
    ],
-   "k": "f-adv",
+   "k": "f-adv", "h": "Bổ nghĩa cho {be treated}: từ loại gì?",
    "why": "Bổ nghĩa cho {treated} → trạng từ **equally**."
   },
   {
@@ -15,7 +15,7 @@
    "a": [
     "inequality"
    ],
-   "k": "f-prefix",
+   "k": "f-prefix", "h": "{gender ___}: điều cần **chấm dứt**, nên xét tiền tố đổi nghĩa.",
    "why": "{end} một điều xấu → **inequality** (bất bình đẳng)."
   },
   {
@@ -24,7 +24,7 @@
    "a": [
     "violence"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "{domestic ___}: danh từ.",
    "why": "**domestic violence** = bạo lực gia đình."
   },
   {
@@ -34,7 +34,7 @@
     "cooperation",
     "co-operation"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau tính từ {Good}: danh từ.",
    "why": "{Good ___} → danh từ **cooperation**."
   },
   {
@@ -43,7 +43,7 @@
    "a": [
     "economic"
    ],
-   "k": "f-adj",
+   "k": "f-adj", "h": "Trước danh từ {development}: tính từ liên quan tới nền kinh tế, không phải \"tiết kiệm\".",
    "why": "**economic development** = phát triển kinh tế. {economical} là tiết kiệm."
   },
   {
@@ -53,7 +53,7 @@
     "organisation",
     "organization"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {This}: danh từ chỉ tổ chức.",
    "why": "Sau {This} cần danh từ: **organisation**."
   },
   {
@@ -62,7 +62,7 @@
    "a": [
     "investors"
    ],
-   "k": "f-people",
+   "k": "f-people", "h": "Chỉ **người** bỏ vốn, số nhiều ({are}).",
    "why": "Người đầu tư, nhiều người → **investors**."
   },
   {
@@ -71,7 +71,7 @@
    "a": [
     "convenient"
    ],
-   "k": "f-adj",
+   "k": "f-adj", "h": "Sau {very}, trước {for}: tính từ.",
    "why": "{very + tính từ}."
   },
   {
@@ -80,7 +80,7 @@
    "a": [
     "discussion"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {an interesting}: danh từ.",
    "why": "Sau {an interesting} → danh từ."
   },
   {
@@ -89,7 +89,7 @@
    "a": [
     "distraction"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {a big}: danh từ.",
    "why": "{a big ___} → danh từ **distraction**."
   },
   {
@@ -98,7 +98,7 @@
    "a": [
     "effectively"
    ],
-   "k": "f-adv",
+   "k": "f-adv", "h": "Bổ nghĩa cho động từ {learn}.",
    "why": "{learn more + trạng từ}."
   },
   {
@@ -107,7 +107,7 @@
    "a": [
     "pollution"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "{Air ___}: danh từ.",
    "why": "**air pollution** = ô nhiễm không khí."
   },
   {
@@ -116,7 +116,7 @@
    "a": [
     "extinction"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {in danger of}: danh từ.",
    "why": "Sau {of} cần danh từ: **extinction**."
   },
   {
@@ -125,7 +125,7 @@
    "a": [
     "protection"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {The} và trước {of forests}: danh từ.",
    "why": "{The ___ of} → **protection**."
   },
   {
@@ -134,7 +134,7 @@
    "a": [
     "unacceptable"
    ],
-   "k": "f-prefix",
+   "k": "f-prefix", "h": "Vứt rác xuống sông có được chấp nhận không? Tính từ, chú ý tiền tố.",
    "why": "Xả rác xuống sông thì **không thể chấp nhận** → thêm {un-}."
   },
   {
@@ -143,7 +143,7 @@
    "a": [
     "wisely"
    ],
-   "k": "f-adv",
+   "k": "f-adv", "h": "Bổ nghĩa cho động từ {use}.",
    "why": "Bổ nghĩa cho {use} → **wisely**."
   },
   {
@@ -152,7 +152,7 @@
    "a": [
     "harmful"
    ],
-   "k": "f-adj",
+   "k": "f-adj", "h": "{Tourism can be ___ to}: tính từ, nghĩa không tốt.",
    "why": "{harmful to} = có hại cho."
   },
   {
@@ -161,7 +161,7 @@
    "a": [
     "beauty"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {The} và trước {of the bay}: danh từ.",
    "why": "{The ___ of} → danh từ **beauty**."
   },
   {
@@ -170,7 +170,7 @@
    "a": [
     "tourists"
    ],
-   "k": "f-people",
+   "k": "f-people", "h": "Chỉ **người** đi thăm, số nhiều.",
    "why": "{Hundreds of} + người, số nhiều → **tourists**."
   },
   {
@@ -179,7 +179,7 @@
    "a": [
     "respectfully"
    ],
-   "k": "f-adv",
+   "k": "f-adv", "h": "Bổ nghĩa cho động từ {behave}.",
    "why": "{behave + trạng từ}: **respectfully** (một cách tôn trọng)."
   },
   {
@@ -188,7 +188,7 @@
    "a": [
     "opportunities"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {more}: danh từ, xét số ít hay số nhiều (nhiều dịp).",
    "why": "{more} + danh từ đếm được → số nhiều **opportunities**."
   },
   {
@@ -198,7 +198,7 @@
     "fair",
     "fairer"
    ],
-   "k": "f-adj",
+   "k": "f-adj", "h": "Trước danh từ {society}: tính từ.",
    "why": "Trước danh từ → tính từ **fair**."
   },
   {
@@ -207,7 +207,7 @@
    "a": [
     "discovery"
    ],
-   "k": "f-noun",
+   "k": "f-noun", "h": "Sau {The} và trước {of this cave}: danh từ.",
    "why": "{The ___ of} → **discovery**."
   },
   {
@@ -216,7 +216,7 @@
    "a": [
     "traditional"
    ],
-   "k": "f-adj",
+   "k": "f-adj", "h": "Trước {villages}: tính từ.",
    "why": "Trước danh từ {villages} → tính từ."
   },
   {
@@ -225,7 +225,7 @@
    "a": [
     "confident"
    ],
-   "k": "f-adj",
+   "k": "f-adj", "h": "Sau {be more}: tính từ.",
    "why": "{be more + tính từ}."
   }
  ],
@@ -241,7 +241,7 @@
    ],
    "why": "Bị động: {must be + V3}.",
    "l": "passive-modals",
-   "k": "passive"
+   "k": "passive", "h": "Bị động với {must}: {must be + V3}, chủ ngữ mới là {Girls}."
   },
   {
    "src": "People should not judge a worker by gender.",
@@ -252,7 +252,7 @@
    ],
    "why": "{should not be + V3}.",
    "l": "passive-modals",
-   "k": "passive"
+   "k": "passive", "h": "Bị động phủ định: {should not be + V3}."
   },
   {
    "src": "They can't solve this problem without cooperation.",
@@ -264,7 +264,7 @@
    ],
    "why": "{cannot be + V3}.",
    "l": "passive-modals",
-   "k": "passive"
+   "k": "passive", "h": "Bị động phủ định với {can}."
   },
   {
    "src": "We can recycle these bottles.",
@@ -276,7 +276,7 @@
    ],
    "why": "{can be + V3}.",
    "l": "passive-modals",
-   "k": "passive"
+   "k": "passive", "h": "Bị động với {can}."
   },
   {
    "src": "The organisation will build a new school next year.",
@@ -287,7 +287,7 @@
    ],
    "why": "{will be + V3}.",
    "l": "passive-modals",
-   "k": "passive"
+   "k": "passive", "h": "Bị động tương lai: {will be + V3}."
   },
   {
    "src": "No other river in this region is as long as this one.",
@@ -300,7 +300,7 @@
    ],
    "why": "Không sông nào bằng = **dài nhất**.",
    "l": "comparison-plus",
-   "k": "superl"
+   "k": "superl", "h": "\"Không sông nào dài bằng\" chuyển sang so sánh nhất."
   },
   {
    "src": "Online lessons are not as interesting as outdoor ones.",
@@ -312,7 +312,7 @@
    ],
    "why": "{not as... as} ↔ {more... than}.",
    "l": "comparison-plus",
-   "k": "compare"
+   "k": "compare", "h": "\"Không thú vị bằng\" đảo chủ ngữ thì thành so sánh hơn."
   },
   {
    "src": "This exercise is easier than that one.",
@@ -326,7 +326,7 @@
    ],
    "why": "Đảo chủ ngữ thì đảo tính từ.",
    "l": "comparison-plus",
-   "k": "compare"
+   "k": "compare", "h": "Đảo vế so sánh: dùng tính từ **trái nghĩa** ở dạng hơn, hoặc {not as ... as}."
   },
   {
    "src": "I have never visited a more beautiful place than this.",
@@ -337,7 +337,7 @@
    ],
    "why": "**the most + adj ... ever**.",
    "l": "comparison-plus",
-   "k": "superl"
+   "k": "superl", "h": "{have never + so sánh hơn} chuyển sang {the most ... I have ever}."
   },
   {
    "src": "If you study harder, you will understand more.",
@@ -350,7 +350,7 @@
    ],
    "why": "**The + so sánh hơn..., the + so sánh hơn**.",
    "l": "comparison-plus",
-   "k": "compare"
+   "k": "compare", "h": "Mẫu {The + so sánh hơn + S + V, the + so sánh hơn + S + V}."
   },
   {
    "src": "\"I love learning online,\" Lan said.",
@@ -362,7 +362,7 @@
    ],
    "why": "{love} lùi thành {loved}.",
    "l": "reported-speech",
-   "k": "reported"
+   "k": "reported", "h": "Tường thuật: lùi thì, đổi {I}."
   },
   {
    "src": "\"We are planting trees now,\" they said.",
@@ -373,7 +373,7 @@
    ],
    "why": "{are} → {were}, {now} → {then}.",
    "l": "reported-speech",
-   "k": "reported"
+   "k": "reported", "h": "Tường thuật: hiện tại tiếp diễn lùi thành gì? Đổi {We}."
   },
   {
    "src": "\"Do you use this app?\" he asked me.",
@@ -387,7 +387,7 @@
    ],
    "why": "{if + S + V lùi thì}; {this} → {that}.",
    "l": "reported-speech",
-   "k": "reported"
+   "k": "reported", "h": "Câu hỏi Yes/No: dùng {if / whether}, lùi thì, trật tự câu kể, đổi {this}."
   },
   {
    "src": "\"Please turn off your phones,\" the teacher said to us.",
@@ -399,7 +399,7 @@
    ],
    "why": "**ask somebody to V**.",
    "l": "reported-speech",
-   "k": "reported"
+   "k": "reported", "h": "Lời yêu cầu: {ask + người + to V}; đổi {your}."
   },
   {
    "src": "\"Where do you live?\" the guide asked her.",
@@ -410,7 +410,7 @@
    ],
    "why": "Từ để hỏi + S + V, không đảo, không {do}.",
    "l": "reported-speech",
-   "k": "reported"
+   "k": "reported", "h": "Câu hỏi Wh-: giữ từ hỏi, trật tự câu kể, lùi thì."
   },
   {
    "src": "I have a friend. Her mother works for UNICEF.",
@@ -421,7 +421,7 @@
    ],
    "why": "Sở hữu → **whose**.",
    "l": "relative-clauses",
-   "k": "relative"
+   "k": "relative", "h": "Ghép bằng đại từ quan hệ chỉ **sở hữu**."
   },
   {
    "src": "The man is a surgeon. You met him yesterday.",
@@ -435,7 +435,7 @@
    ],
    "why": "Tân ngữ: {whom / who / that} hoặc bỏ luôn.",
    "l": "relative-clauses",
-   "k": "relative"
+   "k": "relative", "h": "Mệnh đề quan hệ tân ngữ chỉ người; vẫn giữ {yesterday}."
   },
   {
    "src": "We visited a cave. It is millions of years old.",
@@ -448,7 +448,7 @@
    ],
    "why": "Mệnh đề quan hệ chèn giữa chủ ngữ và {is}.",
    "l": "relative-clauses",
-   "k": "relative"
+   "k": "relative", "h": "Ghép bằng mệnh đề quan hệ, rồi viết tiếp vế chính \"cũ hàng triệu năm\"."
   },
   {
    "src": "He passed the exam. This surprised everyone.",
@@ -459,7 +459,7 @@
    ],
    "why": "**, which** thay cả vế trước.",
    "l": "relative-clauses",
-   "k": "relative"
+   "k": "relative", "h": "Đại từ quan hệ thay cho cả sự việc phía trước, sau dấu phẩy."
   },
   {
    "src": "This is the village. I grew up there.",
@@ -471,7 +471,7 @@
    ],
    "why": "Nơi chốn → **where**.",
    "l": "relative-clauses",
-   "k": "relative"
+   "k": "relative", "h": "Mệnh đề quan hệ chỉ **nơi chốn**."
   },
   {
    "src": "We don't recycle, so the town is full of rubbish.",
@@ -484,7 +484,7 @@
    ],
    "why": "Trái sự thật hiện tại → loại 2.",
    "l": "conditionals",
-   "k": "cond2"
+   "k": "cond2", "h": "Điều kiện loại 2: {would / could + V}, đổi sang ý ngược lại."
   },
   {
    "src": "If you don't book early, you won't get a room.",
@@ -496,7 +496,7 @@
    ],
    "why": "**Unless** = {if... not}.",
    "l": "conditionals",
-   "k": "cond1"
+   "k": "cond1", "h": "{Unless} = {if... not}: sau {Unless you} viết dạng khẳng định."
   },
   {
    "src": "I am not rich, so I can't travel around the world.",
@@ -510,7 +510,7 @@
    ],
    "why": "Loại 2: {If I were..., I could...}.",
    "l": "conditionals",
-   "k": "cond2"
+   "k": "cond2", "h": "Điều kiện loại 2: {be} và {could}."
   },
   {
    "src": "Protect the forest or many animals will die.",
@@ -521,7 +521,7 @@
    ],
    "why": "{or} = {if... not}.",
    "l": "conditionals",
-   "k": "cond1"
+   "k": "cond1", "h": "Câu đe doạ \"làm đi kẻo...\" thành điều kiện loại 1."
   },
   {
    "src": "She doesn't have a laptop, so she can't join the online class.",
@@ -533,7 +533,7 @@
    ],
    "why": "Hiện tại không có → {would / could + V}.",
    "l": "conditionals",
-   "k": "cond2"
+   "k": "cond2", "h": "Điều kiện loại 2: {could / would + V}."
   }
  ]
 }
