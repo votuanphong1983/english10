@@ -1,0 +1,40 @@
+/* Từ vựng và thẻ từ. Nạp sau style.css. */
+nav{grid-template-columns:repeat(5,1fr)}
+.ipa{color:#8a4fc4;font-size:17px;font-family:"Segoe UI","Noto Sans","Lucida Sans Unicode",system-ui,sans-serif}
+.vocab .word{padding:12px 0;border-bottom:2px dashed #eee3d5}
+.vocab .word:last-child{border:0}
+.vocab .row{border:0;padding:0}
+.sample{display:flex;gap:10px;align-items:flex-start;margin-top:8px;background:#f7f4fd;border-radius:14px;padding:10px;text-align:left}
+.sample .txt{flex:1}
+.sample b{background:#fff1a8;border-radius:5px;padding:0 3px}
+.chiplink{display:inline-block;margin:8px 8px 0 0;padding:8px 14px;border-radius:99px;background:#e8f2ff;font-weight:800;font-size:15px;text-decoration:none}
+.backunits{margin-bottom:12px}
+
+.seg{display:flex;gap:6px;background:#eee9f7;border-radius:16px;padding:5px;margin-bottom:14px}
+.seg button{flex:1;border:0;border-radius:12px;padding:10px;font:inherit;font-weight:800;background:none;color:var(--soft);cursor:pointer}
+.seg button.on{background:#fff;color:var(--orange);box-shadow:0 2px 6px #0000001a}
+
+.flash{position:relative;perspective:1000px;margin:6px 0 4px;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .18s,opacity .18s}
+.flash .inner{display:grid;transform-style:preserve-3d;transition:transform .35s}
+.flash.flipped .inner{transform:rotateY(180deg)}
+.side{grid-area:1/1;min-width:0;min-height:min(360px,52vh);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;border-radius:26px;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 5px 0 #0000001a,0 4px 20px #0000001a}
+.side.front{background:linear-gradient(160deg,#fff,#fff0df);border:4px solid var(--orange)}
+.side.back{background:linear-gradient(160deg,#fff,#efeaff);border:4px solid var(--purple);transform:rotateY(180deg)}
+.side .sample{width:100%}
+.big{font-size:36px;font-weight:900;line-height:1.2;overflow-wrap:anywhere}
+.side .ipa,.center .ipa{font-size:20px}
+.side .say{width:54px;height:54px;font-size:26px}
+.side .sample .say{width:42px;height:42px;font-size:20px}
+.hint{font-size:14px;color:var(--soft)}
+.stamp{position:absolute;top:16px;padding:4px 14px;border-radius:12px;border:4px solid;font-weight:900;background:#fff;opacity:0;pointer-events:none}
+.stamp.yes{left:16px;color:var(--green);transform:rotate(-12deg)}
+.stamp.no{right:16px;color:var(--red);transform:rotate(12deg)}
+.flash[data-lean=yes] .stamp.yes,.flash[data-lean=no] .stamp.no{opacity:1}
+.flash[data-lean]{transition:none}
+.flash.go-right{transform:translateX(60%) rotate(10deg);opacity:0}
+.flash.go-left{transform:translateX(-60%) rotate(-10deg);opacity:0}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn.red{background:var(--red)}
+body{overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){.flash,.flash .inner{transition:none}}
+@media (max-width:360px){nav a{font-size:11px;white-space:nowrap}}

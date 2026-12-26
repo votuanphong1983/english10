@@ -1,6 +1,7 @@
 // Mèo Bơ dạy Anh 10 - web tĩnh, không backend, tiến độ lưu trong localStorage của máy đang dùng.
 import { timeline } from "./timeline.js";
 import { fullSentence } from "./text.js";
+import * as vocab from "./vocab.js";
 
 const app = document.getElementById("app");
 const KEY = "english10.v1";
@@ -35,7 +36,8 @@ const allQuestions = async () => (await Promise.all((await getIndex()).quizzes.m
 
 // ---------- âm thanh: ưu tiên file mp3 đã đọc sẵn, không có thì dùng giọng của trình duyệt ----------
 let voices = {};
-const voicesReady = fetch("audio/manifest.json").then((r) => (r.ok ? r.json() : {})).then((m) => { voices = m; }).catch(() => {});
+const voicesReady = fetch("audio/manifest.json").then((r) => (r.ok ? r.json() : {})).then((m) => { voices = { ...m, ...voices }; }).catch(() => {})
+  .then(() => fetch("audio/vocab/manifest.json")).then((r) => (r.ok ? r.json() : {})).then((m) => { for (const [t, f] of Object.entries(m)) voices[t] = `vocab/${f}`; }).catch(() => {});
 const player = new Audio();
 let activeBtn = null;
 const stopSound = () => { player.pause(); window.speechSynthesis?.cancel(); activeBtn?.classList.remove("on"); activeBtn = null; };
@@ -248,16 +250,11 @@ async function unit(n) {
   const [data, idx] = [await load("data/units.json"), await getIndex()];
   const u = data.units.find((x) => String(x.n) === n);
   if (!u) return units();
-  app.innerHTML = `<h1>${u.emoji} Unit ${u.n}: ${esc(u.title)}</h1><p class="sub">${esc(u.vi)}</p>` +
-    `<div class="card"><h2>Từ vựng chủ đề</h2>` + u.words.map(([w, m]) =>
-      `<div class="row">${sayBtn(w)}<div class="txt"><div class="en">${esc(w)}</div><div class="vi">${esc(m)}</div></div></div>`).join("") + `</div>` +
-    `<div class="card"><h2>Ngữ pháp trọng tâm</h2>` + u.grammar.map((g) =>
-      `<div class="row"><div class="txt"><div class="en">${esc(g.name)}</div><div>${rich(g.note)}</div><div class="vi">Ví dụ: ${esc(g.ex)}</div></div></div>`).join("") + `</div>` +
-    u.lessons.map((id) => idx.lessons.find((l) => l.id === id)).filter(Boolean).map(lessonTile).join("");
+  app.innerHTML = vocab.unitPage(u, idx);
 }
 
 // ---------- điều hướng ----------
-const ROUTES = { "": home, lessons, lesson, quiz: (id) => (id ? quiz(id) : quizMenu()), units, unit };
+const ROUTES = { "": home, cards: (arg) => vocab.cards(app, arg), lessons, lesson, quiz: (id) => (id ? quiz(id) : quizMenu()), units, unit };
 async function route() {
   stopSound();
   const [name = "", arg] = location.hash.replace(/^#\/?/, "").split("/");
@@ -267,6 +264,7 @@ async function route() {
   try {
     await voicesReady;
     await (ROUTES[name] || home)(arg);
+    await vocab.decorate(name, arg, app);
   } catch (err) {
     console.error(err);
     app.innerHTML = `<div class="card"><h2>Bơ làm đổ sữa rồi 🥛</h2><p>Không tải được nội dung. Kiểm tra mạng rồi tải lại trang nhé.</p></div>`;
