@@ -1,0 +1,539 @@
+{
+ "forms": [
+  {
+   "q": "Everyone should be treated ___, whether male or female.",
+   "root": "EQUAL",
+   "a": [
+    "equally"
+   ],
+   "k": "f-adv",
+   "why": "Bổ nghĩa cho {treated} → trạng từ **equally**."
+  },
+  {
+   "q": "The government is working to end gender ___ in the workplace.",
+   "root": "EQUAL",
+   "a": [
+    "inequality"
+   ],
+   "k": "f-prefix",
+   "why": "{end} một điều xấu → **inequality** (bất bình đẳng)."
+  },
+  {
+   "q": "The new law protects victims of domestic ___.",
+   "root": "VIOLENT",
+   "a": [
+    "violence"
+   ],
+   "k": "f-noun",
+   "why": "**domestic violence** = bạo lực gia đình."
+  },
+  {
+   "q": "Good ___ between the two countries has created many jobs.",
+   "root": "COOPERATE",
+   "a": [
+    "cooperation",
+    "co-operation"
+   ],
+   "k": "f-noun",
+   "why": "{Good ___} → danh từ **cooperation**."
+  },
+  {
+   "q": "The project aims at the ___ development of rural areas.",
+   "root": "ECONOMY",
+   "a": [
+    "economic"
+   ],
+   "k": "f-adj",
+   "why": "**economic development** = phát triển kinh tế. {economical} là tiết kiệm."
+  },
+  {
+   "q": "This ___ provides food for children in need.",
+   "root": "ORGANISE",
+   "a": [
+    "organisation",
+    "organization"
+   ],
+   "k": "f-noun",
+   "why": "Sau {This} cần danh từ: **organisation**."
+  },
+  {
+   "q": "Foreign ___ are interested in our country's young workers.",
+   "root": "INVEST",
+   "a": [
+    "investors"
+   ],
+   "k": "f-people",
+   "why": "Người đầu tư, nhiều người → **investors**."
+  },
+  {
+   "q": "Online learning is very ___ for students who live far from school.",
+   "root": "CONVENIENCE",
+   "a": [
+    "convenient"
+   ],
+   "k": "f-adj",
+   "why": "{very + tính từ}."
+  },
+  {
+   "q": "Our class had an interesting ___ about new ways of learning.",
+   "root": "DISCUSS",
+   "a": [
+    "discussion"
+   ],
+   "k": "f-noun",
+   "why": "Sau {an interesting} → danh từ."
+  },
+  {
+   "q": "A ringing phone is a big ___ when you are studying.",
+   "root": "DISTRACT",
+   "a": [
+    "distraction"
+   ],
+   "k": "f-noun",
+   "why": "{a big ___} → danh từ **distraction**."
+  },
+  {
+   "q": "Students learn more ___ when they enjoy the lesson.",
+   "root": "EFFECT",
+   "a": [
+    "effectively"
+   ],
+   "k": "f-adv",
+   "why": "{learn more + trạng từ}."
+  },
+  {
+   "q": "Air ___ is a serious problem in many big cities.",
+   "root": "POLLUTE",
+   "a": [
+    "pollution"
+   ],
+   "k": "f-noun",
+   "why": "**air pollution** = ô nhiễm không khí."
+  },
+  {
+   "q": "Many animals are in danger of ___.",
+   "root": "EXTINCT",
+   "a": [
+    "extinction"
+   ],
+   "k": "f-noun",
+   "why": "Sau {of} cần danh từ: **extinction**."
+  },
+  {
+   "q": "The ___ of forests is one of our most urgent tasks.",
+   "root": "PROTECT",
+   "a": [
+    "protection"
+   ],
+   "k": "f-noun",
+   "why": "{The ___ of} → **protection**."
+  },
+  {
+   "q": "It is ___ to throw rubbish into rivers.",
+   "root": "ACCEPT",
+   "a": [
+    "unacceptable"
+   ],
+   "k": "f-prefix",
+   "why": "Xả rác xuống sông thì **không thể chấp nhận** → thêm {un-}."
+  },
+  {
+   "q": "We should use natural resources more ___.",
+   "root": "WISE",
+   "a": [
+    "wisely"
+   ],
+   "k": "f-adv",
+   "why": "Bổ nghĩa cho {use} → **wisely**."
+  },
+  {
+   "q": "Tourism can be ___ to the environment if it is not managed well.",
+   "root": "HARM",
+   "a": [
+    "harmful"
+   ],
+   "k": "f-adj",
+   "why": "{harmful to} = có hại cho."
+  },
+  {
+   "q": "The ___ of the bay attracts visitors from all over the world.",
+   "root": "BEAUTIFUL",
+   "a": [
+    "beauty"
+   ],
+   "k": "f-noun",
+   "why": "{The ___ of} → danh từ **beauty**."
+  },
+  {
+   "q": "Hundreds of ___ visit the old town every day.",
+   "root": "TOUR",
+   "a": [
+    "tourists"
+   ],
+   "k": "f-people",
+   "why": "{Hundreds of} + người, số nhiều → **tourists**."
+  },
+  {
+   "q": "Please behave ___ when you visit the temple.",
+   "root": "RESPECT",
+   "a": [
+    "respectfully"
+   ],
+   "k": "f-adv",
+   "why": "{behave + trạng từ}: **respectfully** (một cách tôn trọng)."
+  },
+  {
+   "q": "Women now have more ___ to study abroad than before.",
+   "root": "OPPORTUNITY",
+   "a": [
+    "opportunities"
+   ],
+   "k": "f-noun",
+   "why": "{more} + danh từ đếm được → số nhiều **opportunities**."
+  },
+  {
+   "q": "The new law is an important step towards a ___ society.",
+   "root": "FAIRNESS",
+   "a": [
+    "fair",
+    "fairer"
+   ],
+   "k": "f-adj",
+   "why": "Trước danh từ → tính từ **fair**."
+  },
+  {
+   "q": "The ___ of this cave was a big event for scientists.",
+   "root": "DISCOVER",
+   "a": [
+    "discovery"
+   ],
+   "k": "f-noun",
+   "why": "{The ___ of} → **discovery**."
+  },
+  {
+   "q": "This area is famous for its ___ villages, where people make baskets by hand.",
+   "root": "TRADITION",
+   "a": [
+    "traditional"
+   ],
+   "k": "f-adj",
+   "why": "Trước danh từ {villages} → tính từ."
+  },
+  {
+   "q": "The programme encourages girls to be more ___.",
+   "root": "CONFIDENCE",
+   "a": [
+    "confident"
+   ],
+   "k": "f-adj",
+   "why": "{be more + tính từ}."
+  }
+ ],
+ "rewrites": [
+  {
+   "src": "We must give girls the same opportunities as boys.",
+   "pre": "Girls must",
+   "post": "as boys.",
+   "a": [
+    "be given the same opportunities",
+    "be given equal opportunities",
+    "be given the same chances"
+   ],
+   "why": "Bị động: {must be + V3}.",
+   "l": "passive-modals",
+   "k": "passive"
+  },
+  {
+   "src": "People should not judge a worker by gender.",
+   "pre": "A worker",
+   "post": "by gender.",
+   "a": [
+    "should not be judged"
+   ],
+   "why": "{should not be + V3}.",
+   "l": "passive-modals",
+   "k": "passive"
+  },
+  {
+   "src": "They can't solve this problem without cooperation.",
+   "pre": "This problem",
+   "post": "without cooperation.",
+   "a": [
+    "cannot be solved",
+    "can not be solved"
+   ],
+   "why": "{cannot be + V3}.",
+   "l": "passive-modals",
+   "k": "passive"
+  },
+  {
+   "src": "We can recycle these bottles.",
+   "pre": "These bottles",
+   "post": "",
+   "a": [
+    "can be recycled",
+    "can be recycled by us"
+   ],
+   "why": "{can be + V3}.",
+   "l": "passive-modals",
+   "k": "passive"
+  },
+  {
+   "src": "The organisation will build a new school next year.",
+   "pre": "A new school",
+   "post": "next year.",
+   "a": [
+    "will be built"
+   ],
+   "why": "{will be + V3}.",
+   "l": "passive-modals",
+   "k": "passive"
+  },
+  {
+   "src": "No other river in this region is as long as this one.",
+   "pre": "This river is",
+   "post": "in this region.",
+   "a": [
+    "the longest",
+    "the longest river",
+    "the longest one"
+   ],
+   "why": "Không sông nào bằng = **dài nhất**.",
+   "l": "comparison-plus",
+   "k": "superl"
+  },
+  {
+   "src": "Online lessons are not as interesting as outdoor ones.",
+   "pre": "Outdoor lessons are",
+   "post": "ones.",
+   "a": [
+    "more interesting than online",
+    "more interesting than the online"
+   ],
+   "why": "{not as... as} ↔ {more... than}.",
+   "l": "comparison-plus",
+   "k": "compare"
+  },
+  {
+   "src": "This exercise is easier than that one.",
+   "pre": "That exercise is",
+   "post": "this one.",
+   "a": [
+    "more difficult than",
+    "harder than",
+    "not as easy as",
+    "not so easy as"
+   ],
+   "why": "Đảo chủ ngữ thì đảo tính từ.",
+   "l": "comparison-plus",
+   "k": "compare"
+  },
+  {
+   "src": "I have never visited a more beautiful place than this.",
+   "pre": "This is",
+   "post": "I have ever visited.",
+   "a": [
+    "the most beautiful place"
+   ],
+   "why": "**the most + adj ... ever**.",
+   "l": "comparison-plus",
+   "k": "superl"
+  },
+  {
+   "src": "If you study harder, you will understand more.",
+   "pre": "The harder you study,",
+   "post": "",
+   "a": [
+    "the more you understand",
+    "the more you will understand",
+    "the more you'll understand"
+   ],
+   "why": "**The + so sánh hơn..., the + so sánh hơn**.",
+   "l": "comparison-plus",
+   "k": "compare"
+  },
+  {
+   "src": "\"I love learning online,\" Lan said.",
+   "pre": "Lan said that",
+   "post": "online.",
+   "a": [
+    "she loved learning",
+    "she loved to learn"
+   ],
+   "why": "{love} lùi thành {loved}.",
+   "l": "reported-speech",
+   "k": "reported"
+  },
+  {
+   "src": "\"We are planting trees now,\" they said.",
+   "pre": "They said that",
+   "post": "trees then.",
+   "a": [
+    "they were planting"
+   ],
+   "why": "{are} → {were}, {now} → {then}.",
+   "l": "reported-speech",
+   "k": "reported"
+  },
+  {
+   "src": "\"Do you use this app?\" he asked me.",
+   "pre": "He asked me",
+   "post": "app.",
+   "a": [
+    "if I used that",
+    "if I used the",
+    "whether I used that",
+    "whether I used the"
+   ],
+   "why": "{if + S + V lùi thì}; {this} → {that}.",
+   "l": "reported-speech",
+   "k": "reported"
+  },
+  {
+   "src": "\"Please turn off your phones,\" the teacher said to us.",
+   "pre": "The teacher asked us",
+   "post": "phones.",
+   "a": [
+    "to turn off our",
+    "to switch off our"
+   ],
+   "why": "**ask somebody to V**.",
+   "l": "reported-speech",
+   "k": "reported"
+  },
+  {
+   "src": "\"Where do you live?\" the guide asked her.",
+   "pre": "The guide asked her",
+   "post": "",
+   "a": [
+    "where she lived"
+   ],
+   "why": "Từ để hỏi + S + V, không đảo, không {do}.",
+   "l": "reported-speech",
+   "k": "reported"
+  },
+  {
+   "src": "I have a friend. Her mother works for UNICEF.",
+   "pre": "I have a friend",
+   "post": "for UNICEF.",
+   "a": [
+    "whose mother works"
+   ],
+   "why": "Sở hữu → **whose**.",
+   "l": "relative-clauses",
+   "k": "relative"
+  },
+  {
+   "src": "The man is a surgeon. You met him yesterday.",
+   "pre": "The man",
+   "post": "is a surgeon.",
+   "a": [
+    "you met yesterday",
+    "who you met yesterday",
+    "whom you met yesterday",
+    "that you met yesterday"
+   ],
+   "why": "Tân ngữ: {whom / who / that} hoặc bỏ luôn.",
+   "l": "relative-clauses",
+   "k": "relative"
+  },
+  {
+   "src": "We visited a cave. It is millions of years old.",
+   "pre": "The cave",
+   "post": "millions of years old.",
+   "a": [
+    "we visited is",
+    "which we visited is",
+    "that we visited is"
+   ],
+   "why": "Mệnh đề quan hệ chèn giữa chủ ngữ và {is}.",
+   "l": "relative-clauses",
+   "k": "relative"
+  },
+  {
+   "src": "He passed the exam. This surprised everyone.",
+   "pre": "He passed the exam,",
+   "post": "everyone.",
+   "a": [
+    "which surprised"
+   ],
+   "why": "**, which** thay cả vế trước.",
+   "l": "relative-clauses",
+   "k": "relative"
+  },
+  {
+   "src": "This is the village. I grew up there.",
+   "pre": "This is the village",
+   "post": "up.",
+   "a": [
+    "where I grew",
+    "in which I grew"
+   ],
+   "why": "Nơi chốn → **where**.",
+   "l": "relative-clauses",
+   "k": "relative"
+  },
+  {
+   "src": "We don't recycle, so the town is full of rubbish.",
+   "pre": "If we recycled, the town",
+   "post": "of rubbish.",
+   "a": [
+    "would not be full",
+    "wouldn't be full",
+    "would not be so full"
+   ],
+   "why": "Trái sự thật hiện tại → loại 2.",
+   "l": "conditionals",
+   "k": "cond2"
+  },
+  {
+   "src": "If you don't book early, you won't get a room.",
+   "pre": "Unless you",
+   "post": "won't get a room.",
+   "a": [
+    "book early you",
+    "book early, you"
+   ],
+   "why": "**Unless** = {if... not}.",
+   "l": "conditionals",
+   "k": "cond1"
+  },
+  {
+   "src": "I am not rich, so I can't travel around the world.",
+   "pre": "If I",
+   "post": "travel around the world.",
+   "a": [
+    "were rich, I could",
+    "were rich I could",
+    "was rich, I could",
+    "were rich, I would"
+   ],
+   "why": "Loại 2: {If I were..., I could...}.",
+   "l": "conditionals",
+   "k": "cond2"
+  },
+  {
+   "src": "Protect the forest or many animals will die.",
+   "pre": "If you don't protect the forest,",
+   "post": "",
+   "a": [
+    "many animals will die"
+   ],
+   "why": "{or} = {if... not}.",
+   "l": "conditionals",
+   "k": "cond1"
+  },
+  {
+   "src": "She doesn't have a laptop, so she can't join the online class.",
+   "pre": "If she had a laptop,",
+   "post": "the online class.",
+   "a": [
+    "she would join",
+    "she could join"
+   ],
+   "why": "Hiện tại không có → {would / could + V}.",
+   "l": "conditionals",
+   "k": "cond2"
+  }
+ ]
+}

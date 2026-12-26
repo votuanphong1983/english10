@@ -1,6 +1,6 @@
 {
 "home":{"title": "Học tiếng Anh mà **cười** được 😸", "intro": "Tớ là **Mèo Bơ**. Cậu bạn Tí của tớ hay nhầm thì lắm, nên tụi mình gỡ từng cái một, bằng tiếng Việt, có hình, có giọng đọc."},
-"terms":["hk1"],
+"terms":["hk1","hk2"],
 "groups":[{"id": "hk1", "title": "🏁 Chuyên đề ôn thi HK1"}, {"id": "hk2", "title": "🌱 Chuyên đề ôn thi HK2"}, {"id": "", "title": "📚 Ngữ pháp nền"}],
 "lessons":[
 {"id": "verb-patterns", "emoji": "🧲", "title": "V-ing, to V hay V trần?", "sub": "remember, stop, hear sb doing…", "color": "#ff8a3d", "quiz": "verb-patterns", "group": "hk1"},
