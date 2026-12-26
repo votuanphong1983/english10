@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "Jobs have no gender",
+  "paras": [
+   [
+    "In the past, many people believed that some jobs were only for men and others were only for women. Pilots and surgeons were expected to be men, while kindergarten teachers were usually women.",
+    "Ngày xưa nhiều người tin có việc chỉ dành cho nam, có việc chỉ dành cho nữ. Phi công và bác sĩ phẫu thuật được mặc định là đàn ông, còn giáo viên mầm non thường là phụ nữ."
+   ],
+   [
+    "Today this is changing. More women are flying planes and working as firefighters. At the same time, more men are choosing to be nurses or to teach young children.",
+    "Ngày nay điều đó đang thay đổi. Ngày càng nhiều phụ nữ lái máy bay và làm lính cứu hoả. Đồng thời, nhiều đàn ông chọn làm điều dưỡng hoặc dạy trẻ nhỏ."
+   ],
+   [
+    "However, some girls and boys still give up their dreams because of what other people say. Parents and schools can help by giving all children the same opportunities and encouraging them to follow their interests.",
+    "Tuy vậy, một số bạn vẫn từ bỏ ước mơ vì lời người khác. Cha mẹ và nhà trường có thể giúp bằng cách cho mọi trẻ em cơ hội như nhau và khuyến khích theo đuổi sở thích."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What is the main idea of the passage?",
+    "o": [
+     "People of any gender should be able to choose any job.",
+     "Women are better pilots than men.",
+     "Men should not teach young children.",
+     "Schools are only for boys."
+    ],
+    "why": "Cả bài nói việc làm không nên bị giới hạn bởi giới tính."
+   },
+   {
+    "q": "In the past, who usually taught in kindergartens?",
+    "o": [
+     "Women",
+     "Men",
+     "Surgeons",
+     "Parents"
+    ],
+    "why": "{kindergarten teachers were usually women}."
+   },
+   {
+    "q": "Why do some young people give up their dreams?",
+    "o": [
+     "Because of what other people say",
+     "Because they are too young",
+     "Because there are no schools",
+     "Because the jobs no longer exist"
+    ],
+    "why": "{because of what other people say}."
+   },
+   {
+    "q": "The word \"encouraging\" is closest in meaning to ___.",
+    "o": [
+     "supporting",
+     "stopping",
+     "testing",
+     "blaming"
+    ],
+    "why": "{encourage} = khích lệ, ủng hộ."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Nghề mơ ước",
+  "lines": [
+   [
+    "A",
+    "What job would you like to do in the future?",
+    "Sau này cậu muốn làm nghề gì?"
+   ],
+   [
+    "B",
+    "I want to be an engineer, but my aunt says it's a job for men.",
+    "Tớ muốn làm kỹ sư, nhưng cô tớ bảo đó là nghề của đàn ông."
+   ],
+   [
+    "A",
+    "I don't agree. Girls can be great engineers too.",
+    "Tớ không đồng ý. Con gái cũng làm kỹ sư giỏi được."
+   ],
+   [
+    "B",
+    "I think so. Everyone should be given the same opportunity.",
+    "Tớ cũng nghĩ vậy. Ai cũng nên được trao cơ hội như nhau."
+   ],
+   [
+    "A",
+    "Exactly. You should follow your dream.",
+    "Chuẩn. Cậu cứ theo đuổi ước mơ đi."
+   ]
+  ],
+  "phrases": [
+   [
+    "I want to be a/an …",
+    "Tớ muốn làm …"
+   ],
+   [
+    "I don't agree.",
+    "Tớ không đồng ý."
+   ],
+   [
+    "Everyone should be given …",
+    "Ai cũng nên được trao …"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ: Should men and women have equal job opportunities?",
+  "outline": [
+   [
+    "Câu mở đoạn",
+    "Nêu quan điểm.",
+    "I strongly believe that men and women should have equal job opportunities."
+   ],
+   [
+    "Lý do 1",
+    "Năng lực không tuỳ giới.",
+    "Firstly, ability does not depend on gender."
+   ],
+   [
+    "Lý do 2",
+    "Lợi cho kinh tế.",
+    "Secondly, the economy benefits when more people can use their talents."
+   ],
+   [
+    "Lý do 3",
+    "Hạnh phúc cá nhân.",
+    "Finally, people are happier when they can choose the job they love."
+   ],
+   [
+    "Câu kết",
+    "Khẳng định lại.",
+    "Therefore, everyone must be treated equally at work."
+   ]
+  ],
+  "model": "I strongly believe that men and women should have equal job opportunities. Firstly, ability does not depend on gender. A woman can be an excellent pilot, and a man can be a very caring nurse. Secondly, the economy benefits when more people are able to use their talents. If half of the population cannot do certain jobs, a country loses many skilled workers. Finally, people are happier when they can choose the job they love. This also helps families because both parents can share the responsibility of earning money. Therefore, everyone must be treated equally at work and should be paid fairly for what they do."
+ }
+}

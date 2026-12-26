@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "Viet Nam and the world",
+  "paras": [
+   [
+    "Viet Nam is a member of many international organisations. It became a member of the United Nations in 1977, joined ASEAN in 1995 and joined the World Trade Organization in 2007.",
+    "Việt Nam là thành viên nhiều tổ chức quốc tế. Việt Nam vào Liên Hợp Quốc năm 1977, gia nhập ASEAN năm 1995 và Tổ chức Thương mại Thế giới năm 2007."
+   ],
+   [
+    "Some organisations help children. UNICEF, for example, works with Viet Nam to improve health care and education, especially in poorer areas.",
+    "Một số tổ chức giúp trẻ em. Chẳng hạn UNICEF cùng Việt Nam cải thiện y tế và giáo dục, nhất là ở vùng nghèo."
+   ],
+   [
+    "Viet Nam does not only receive help. Since 2014, it has also sent officers to join United Nations peacekeeping missions. Its economy has become more open than before, and more foreign companies want to invest in the country.",
+    "Việt Nam không chỉ nhận giúp đỡ. Từ năm 2014, Việt Nam còn cử sĩ quan tham gia gìn giữ hoà bình của Liên Hợp Quốc. Nền kinh tế cũng cởi mở hơn trước và nhiều công ty nước ngoài muốn đầu tư."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "When did Viet Nam join ASEAN?",
+    "o": [
+     "1995",
+     "1977",
+     "2007",
+     "2014"
+    ],
+    "why": "{joined ASEAN in 1995}. 1977 là Liên Hợp Quốc, 2007 là WTO."
+   },
+   {
+    "q": "What does UNICEF help to improve?",
+    "o": [
+     "Health care and education",
+     "Roads and airports",
+     "Foreign trade",
+     "Peacekeeping"
+    ],
+    "why": "{to improve health care and education}."
+   },
+   {
+    "q": "What has Viet Nam done since 2014?",
+    "o": [
+     "Sent officers on peacekeeping missions",
+     "Joined the United Nations",
+     "Left the World Trade Organization",
+     "Stopped receiving help"
+    ],
+    "why": "{Since 2014, it has also sent officers to join United Nations peacekeeping missions.}"
+   },
+   {
+    "q": "Which statement is TRUE?",
+    "o": [
+     "Viet Nam both receives and gives help.",
+     "Viet Nam's economy is less open than before.",
+     "UNICEF only works in big cities.",
+     "Viet Nam joined the WTO before ASEAN."
+    ],
+    "why": "Đoạn cuối: {does not only receive help}."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Tổ chức quốc tế",
+  "lines": [
+   [
+    "A",
+    "Which international organisation do you know best?",
+    "Cậu biết rõ tổ chức quốc tế nào nhất?"
+   ],
+   [
+    "B",
+    "UNICEF. It supports children all over the world.",
+    "UNICEF. Tổ chức này hỗ trợ trẻ em khắp thế giới."
+   ],
+   [
+    "A",
+    "What does it do in Viet Nam?",
+    "Ở Việt Nam họ làm gì?"
+   ],
+   [
+    "B",
+    "It helps to improve education and health care for children.",
+    "Giúp cải thiện giáo dục và chăm sóc sức khoẻ cho trẻ."
+   ],
+   [
+    "A",
+    "That's one of the most important jobs, I think.",
+    "Tớ nghĩ đó là một trong những việc quan trọng nhất."
+   ]
+  ],
+  "phrases": [
+   [
+    "It aims to …",
+    "Tổ chức đó nhằm …"
+   ],
+   [
+    "It supports …",
+    "Nó hỗ trợ …"
+   ],
+   [
+    "One of the most important …",
+    "Một trong những … quan trọng nhất"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ giới thiệu một tổ chức quốc tế (UNICEF).",
+  "outline": [
+   [
+    "Giới thiệu",
+    "Tên, năm thành lập.",
+    "UNICEF is a United Nations organisation which was set up in 1946."
+   ],
+   [
+    "Mục tiêu",
+    "Làm vì ai.",
+    "Its main goal is to protect children's rights."
+   ],
+   [
+    "Hoạt động",
+    "2-3 việc.",
+    "It provides vaccines, clean water and education for children."
+   ],
+   [
+    "Ở Việt Nam",
+    "Liên hệ.",
+    "In Viet Nam, it has supported many programmes for children."
+   ],
+   [
+    "Câu kết",
+    "Cảm nghĩ.",
+    "I think its work is very meaningful."
+   ]
+  ],
+  "model": "UNICEF is a United Nations organisation which was set up in 1946. Today it works in more than 190 countries and territories. Its main goal is to protect children's rights and to help every child grow up healthy and safe. For example, it provides vaccines, clean water and school materials, especially in poor areas and after natural disasters. In Viet Nam, it has supported many programmes to improve health care and education for children. It also helps people to understand that all children should be treated fairly. I think its work is very meaningful because children are the future of every country."
+ }
+}

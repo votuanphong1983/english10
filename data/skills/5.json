@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "A lamp made by students",
+  "paras": [
+   [
+    "Three students in a science club noticed that many families near their school had power cuts in summer. They wanted to solve this problem.",
+    "Ba học sinh trong câu lạc bộ khoa học nhận thấy nhiều gia đình gần trường hay bị mất điện mùa hè. Các bạn muốn giải quyết chuyện này."
+   ],
+   [
+    "After several experiments in the school laboratory, they designed a portable lamp with a small solar panel. The panel charges the battery during the day, and the lamp can work for six hours at night.",
+    "Sau nhiều lần thử trong phòng thí nghiệm của trường, các bạn thiết kế một chiếc đèn xách tay có tấm pin mặt trời nhỏ. Tấm pin sạc ban ngày, đèn sáng được sáu tiếng ban đêm."
+   ],
+   [
+    "So far, they have made thirty lamps and have given most of them to local families. The first version was too heavy, so they are still trying to improve it.",
+    "Đến nay các bạn đã làm ba mươi chiếc và tặng phần lớn cho các gia đình gần đó. Bản đầu quá nặng nên các bạn vẫn đang cải tiến."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What problem did the students want to solve?",
+    "o": [
+     "Power cuts",
+     "Water pollution",
+     "Traffic jams",
+     "Heavy school bags"
+    ],
+    "why": "{many families near their school had power cuts}."
+   },
+   {
+    "q": "How long can the lamp work at night?",
+    "o": [
+     "Six hours",
+     "All day",
+     "Thirty hours",
+     "Three hours"
+    ],
+    "why": "{the lamp can work for six hours at night}."
+   },
+   {
+    "q": "What was wrong with the first version?",
+    "o": [
+     "It was too heavy.",
+     "It was too expensive.",
+     "It could not be charged.",
+     "It was too small."
+    ],
+    "why": "{The first version was too heavy}."
+   },
+   {
+    "q": "The word \"them\" in the last paragraph refers to ___.",
+    "o": [
+     "the lamps",
+     "the students",
+     "the families",
+     "the experiments"
+    ],
+    "why": "{made thirty lamps and have given most of them}: {them} = các chiếc đèn."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Phát minh hữu ích nhất",
+  "lines": [
+   [
+    "A",
+    "What do you think is the most useful invention?",
+    "Theo cậu phát minh nào hữu ích nhất?"
+   ],
+   [
+    "B",
+    "I think it's the smartphone. We can use it to study and to contact people.",
+    "Tớ nghĩ là điện thoại thông minh. Dùng để học và liên lạc được."
+   ],
+   [
+    "A",
+    "That's true, but I've seen many people waste time on it.",
+    "Đúng, nhưng tớ thấy nhiều người phí thời gian vì nó."
+   ],
+   [
+    "B",
+    "You're right. What would you choose?",
+    "Cậu nói đúng. Thế cậu chọn gì?"
+   ],
+   [
+    "A",
+    "The washing machine. It has saved my mum hours of work.",
+    "Máy giặt. Nó đã đỡ cho mẹ tớ bao nhiêu giờ làm lụng."
+   ]
+  ],
+  "phrases": [
+   [
+    "We can use it to …",
+    "Ta có thể dùng nó để …"
+   ],
+   [
+    "It has helped people …",
+    "Nó đã giúp mọi người …"
+   ],
+   [
+    "That's true, but …",
+    "Đúng, nhưng …"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ về lợi ích của một phát minh (ví dụ: laptop).",
+  "outline": [
+   [
+    "Câu mở đoạn",
+    "Nêu phát minh.",
+    "The laptop is one of the most useful inventions for students."
+   ],
+   [
+    "Lợi ích 1",
+    "Dùng để làm gì.",
+    "Firstly, we can use it to search for information quickly."
+   ],
+   [
+    "Lợi ích 2",
+    "Tính tiện lợi.",
+    "Secondly, it is portable, so we can study almost anywhere."
+   ],
+   [
+    "Lợi ích 3",
+    "Giải trí, liên lạc.",
+    "Finally, it helps us relax and keep in touch with friends."
+   ],
+   [
+    "Câu kết",
+    "Lời khuyên.",
+    "However, we should not spend too much time looking at the screen."
+   ]
+  ],
+  "model": "The laptop is one of the most useful inventions for students. Firstly, we can use it to search for information quickly and to take online courses. It has made learning much easier than before. Secondly, it is light and portable, so we can study almost anywhere, such as in the library or on a train. We can also install software for writing, drawing or practising English. Finally, it helps us relax by listening to music and keep in touch with friends who live far away. However, we should not spend too much time looking at the screen because this is bad for our eyes."
+ }
+}

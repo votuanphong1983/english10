@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "A greener classroom",
+  "paras": [
+   [
+    "Last term, students in class 10A counted their rubbish for one week. They found more than one hundred single-use bottles and cups.",
+    "Học kỳ trước, lớp 10A đếm rác của mình trong một tuần. Họ thấy hơn một trăm chai và cốc dùng một lần."
+   ],
+   [
+    "So they started a small campaign. Now most students bring refillable bottles to school. Paper is collected in a box and recycled every Friday. The last person to leave the room must turn off the lights and fans.",
+    "Vậy là họ phát động một chiến dịch nhỏ. Giờ đa số bạn mang bình dùng lại đến trường. Giấy được gom vào hộp và tái chế mỗi thứ Sáu. Người rời phòng cuối cùng phải tắt đèn và quạt."
+   ],
+   [
+    "The changes are small, but the class now produces much less waste. Next month the students are going to share their ideas with other classes, because they believe everyone can reduce their carbon footprint.",
+    "Thay đổi tuy nhỏ nhưng lớp giờ thải ít rác hơn hẳn. Tháng sau họ sẽ chia sẻ ý tưởng với các lớp khác, vì tin rằng ai cũng giảm được dấu chân các-bon của mình."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What did the students do first?",
+    "o": [
+     "They counted their rubbish.",
+     "They bought a recycling box.",
+     "They talked to other classes.",
+     "They turned off the fans."
+    ],
+    "why": "Câu đầu: {counted their rubbish for one week}, rồi mới {So they started a small campaign}."
+   },
+   {
+    "q": "How often is the paper recycled?",
+    "o": [
+     "Once a week",
+     "Every day",
+     "Once a month",
+     "Once a term"
+    ],
+    "why": "{recycled every Friday} = mỗi tuần một lần."
+   },
+   {
+    "q": "Who has to turn off the lights?",
+    "o": [
+     "The last student to leave the room",
+     "The class monitor",
+     "The teacher",
+     "The first student to arrive"
+    ],
+    "why": "{The last person to leave the room must turn off the lights and fans.}"
+   },
+   {
+    "q": "Which is NOT mentioned in the passage?",
+    "o": [
+     "Planting trees",
+     "Using refillable bottles",
+     "Recycling paper",
+     "Saving electricity"
+    ],
+    "why": "Bài không nói gì đến trồng cây."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Sống xanh",
+  "lines": [
+   [
+    "A",
+    "What do you do to protect the environment?",
+    "Cậu làm gì để bảo vệ môi trường?"
+   ],
+   [
+    "B",
+    "I cycle to school and I always carry a refillable bottle.",
+    "Tớ đạp xe đi học và luôn mang bình nước dùng lại."
+   ],
+   [
+    "A",
+    "That's great. I'm going to stop using plastic bags.",
+    "Hay quá. Tớ định bỏ túi ni lông."
+   ],
+   [
+    "B",
+    "Good idea! You will save a lot of plastic.",
+    "Ý hay đó! Cậu sẽ tiết kiệm được rất nhiều nhựa."
+   ],
+   [
+    "A",
+    "Let's start this weekend.",
+    "Cuối tuần này bắt đầu luôn nhé."
+   ]
+  ],
+  "phrases": [
+   [
+    "I'm going to …",
+    "Tớ định …"
+   ],
+   [
+    "You should try …",
+    "Cậu nên thử …"
+   ],
+   [
+    "It's a good way to …",
+    "Đó là cách hay để …"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ: What can students do to live green? (Học sinh có thể làm gì để sống xanh?)",
+  "outline": [
+   [
+    "Câu mở đoạn",
+    "Giới thiệu vấn đề.",
+    "There are many simple things students can do to live green."
+   ],
+   [
+    "Việc 1",
+    "Đi lại.",
+    "First, they can walk or cycle to school instead of going by motorbike."
+   ],
+   [
+    "Việc 2",
+    "Đồ nhựa.",
+    "Second, they should use refillable bottles and cloth bags."
+   ],
+   [
+    "Việc 3",
+    "Tiết kiệm điện.",
+    "Third, they can turn off electrical devices when they are not using them."
+   ],
+   [
+    "Câu kết",
+    "Kết quả mong đợi.",
+    "If we all do these things, our environment will be much cleaner."
+   ]
+  ],
+  "model": "There are many simple things students can do to live green. First, they can walk or cycle to school instead of going by motorbike. This reduces air pollution and is also good for their health. Second, they should use refillable bottles and cloth bags, so less plastic will be thrown away. Third, they can turn off lights, fans and other devices when they are not using them. Finally, they can join clean-up activities in their neighbourhood and encourage their friends to do the same. If we all do these small things, our environment will be much cleaner and our carbon footprint will be smaller."
+ }
+}

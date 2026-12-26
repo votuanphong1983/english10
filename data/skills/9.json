@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "Saving sea turtles",
+  "paras": [
+   [
+    "Sea turtles have lived on Earth for millions of years, but today many species are endangered. Some eat plastic bags, which look like jellyfish in the water. Others lose the beaches where they lay their eggs.",
+    "Rùa biển đã sống trên Trái Đất hàng triệu năm, nhưng nay nhiều loài đang bị đe doạ. Có con ăn phải túi ni lông trông giống sứa. Có loài mất bãi cát để đẻ trứng."
+   ],
+   [
+    "On Con Dao Islands in Viet Nam, staff and volunteers move turtle eggs to safe places. When the baby turtles come out, they are released into the sea.",
+    "Ở Côn Đảo, nhân viên và tình nguyện viên chuyển trứng rùa đến nơi an toàn. Khi rùa con nở, chúng được thả về biển."
+   ],
+   [
+    "A volunteer said that visitors could help, too. She asked them not to drop litter on the beach and told them never to buy products made from turtle shells.",
+    "Một tình nguyện viên nói du khách cũng giúp được. Chị đề nghị họ đừng xả rác trên bãi biển và dặn đừng bao giờ mua đồ làm từ mai rùa."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Why do some turtles eat plastic bags?",
+    "o": [
+     "The bags look like jellyfish.",
+     "They like the taste of plastic.",
+     "There is no water.",
+     "People feed them."
+    ],
+    "why": "{plastic bags, which look like jellyfish}."
+   },
+   {
+    "q": "What happens to the eggs on Con Dao?",
+    "o": [
+     "They are moved to safe places.",
+     "They are sold to visitors.",
+     "They are left in the sea.",
+     "They are sent abroad."
+    ],
+    "why": "{move turtle eggs to safe places}."
+   },
+   {
+    "q": "The word \"they\" in \"they are released into the sea\" refers to ___.",
+    "o": [
+     "the baby turtles",
+     "the volunteers",
+     "the eggs' buyers",
+     "the visitors"
+    ],
+    "why": "{When the baby turtles come out, they are released}."
+   },
+   {
+    "q": "What did the volunteer ask visitors not to do?",
+    "o": [
+     "Drop litter on the beach",
+     "Visit the island",
+     "Swim in the sea",
+     "Talk to the staff"
+    ],
+    "why": "{She asked them not to drop litter on the beach}."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Môi trường quanh ta",
+  "lines": [
+   [
+    "A",
+    "What is the biggest environmental problem in your area?",
+    "Vấn đề môi trường lớn nhất ở chỗ cậu là gì?"
+   ],
+   [
+    "B",
+    "I think it's air pollution. There are too many vehicles.",
+    "Tớ nghĩ là ô nhiễm không khí. Xe cộ nhiều quá."
+   ],
+   [
+    "A",
+    "What can we do about it?",
+    "Mình làm gì được?"
+   ],
+   [
+    "B",
+    "My teacher said we should use public transport and plant more trees.",
+    "Thầy tớ bảo nên đi xe công cộng và trồng thêm cây."
+   ],
+   [
+    "A",
+    "Good advice. I'll take the bus from next week.",
+    "Lời khuyên hay. Từ tuần sau tớ đi xe buýt."
+   ]
+  ],
+  "phrases": [
+   [
+    "The biggest problem is …",
+    "Vấn đề lớn nhất là …"
+   ],
+   [
+    "What can we do about it?",
+    "Mình làm gì được?"
+   ],
+   [
+    "My teacher said (that) …",
+    "Thầy/cô tớ bảo …"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ về một vấn đề môi trường và cách giải quyết (rác nhựa).",
+  "outline": [
+   [
+    "Câu mở đoạn",
+    "Nêu vấn đề.",
+    "Plastic waste is a serious environmental problem today."
+   ],
+   [
+    "Hậu quả",
+    "Ảnh hưởng gì.",
+    "It pollutes rivers and kills many sea animals."
+   ],
+   [
+    "Giải pháp 1",
+    "Cá nhân.",
+    "To solve this problem, we should reduce the use of single-use plastic."
+   ],
+   [
+    "Giải pháp 2",
+    "Cộng đồng.",
+    "Local governments can also put more recycling bins in public places."
+   ],
+   [
+    "Câu kết",
+    "Kêu gọi.",
+    "Small actions can make a big difference."
+   ]
+  ],
+  "model": "Plastic waste is a serious environmental problem today. Millions of bags, bottles and straws are thrown away every day, and many of them end up in rivers and oceans. Plastic pollutes the water and kills turtles, fish and sea birds that eat it by mistake. To solve this problem, we should reduce the use of single-use plastic. For example, we can carry cloth bags and refillable bottles. Schools can organise clean-up days, and local governments can put more recycling bins in public places. Shops should also offer paper or cloth bags. If everyone takes these small actions, they can make a big difference."
+ }
+}

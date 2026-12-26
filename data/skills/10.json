@@ -1,0 +1,141 @@
+{
+ "reading": {
+  "title": "A weekend in a mountain village",
+  "paras": [
+   [
+    "Mai's family wanted a different holiday, so they booked a homestay in a small mountain village. Their host, Mrs Sung, grows vegetables and weaves cloth.",
+    "Gia đình Mai muốn một kỳ nghỉ khác lạ nên đặt homestay ở một bản nhỏ trên núi. Chủ nhà, cô Sùng, trồng rau và dệt vải."
+   ],
+   [
+    "On the first day, a local guide took them to a waterfall. He asked them to stay on the path and to carry their rubbish back. In the evening, they cooked together and listened to traditional songs.",
+    "Ngày đầu, một hướng dẫn viên địa phương đưa họ đến thác nước. Anh dặn đi đúng lối mòn và mang rác về. Buổi tối cả nhà cùng nấu ăn và nghe hát dân ca."
+   ],
+   [
+    "Before leaving, Mai bought a handmade bag. If more visitors travel responsibly, villages like this will earn a better income and still keep their culture.",
+    "Trước khi về, Mai mua một chiếc túi thủ công. Nếu nhiều khách du lịch có trách nhiệm hơn, những bản như thế sẽ có thu nhập tốt hơn mà vẫn giữ được văn hoá."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Where did Mai's family stay?",
+    "o": [
+     "In a homestay",
+     "In a big hotel",
+     "In a tent by the waterfall",
+     "In the city"
+    ],
+    "why": "{they booked a homestay in a small mountain village}."
+   },
+   {
+    "q": "What did the guide ask them to do?",
+    "o": [
+     "Take their rubbish back with them",
+     "Swim in the waterfall",
+     "Leave the path",
+     "Buy a souvenir"
+    ],
+    "why": "{to stay on the path and to carry their rubbish back}."
+   },
+   {
+    "q": "What did Mai buy?",
+    "o": [
+     "A handmade bag",
+     "Some vegetables",
+     "A music CD",
+     "A brochure"
+    ],
+    "why": "{Mai bought a handmade bag}."
+   },
+   {
+    "q": "The writer believes that responsible tourism can ___.",
+    "o": [
+     "help villages earn money and keep their culture",
+     "destroy local traditions",
+     "stop people visiting villages",
+     "make villages become big cities"
+    ],
+    "why": "Câu cuối: {earn a better income and still keep their culture}."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Lên kế hoạch du lịch xanh",
+  "lines": [
+   [
+    "A",
+    "Where shall we go this summer?",
+    "Hè này đi đâu nhỉ?"
+   ],
+   [
+    "B",
+    "What about an ecotour to the national park?",
+    "Đi tour sinh thái ở vườn quốc gia thì sao?"
+   ],
+   [
+    "A",
+    "Sounds good. What can we do there?",
+    "Được đấy. Ở đó làm gì?"
+   ],
+   [
+    "B",
+    "We can explore a cave and learn how local people live.",
+    "Mình khám phá hang động và tìm hiểu đời sống người dân."
+   ],
+   [
+    "A",
+    "If we go, we should not leave any litter.",
+    "Nếu đi thì mình không được vứt rác lại."
+   ],
+   [
+    "B",
+    "Of course. We'll be responsible tourists.",
+    "Tất nhiên. Mình sẽ là khách du lịch có trách nhiệm."
+   ]
+  ],
+  "phrases": [
+   [
+    "Where shall we go?",
+    "Mình đi đâu nhỉ?"
+   ],
+   [
+    "What about …?",
+    "… thì sao?"
+   ],
+   [
+    "If we go, we should …",
+    "Nếu đi, mình nên …"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ: How to be a responsible tourist.",
+  "outline": [
+   [
+    "Câu mở đoạn",
+    "Nêu chủ đề.",
+    "There are several ways to be a responsible tourist."
+   ],
+   [
+    "Cách 1",
+    "Thiên nhiên.",
+    "First, do not leave litter or damage plants."
+   ],
+   [
+    "Cách 2",
+    "Người dân.",
+    "Second, respect local customs and ask before taking photos."
+   ],
+   [
+    "Cách 3",
+    "Kinh tế địa phương.",
+    "Third, buy local products and use local services."
+   ],
+   [
+    "Câu kết",
+    "Lợi ích.",
+    "If we follow these rules, tourism will benefit everyone."
+   ]
+  ],
+  "model": "There are several ways to be a responsible tourist. First, we should protect nature. We must not leave litter, pick flowers or disturb wild animals. It is a good idea to stay on marked paths and to save water and electricity. Second, we should respect local people and their customs. For example, we ought to dress properly when visiting temples and ask before taking photos of anyone. Third, we can support the local economy by buying handmade souvenirs, eating local food and hiring local guides. If we follow these simple rules, tourism will benefit both visitors and local communities, and beautiful places will be preserved for the future."
+ }
+}

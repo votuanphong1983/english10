@@ -38,3 +38,16 @@ nav{grid-template-columns:repeat(5,1fr)}
 body{overflow-x:hidden}
 @media (prefers-reduced-motion:reduce){.flash,.flash .inner{transition:none}}
 @media (max-width:360px){nav a{font-size:11px;white-space:nowrap}}
+
+/* trang Unit: bài đọc, hội thoại, viết; chọn lớp */
+.seg a{flex:1;text-align:center;border-radius:12px;padding:10px;font-weight:800;text-decoration:none;color:var(--soft)}
+.seg a.on{background:#fff;color:var(--orange);box-shadow:0 2px 6px #0000001a}
+.jump{margin:0 0 12px}
+.jump button{border:0;cursor:pointer;font-family:inherit;color:inherit}
+.card[id]{scroll-margin-top:70px}
+.para{display:flex;gap:10px;align-items:flex-start}
+.para p{flex:1;margin:0 0 12px}
+.readq{padding:12px 0;border-top:2px dashed #eee3d5}
+.model{white-space:pre-line}
+summary{cursor:pointer;font-weight:800;padding:6px 0}
+#s-speak ul{padding-left:22px}

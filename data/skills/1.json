@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "A Sunday in Lan's family",
+  "paras": [
+   [
+    "On weekdays, everyone in Lan's family is busy, so her mum does most of the cooking. Sunday is different. The family has a simple rule: everyone helps.",
+    "Ngày thường cả nhà Lan đều bận nên mẹ lo phần lớn việc nấu ăn. Chủ nhật thì khác. Nhà có một quy tắc đơn giản: ai cũng phải giúp."
+   ],
+   [
+    "This morning Lan is shopping for groceries with her dad. Her brother Minh is doing the laundry, although he usually sleeps until nine. Their mum, the main breadwinner, is reading in the garden.",
+    "Sáng nay Lan đang đi chợ cùng bố. Em trai Minh đang giặt đồ, dù bình thường cậu ngủ đến chín giờ. Mẹ, trụ cột kiếm tiền chính, đang đọc sách ngoài vườn."
+   ],
+   [
+    "Lan says the chores are not always fun, but they give the family time to talk. She also thinks that Minh is learning to appreciate how much work a home needs.",
+    "Lan nói việc nhà không phải lúc nào cũng vui, nhưng giúp cả nhà có thời gian trò chuyện. Lan cũng nghĩ Minh đang học cách trân trọng công sức mà một mái nhà cần."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Who does most of the cooking on weekdays?",
+    "o": [
+     "Lan's mum",
+     "Lan's dad",
+     "Lan",
+     "Minh"
+    ],
+    "why": "Câu đầu đoạn 1: {her mum does most of the cooking}."
+   },
+   {
+    "q": "What is Minh doing this morning?",
+    "o": [
+     "Doing the laundry",
+     "Sleeping",
+     "Shopping for groceries",
+     "Reading in the garden"
+    ],
+    "why": "{Her brother Minh is doing the laundry}. Ngủ đến chín giờ là thói quen thường ngày, không phải sáng nay."
+   },
+   {
+    "q": "Why does Lan think chores are good?",
+    "o": [
+     "They give the family time to talk.",
+     "They are always fun.",
+     "Her mum pays her for them.",
+     "They help her get up early."
+    ],
+    "why": "Đoạn cuối: {they give the family time to talk}. Bài nói rõ việc nhà {not always fun}."
+   },
+   {
+    "q": "The word \"breadwinner\" means a person who ___.",
+    "o": [
+     "earns most of the family's money",
+     "bakes bread for the family",
+     "wins a cooking contest",
+     "stays at home to look after children"
+    ],
+    "why": "{breadwinner} là người kiếm tiền chính; người ở nhà lo nội trợ là {homemaker}."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Chia việc nhà",
+  "lines": [
+   [
+    "A",
+    "Who does the housework in your family?",
+    "Nhà cậu ai làm việc nhà?"
+   ],
+   [
+    "B",
+    "We all share it. My dad usually cooks and I do the washing-up.",
+    "Cả nhà cùng làm. Bố tớ thường nấu, còn tớ rửa bát."
+   ],
+   [
+    "A",
+    "Do you like doing it?",
+    "Cậu có thích làm không?"
+   ],
+   [
+    "B",
+    "Not really, but I think it teaches me to be responsible.",
+    "Không hẳn, nhưng tớ nghĩ nó dạy tớ sống có trách nhiệm."
+   ],
+   [
+    "A",
+    "I agree. It also brings the family closer.",
+    "Đồng ý. Nó còn giúp gia đình gần nhau hơn."
+   ]
+  ],
+  "phrases": [
+   [
+    "Who does … in your family?",
+    "Nhà cậu ai làm …?"
+   ],
+   [
+    "I'm responsible for …",
+    "Tớ phụ trách …"
+   ],
+   [
+    "I think it helps me …",
+    "Tớ nghĩ nó giúp tớ …"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ: Why should children do housework? (Vì sao trẻ em nên làm việc nhà?)",
+  "outline": [
+   [
+    "Câu mở đoạn",
+    "Nêu ý kiến chung.",
+    "In my opinion, children should do housework for several reasons."
+   ],
+   [
+    "Lý do 1",
+    "Học kỹ năng sống.",
+    "Firstly, they can learn important life skills such as cooking and cleaning."
+   ],
+   [
+    "Lý do 2",
+    "Rèn tính trách nhiệm.",
+    "Secondly, doing chores teaches them to be responsible."
+   ],
+   [
+    "Lý do 3",
+    "Gắn kết gia đình.",
+    "Finally, it helps to strengthen family bonds."
+   ],
+   [
+    "Câu kết",
+    "Nhắc lại ý kiến.",
+    "For these reasons, I believe every child should help at home."
+   ]
+  ],
+  "model": "In my opinion, children should do housework for several reasons. Firstly, they can learn important life skills such as cooking and cleaning. These skills are very useful when they live away from home. Secondly, doing chores teaches them to be responsible. A child who takes out the rubbish every day learns that other people depend on him or her. Finally, housework helps to strengthen family bonds because parents and children have more time to talk while they work together. It also makes children appreciate their parents' efforts. For these reasons, I believe every child should help at home."
+ }
+}

@@ -12,6 +12,10 @@ const plain = (s) => s.replace(/\*\*/g, "");
 const shuffle = (a) => { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 const say = (text) => `<button class="say" data-say="${esc(text)}" data-lang="en-US" aria-label="Nghe: ${esc(text)}">🔊</button>`;
 
+// Lớp 11 dùng n = 101..110 để không đụng tiến độ lớp 10 đã lưu.
+export const gradeOf = (u) => u.grade || 10;
+export const unitName = (u) => `Unit ${u.n % 100}`;
+
 let units;
 const getUnits = async () => (units ||= (await (await fetch("data/units.json")).json()).units);
 const cardsOf = (list) => list.flatMap((u) => u.words.map(([en, vi, ipa, ex, exVi]) => ({ id: `${u.n}|${en}`, n: u.n, en, vi, ipa, ex, exVi })));
@@ -39,13 +43,13 @@ const tile = (href, ico, title, sub, color, end = "") =>
 // ---------- trang Unit ----------
 export function unitPage(u, idx) {
   const lessonOf = (id) => idx.lessons.find((l) => l.id === id);
-  return `<h1>${u.emoji} Unit ${u.n}: ${esc(u.title)}</h1><p class="sub">${esc(u.vi)}</p>` +
+  return `<h1>${u.emoji} ${unitName(u)}: ${esc(u.title)}</h1><p class="sub">Lớp ${gradeOf(u)} · ${esc(u.vi)}</p>` +
     `<a class="btn" href="#/cards/${u.n}">🃏 Lật thẻ ${u.words.length} từ</a>` +
     `<a class="btn alt" href="#/cards/game-${u.n}">🎮 Trò chọn nghĩa</a>` +
-    `<div class="card vocab"><h2>Từ vựng chủ đề</h2>` + u.words.map(([en, vi, ipa, ex, exVi]) =>
+    `<div class="card vocab" id="s-vocab"><h2>Từ vựng chủ đề (${u.words.length} từ)</h2>` + u.words.map(([en, vi, ipa, ex, exVi]) =>
       `<div class="word"><div class="row">${say(en)}<div class="txt"><div class="en" lang="en">${esc(en)}</div><div class="ipa">${esc(ipa)}</div><div class="vi">${esc(vi)}</div></div></div>` +
       `<div class="sample">${say(plain(ex))}<div class="txt"><div lang="en">${bold(ex)}</div><div class="vi">${esc(exVi)}</div></div></div></div>`).join("") + `</div>` +
-    `<div class="card"><h2>Ngữ pháp trọng tâm</h2>` + u.grammar.map((g) =>
+    `<div class="card" id="s-grammar"><h2>Ngữ pháp trọng tâm</h2>` + u.grammar.map((g) =>
       `<div class="row"><div class="txt"><div class="en">${esc(g.name)}</div><div>${rich(g.note)}</div><div class="vi">Ví dụ: ${esc(g.ex)}</div>` +
       (g.lessons || []).map(lessonOf).filter(Boolean).map((l) => `<a class="chiplink" href="#/lesson/${l.id}">📖 ${esc(l.title)} ➜</a>`).join("") +
       `</div></div>`).join("") + `</div>`;
@@ -57,13 +61,14 @@ export async function decorate(name, arg, app) {
     const mine = (await getUnits()).filter((u) => u.lessons.includes(arg));
     const h = app.querySelector("h1 + .sub");
     if (!h || !mine.length || location.hash !== `#/lesson/${arg}`) return;
-    h.insertAdjacentHTML("afterend", `<p class="backunits">` + mine.map((u) => `<a class="chiplink" href="#/unit/${u.n}">${u.emoji} Từ vựng Unit ${u.n} ➜</a>`).join("") + `</p>`);
+    h.insertAdjacentHTML("afterend", `<p class="backunits">` + mine.map((u) => `<a class="chiplink" href="#/unit/${u.n}">${u.emoji} Từ vựng ${unitName(u)} lớp ${gradeOf(u)} ➜</a>`).join("") + `</p>`);
   } else if (name === "") {
-    const all = cardsOf(await getUnits());
+    const list = await getUnits();
+    const all = cardsOf(list);
     const review = all.filter((c) => state(c) && isDue(c)).length;
     const hero = app.querySelector(".card.hero");
     if (!hero || location.hash.replace(/^#\/?/, "")) return;
-    hero.insertAdjacentHTML("afterend", tile("#/cards", "🃏", "Thẻ từ vựng", review ? `${review} thẻ đang chờ ôn` : `${all.length} từ của 10 Unit`, "var(--pink)", `${known(all)}/${all.length}`));
+    hero.insertAdjacentHTML("afterend", tile("#/cards", "🃏", "Thẻ từ vựng", review ? `${review} thẻ đang chờ ôn` : `${all.length} từ của ${list.length} Unit`, "var(--pink)", `${known(all)}/${all.length}`));
   }
 }
 
@@ -71,12 +76,18 @@ export async function decorate(name, arg, app) {
 async function menu(app) {
   const list = await getUnits();
   const all = cardsOf(list);
+  const grades = [...new Set(list.map(gradeOf))];
+  const section = (g) => {
+    const us = list.filter((u) => gradeOf(u) === g), cs = cardsOf(us), key = g === 10 ? "all" : `all${g}`;
+    return `<h2 class="group">Lớp ${g}</h2>` +
+      tile(`#/cards/${key}`, "🌈", `Ôn tất cả lớp ${g}`, "Mỗi lượt 20 thẻ, ưu tiên thẻ tới hạn", "var(--purple)", `${known(cs)}/${cs.length}`) +
+      tile(`#/cards/game-${key}`, "🎮", `Trò chọn nghĩa lớp ${g}`, `10 câu trộn cả ${us.length} Unit`, "var(--green)") +
+      us.map((u) => { const one = cardsOf([u]); return tile(`#/cards/${u.n}`, u.emoji, `${unitName(u)}: ${u.title}`, u.vi, u.color, `${known(one)}/${one.length}`); }).join("");
+  };
   app.innerHTML = `<h1>🃏 Thẻ từ vựng</h1><p class="sub">Chạm để lật. Nhớ thì vuốt phải, chưa nhớ thì vuốt trái. Từ hay quên sẽ quay lại sớm hơn.</p>` +
     `<div class="card"><p>Đã thuộc <b>${known(all)}/${all.length}</b> từ</p>${bar(known(all), all.length)}<p class="sub">Một từ được tính là thuộc khi cậu nhớ nó ở hai ngày khác nhau.</p></div>` +
     `<div class="seg" role="group" aria-label="Chiều lật"><button data-dir="en">Anh → Việt</button><button data-dir="vi">Việt → Anh</button></div>` +
-    tile("#/cards/all", "🌈", "Ôn tất cả", `Mỗi lượt 20 thẻ, ưu tiên thẻ tới hạn`, "var(--purple)", `${known(all)}/${all.length}`) +
-    list.map((u) => { const cs = cardsOf([u]); return tile(`#/cards/${u.n}`, u.emoji, `Unit ${u.n}: ${u.title}`, u.vi, u.color, `${known(cs)}/${cs.length}`); }).join("") +
-    tile("#/cards/game-all", "🎮", "Trò chọn nghĩa", "10 câu trộn cả 10 Unit", "var(--green)") +
+    grades.map(section).join("") +
     `<button class="btn ghost" id="cards-reset">🗑️ Xoá tiến độ thẻ từ</button>`;
   const seg = [...app.querySelectorAll("[data-dir]")];
   const paint = () => seg.forEach((b) => { b.classList.toggle("on", b.dataset.dir === store.dir); b.setAttribute("aria-pressed", b.dataset.dir === store.dir); });
@@ -209,17 +220,18 @@ function game(app, list, pool, title, again) {
   show();
 }
 
-// #/cards, #/cards/all, #/cards/3, #/cards/game-all, #/cards/game-3
+// #/cards, #/cards/all, #/cards/all11, #/cards/3, #/cards/103, #/cards/game-all, #/cards/game-3
 export async function cards(app, arg) {
   unbind();
   const list = await getUnits();
   if (!arg) return menu(app);
   const isGame = arg.startsWith("game-");
   const key = isGame ? arg.slice(5) : arg;
-  const mine = key === "all" ? list : list.filter((u) => String(u.n) === key);
+  const whole = key.match(/^all(\d*)$/);
+  const mine = list.filter((u) => (whole ? gradeOf(u) === Number(whole[1] || 10) : String(u.n) === key));
   if (!mine.length) return menu(app);
   const set = cardsOf(mine);
-  const title = key === "all" ? "Cả 10 Unit" : `Unit ${key}`;
+  const title = whole ? `Cả ${mine.length} Unit lớp ${gradeOf(mine[0])}` : `${unitName(mine[0])} lớp ${gradeOf(mine[0])}`;
   const start = () => (isGame ? game(app, set, set, title, start) : session(app, set, title, start));
   start();
 }

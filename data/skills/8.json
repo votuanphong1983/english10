@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "A flipped classroom",
+  "paras": [
+   [
+    "Ms Ha, who teaches science at a high school, has changed the way her class works. Before each lesson, students watch a short video at home and write down two questions.",
+    "Cô Hà, người dạy khoa học ở một trường cấp ba, đã đổi cách tổ chức lớp. Trước mỗi tiết, học sinh xem một video ngắn ở nhà và ghi ra hai câu hỏi."
+   ],
+   [
+    "In class, they discuss those questions in groups and do experiments. Ms Ha moves around the room and helps the groups that need her.",
+    "Trên lớp, họ thảo luận các câu hỏi đó theo nhóm và làm thí nghiệm. Cô Hà đi quanh phòng và giúp nhóm nào cần."
+   ],
+   [
+    "Most students enjoy the new method because they can watch the videos as many times as they like. A few, however, say that they are easily distracted at home. For them, the school library, which has computers, is a good place to prepare.",
+    "Đa số thích cách mới vì được xem lại video bao nhiêu lần tuỳ ý. Một vài bạn thì nói ở nhà dễ bị phân tâm. Với các bạn ấy, thư viện trường, nơi có máy tính, là chỗ chuẩn bị bài tốt."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "What do students do before the lesson?",
+    "o": [
+     "Watch a video and write questions",
+     "Do experiments",
+     "Discuss in groups",
+     "Take a test"
+    ],
+    "why": "{watch a short video at home and write down two questions}."
+   },
+   {
+    "q": "What does Ms Ha do during group work?",
+    "o": [
+     "Helps the groups that need her",
+     "Gives a long lecture",
+     "Watches videos",
+     "Leaves the room"
+    ],
+    "why": "{helps the groups that need her}."
+   },
+   {
+    "q": "Why do most students like the method?",
+    "o": [
+     "They can watch the videos many times.",
+     "They have no homework.",
+     "They never work in groups.",
+     "They can use phones for games."
+    ],
+    "why": "{they can watch the videos as many times as they like}."
+   },
+   {
+    "q": "What is suggested for students who are distracted at home?",
+    "o": [
+     "Preparing in the school library",
+     "Skipping the video",
+     "Buying a new computer",
+     "Studying only in class"
+    ],
+    "why": "{the school library ... is a good place to prepare}."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Học trực tuyến hay trên lớp",
+  "lines": [
+   [
+    "A",
+    "Do you prefer online learning or face-to-face classes?",
+    "Cậu thích học trực tuyến hay trên lớp?"
+   ],
+   [
+    "B",
+    "I prefer face-to-face classes because I can ask questions easily.",
+    "Tớ thích trên lớp vì hỏi bài dễ hơn."
+   ],
+   [
+    "A",
+    "I like online courses that I can study at any time.",
+    "Tớ thích khoá trực tuyến học lúc nào cũng được."
+   ],
+   [
+    "B",
+    "Maybe blended learning is the best choice.",
+    "Có lẽ học kết hợp là hay nhất."
+   ],
+   [
+    "A",
+    "Yes, we can enjoy the advantages of both.",
+    "Ừ, được hưởng ưu điểm của cả hai."
+   ]
+  ],
+  "phrases": [
+   [
+    "Do you prefer … or …?",
+    "Cậu thích … hay … hơn?"
+   ],
+   [
+    "I prefer … because …",
+    "Tớ thích … hơn vì …"
+   ],
+   [
+    "The advantage is that …",
+    "Ưu điểm là …"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ về ưu điểm của học trực tuyến.",
+  "outline": [
+   [
+    "Câu mở đoạn",
+    "Nêu chủ đề.",
+    "Online learning has several advantages for students."
+   ],
+   [
+    "Ưu điểm 1",
+    "Linh hoạt thời gian.",
+    "First, students can study at any time that suits them."
+   ],
+   [
+    "Ưu điểm 2",
+    "Tiết kiệm đi lại.",
+    "Second, they do not have to spend time travelling."
+   ],
+   [
+    "Ưu điểm 3",
+    "Xem lại bài.",
+    "Third, they can watch recorded lessons again."
+   ],
+   [
+    "Câu kết",
+    "Lưu ý.",
+    "However, they need to be disciplined to avoid distractions."
+   ]
+  ],
+  "model": "Online learning has several advantages for students. First, they can study at any time that suits them, so it is easier to make their own schedule. Second, they do not have to spend time travelling to class, which saves both time and money. Third, they can watch recorded lessons again if there is something that they do not understand. They can also find a lot of useful materials on the Internet. In addition, students who are shy may feel more comfortable when they type their questions. However, they need to be disciplined to avoid distractions such as games and social media, and they should take breaks to protect their eyes."
+ }
+}

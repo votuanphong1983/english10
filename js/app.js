@@ -34,7 +34,8 @@ const getQuiz = async (id) => {
   const data = await load(`data/quiz/${id}.json`);
   return data.questions.map((q, i) => ({ ...q, id: `${id}:${i}:${q.q}`, topic: id, topicTitle: data.title }));
 };
-const allQuestions = async () => (await Promise.all((await getIndex()).quizzes.map((t) => getQuiz(t.id)))).flat();
+// grade: 10 hoặc 11 để trộn đề không lẫn lớp; bỏ trống = tất cả
+const allQuestions = async (grade) => (await Promise.all((await getIndex()).quizzes.filter((t) => !grade || (t.grade || 10) === grade).map((t) => getQuiz(t.id)))).flat();
 
 // ---------- âm thanh: ưu tiên file mp3 đã đọc sẵn, không có thì dùng giọng của trình duyệt ----------
 let voices = {};
@@ -101,17 +102,18 @@ const lessonTile = (l) => tile(`#/lesson/${l.id}`, l.emoji, l.title, l.sub, l.co
 
 async function home() {
   const idx = await getIndex();
-  const qs = await allQuestions();
+  const qs = await allQuestions(10);
   const done = qs.filter((q) => store.q[q.id]?.ok).length;
-  const wrong = qs.filter((q) => store.q[q.id] && !store.q[q.id].ok).length;
-  const next = idx.lessons.find((l) => !store.lessons[l.id]) || idx.lessons[0];
+  const wrong = (await allQuestions()).filter((q) => store.q[q.id] && !store.q[q.id].ok).length;
+  const next = idx.lessons.find((l) => !l.grade && !store.lessons[l.id]) || idx.lessons[0];
   app.innerHTML =
     `<div class="card hero"><img src="img/hero.jpg" alt="Mèo Bơ và cỗ máy thời gian" width="800" height="600">` +
     `<h1>${rich(idx.home.title)}</h1><p>${rich(idx.home.intro)}</p>` +
     `<a class="btn exam-cta" href="#/exam">🏁 Ôn thi Học kỳ 1 · Học kỳ 2</a>` +
+    `<a class="btn green" href="#/units/11">🎓 Lớp 11: học trước 10 Unit</a>` +
     `<a class="btn" href="#/lesson/${next.id}">🚀 Học bài: ${esc(next.title)}</a>` +
     `<a class="btn alt" href="#/quiz/mix">🎲 Làm thử 10 câu trộn</a></div>` +
-    `<div class="card"><h2>Sổ chiến tích 🏆</h2><p>Trả lời đúng <b>${done}/${qs.length}</b> câu</p><div class="bar"><i style="width:${(100 * done) / qs.length}%"></i></div>` +
+    `<div class="card"><h2>Sổ chiến tích 🏆</h2><p>Lớp 10: trả lời đúng <b>${done}/${qs.length}</b> câu</p><div class="bar"><i style="width:${(100 * done) / qs.length}%"></i></div>` +
     (wrong ? `<a class="btn green" href="#/quiz/wrong">🔁 Phục thù ${wrong} câu sai</a>` : `<p class="sub">Chưa có câu sai nào đang chờ phục thù.</p>`) + `</div>`;
 }
 
@@ -162,7 +164,7 @@ async function lesson(id) {
     cards[n] = card;
   }
   const i = idx.lessons.indexOf(meta);
-  const next = idx.lessons[i + 1];
+  const next = idx.lessons[i + 1]?.grade === meta.grade ? idx.lessons[i + 1] : undefined; // không nhảy lẫn giữa hai lớp
   const end = document.createElement("div");
   end.innerHTML =
     (meta.quiz ? `<a class="btn" data-done href="#/quiz/${meta.quiz}">🎯 Hiểu rồi, chiến trắc nghiệm!</a>` : "") +
@@ -185,12 +187,16 @@ async function quizMenu() {
   const all = await allQuestions();
   const wrong = all.filter((q) => store.q[q.id] && !store.q[q.id].ok).length;
   app.innerHTML = `<h1>🎯 Trắc nghiệm</h1><p class="sub">Mỗi lượt 10 câu. Sai thì Bơ giải thích liền.</p>` +
-    tile("#/quiz/mix", "🎲", "Trộn tất cả", "Đố em phân biệt được thì nào!", "var(--purple)") +
+    tile("#/quiz/mix", "🎲", "Trộn lớp 10", "Đố em phân biệt được thì nào!", "var(--purple)") +
+    (idx.quizzes.some((t) => t.grade === 11) ? tile("#/quiz/mix11", "🎓", "Trộn lớp 11", "Ngữ pháp các Unit lớp 11", "var(--green)") : "") +
     (wrong ? tile("#/quiz/wrong", "🔁", "Làm lại câu sai", `Còn ${wrong} câu đang chờ`, "var(--red)") : "") +
-    idx.quizzes.map((t) => {
-      const qs = all.filter((q) => q.topic === t.id);
-      const ok = qs.filter((q) => store.q[q.id]?.ok).length;
-      return tile(`#/quiz/${t.id}`, t.emoji, t.title, t.sub, t.color, `${ok}/${qs.length}`);
+    [10, 11].map((g) => {
+      const list = idx.quizzes.filter((t) => (t.grade || 10) === g);
+      return (list.length ? `<h2 class="group">Lớp ${g}</h2>` : "") + list.map((t) => {
+        const qs = all.filter((q) => q.topic === t.id);
+        const ok = qs.filter((q) => store.q[q.id]?.ok).length;
+        return tile(`#/quiz/${t.id}`, t.emoji, t.title, t.sub, t.color, `${ok}/${qs.length}`);
+      }).join("");
     }).join("") +
     `<button class="btn ghost" id="reset">🗑️ Xoá tiến độ trên máy này</button>`;
   app.querySelector("#reset").addEventListener("click", () => {
@@ -206,7 +212,9 @@ const pick = (qs, n) => shuffle(qs).sort((a, b) => rank(a) - rank(b)).slice(0, n
 async function quiz(id) {
   const idx = await getIndex();
   let pool, title;
-  if (id === "mix") { pool = await allQuestions(); title = "Trộn tất cả"; }
+  const mixed = id === "mix" || id === "mix11" || id === "wrong";
+  if (id === "mix") { pool = await allQuestions(10); title = "Trộn lớp 10"; }
+  else if (id === "mix11") { pool = await allQuestions(11); title = "Trộn lớp 11"; }
   else if (id === "wrong") { pool = (await allQuestions()).filter((q) => store.q[q.id] && !store.q[q.id].ok); title = "Phục thù câu sai"; }
   else {
     const t = idx.quizzes.find((x) => x.id === id);
@@ -217,23 +225,23 @@ async function quiz(id) {
     app.innerHTML = `<div class="card center"><h1>Sạch bóng câu sai! 🧼</h1><p>Bơ hết việc, đi ngủ đây 😽</p><a class="btn" href="#/quiz">Chọn bộ khác</a></div>`;
     return;
   }
-  run(id, title, id === "mix" ? shuffle(pick(pool, 10)) : shuffle(pick(pool, 10)));
+  run(id, title, shuffle(pick(pool, 10)), mixed);
 }
 
-function run(id, title, questions) {
+function run(id, title, questions, mixed) {
   let i = 0, score = 0;
   const missed = [];
   const show = () => {
     stopSound();
     const q = questions[i];
     app.innerHTML = `<p class="sub">${esc(title)} · Câu ${i + 1}/${questions.length} · ⭐ ${score}</p><div class="bar"><i style="width:${(100 * i) / questions.length}%"></i></div>` +
-      (id === "mix" || id === "wrong" ? `<p class="sub">Chủ đề sẽ hiện sau khi trả lời 🤫</p>` : "");
+      (mixed ? `<p class="sub">Chủ đề sẽ hiện sau khi trả lời 🤫</p>` : "");
     const card = document.createElement("div");
     card.className = "card";
     card.appendChild(questionView(q, (ok) => {
       record(q, ok);
       if (ok) score++; else missed.push(q);
-      if (id === "mix" || id === "wrong") card.querySelector(".why").insertAdjacentHTML("beforeend", `<div class="sub">Chủ đề: ${esc(q.topicTitle)}</div>`);
+      if (mixed) card.querySelector(".why").insertAdjacentHTML("beforeend", `<div class="sub">Chủ đề: ${esc(q.topicTitle)}</div>`);
       const next = document.createElement("button");
       next.className = "btn";
       next.textContent = i + 1 < questions.length ? "Câu tiếp ➡️" : "Xem điểm 🏁";
@@ -251,24 +259,61 @@ function run(id, title, questions) {
       (missed.length ? `<button class="btn green" id="again">🔁 Làm lại ${missed.length} câu vừa sai</button>` : "") +
       (id === "wrong" ? "" : `<button class="btn" id="more">🎲 Thêm 10 câu nữa</button>`) +
       `<a class="btn ghost" href="#/quiz">Về danh sách</a></div>`;
-    app.querySelector("#again")?.addEventListener("click", () => run(id, "Làm lại câu sai", shuffle(missed)));
+    app.querySelector("#again")?.addEventListener("click", () => run(id, "Làm lại câu sai", shuffle(missed), mixed));
     app.querySelector("#more")?.addEventListener("click", () => quiz(id));
     scrollTo(0, 0);
   };
   show();
 }
 
-async function units() {
+async function units(arg) {
   const data = await load("data/units.json");
-  app.innerHTML = `<h1>📚 10 Unit lớp 10</h1><p class="sub">Theo sách Tiếng Anh 10 Global Success.</p>` +
-    data.units.map((u) => tile(`#/unit/${u.n}`, u.emoji, `Unit ${u.n}: ${u.title}`, u.grammarShort, u.color)).join("");
+  const grades = [...new Set(data.units.map(vocab.gradeOf))];
+  const g = grades.includes(Number(arg)) ? Number(arg) : 10;
+  app.innerHTML = `<h1>📚 Unit lớp ${g}</h1><p class="sub">Theo chương trình Tiếng Anh ${g} Global Success.${g === 11 ? " Dành cho học trước, nâng cao." : ""}</p>` +
+    `<div class="seg">` + grades.map((x) => `<a href="#/units/${x}" class="${x === g ? "on" : ""}">Lớp ${x}</a>`).join("") + `</div>` +
+    data.units.filter((u) => vocab.gradeOf(u) === g).map((u) => tile(`#/unit/${u.n}`, u.emoji, `${vocab.unitName(u)}: ${u.title}`, u.grammarShort, u.color)).join("");
 }
 
 async function unit(n) {
   const [data, idx] = [await load("data/units.json"), await getIndex()];
   const u = data.units.find((x) => String(x.n) === n);
   if (!u) return units();
+  const extra = u.skills ? await load(`data/skills/${u.n}.json`) : null;
+  if (location.hash !== `#/unit/${n}`) return;
   app.innerHTML = vocab.unitPage(u, idx);
+  if (extra) skills(extra);
+}
+
+// Đọc hiểu, Speaking, Writing của một Unit (data/skills/<n>.json)
+function skills({ reading: r, speaking: s, writing: w }) {
+  const card = (id, html) => {
+    const el = document.createElement("section");
+    el.className = "card";
+    el.id = id;
+    el.innerHTML = html;
+    app.appendChild(el);
+    return el;
+  };
+  const line = (en, vi, who = "") => `<div class="row">${sayBtn(en)}<div class="txt"><div lang="en">${who ? `<b>${esc(who)}:</b> ` : ""}${esc(en)}</div><div class="vi">${esc(vi)}</div></div></div>`;
+  const read = card("s-read", `<h2>📖 Bài đọc: ${esc(r.title)}</h2>` + r.paras.map(([en]) => `<div class="para">${sayBtn(en)}<p lang="en">${esc(en)}</p></div>`).join("") +
+    `<details><summary>Xem bản dịch</summary>` + r.paras.map(([, vi]) => `<p class="vi">${esc(vi)}</p>`).join("") + `</details><h3>Câu hỏi đọc hiểu</h3>`);
+  r.qs.forEach((q) => {
+    const box = document.createElement("div");
+    box.className = "readq";
+    box.appendChild(questionView(q));
+    read.appendChild(box);
+  });
+  card("s-speak", `<h2>💬 Speaking: ${esc(s.title)}</h2>` + s.lines.map(([who, en, vi]) => line(en, vi, who)).join("") +
+    `<h3>Mẫu câu dùng lại</h3><ul>` + s.phrases.map(([en, vi]) => `<li><b lang="en">${esc(en)}</b> ${esc(vi)}</li>`).join("") + `</ul>`);
+  card("s-write", `<h2>✍️ Writing</h2><p><b>${esc(w.task)}</b></p>` + w.outline.map(([part, hint, en]) =>
+    `<div class="row"><div class="txt"><div class="en">${esc(part)}</div><div class="vi">${esc(hint)}</div><div lang="en">${esc(en)}</div></div></div>`).join("") +
+    `<details><summary>Tự viết xong rồi hãy xem bài mẫu</summary><p lang="en" class="model">${esc(w.model)}</p></details>`);
+  const jump = document.createElement("p");
+  jump.className = "jump";
+  jump.innerHTML = [["s-vocab", "Từ vựng"], ["s-grammar", "Ngữ pháp"], ["s-read", "Đọc"], ["s-speak", "Nói"], ["s-write", "Viết"]].map(([id, t]) => `<button class="chiplink" data-jump="${id}">${t}</button>`).join("");
+  jump.addEventListener("click", (e) => e.target.dataset.jump && document.getElementById(e.target.dataset.jump).scrollIntoView({ behavior: "smooth" }));
+  app.querySelector("h1 + .sub").after(jump);
 }
 
 // ---------- điều hướng ----------

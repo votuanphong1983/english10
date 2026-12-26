@@ -1,0 +1,136 @@
+{
+ "reading": {
+  "title": "From a small room to a big stage",
+  "paras": [
+   [
+    "Hai learned to play the guitar from videos in his bedroom. At first, he was too shy to sing in front of anyone, but his sister advised him to upload a song online.",
+    "Hải học chơi ghi-ta qua video ngay trong phòng ngủ. Lúc đầu cậu ngại đến mức không dám hát trước ai, nhưng chị gái khuyên cậu đăng một bài lên mạng."
+   ],
+   [
+    "Thousands of people watched it, and a few months later he joined a television music competition. He was very nervous on the first night. However, the judges liked his simple style and the audience voted for him.",
+    "Hàng nghìn người đã xem, và vài tháng sau cậu tham gia một cuộc thi âm nhạc trên truyền hình. Đêm đầu cậu rất hồi hộp. Nhưng giám khảo thích lối hát mộc mạc của cậu và khán giả bình chọn cho cậu."
+   ],
+   [
+    "Hai did not win the top prize, yet he was not disappointed. He is writing new songs now, and he hopes to release his first single next year.",
+    "Hải không giành giải nhất, nhưng cũng không buồn. Giờ cậu đang viết bài mới và hy vọng năm sau phát hành đĩa đơn đầu tiên."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "How did Hai learn to play the guitar?",
+    "o": [
+     "By watching videos",
+     "From his sister",
+     "At a music school",
+     "From the judges"
+    ],
+    "why": "{learned to play the guitar from videos}."
+   },
+   {
+    "q": "Who encouraged him to put a song online?",
+    "o": [
+     "His sister",
+     "A judge",
+     "His teacher",
+     "The audience"
+    ],
+    "why": "{his sister advised him to upload a song online}."
+   },
+   {
+    "q": "How did Hai feel on the first night?",
+    "o": [
+     "Nervous",
+     "Bored",
+     "Angry",
+     "Very confident"
+    ],
+    "why": "{He was very nervous on the first night.}"
+   },
+   {
+    "q": "Which statement is TRUE?",
+    "o": [
+     "Hai did not win the competition.",
+     "Hai has already released a single.",
+     "The judges did not like his style.",
+     "Hai has stopped writing songs."
+    ],
+    "why": "{did not win the top prize}. Đĩa đơn mới là dự định {next year}."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Gu âm nhạc",
+  "lines": [
+   [
+    "A",
+    "What kind of music do you like?",
+    "Cậu thích thể loại nhạc nào?"
+   ],
+   [
+    "B",
+    "I'm a big fan of pop music. How about you?",
+    "Tớ mê nhạc pop. Còn cậu?"
+   ],
+   [
+    "A",
+    "I prefer folk songs, and I enjoy listening to them at night.",
+    "Tớ thích dân ca hơn, và thích nghe vào buổi tối."
+   ],
+   [
+    "B",
+    "There's a concert on Saturday. Would you like to go?",
+    "Thứ Bảy có buổi hoà nhạc. Cậu muốn đi không?"
+   ],
+   [
+    "A",
+    "I'd love to. Let's meet at seven.",
+    "Thích chứ. Bảy giờ gặp nhé."
+   ]
+  ],
+  "phrases": [
+   [
+    "What kind of … do you like?",
+    "Cậu thích loại … nào?"
+   ],
+   [
+    "I'm a big fan of …",
+    "Tớ mê …"
+   ],
+   [
+    "Would you like to …?",
+    "Cậu muốn … không?"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết đoạn 90-120 từ giới thiệu một nghệ sĩ cậu thích (tên có thể tự đặt).",
+  "outline": [
+   [
+    "Giới thiệu",
+    "Người đó là ai.",
+    "My favourite singer is Mai, a young artist from Da Nang."
+   ],
+   [
+    "Khởi đầu",
+    "Bắt đầu thế nào (quá khứ đơn).",
+    "She started singing when she was a child."
+   ],
+   [
+    "Thành tích",
+    "Cuộc thi, giải thưởng.",
+    "In 2022, she won a prize in a national singing competition."
+   ],
+   [
+    "Vì sao thích",
+    "Giọng hát, lời bài hát.",
+    "I like her because her voice is soft and her lyrics are meaningful."
+   ],
+   [
+    "Câu kết",
+    "Mong ước.",
+    "I hope to see her perform live one day."
+   ]
+  ],
+  "model": "My favourite singer is Mai, a young artist from Da Nang. She started singing when she was a child, and her parents encouraged her to learn the piano. At the age of eighteen, she uploaded some of her own songs, and many people enjoyed listening to them. In 2022, she won a prize in a national singing competition. Since then, she has released two albums. I like her because her voice is soft and her lyrics are meaningful. Her songs often talk about family and friendship, so they make me feel relaxed after a long day. I hope to see her perform live one day."
+ }
+}

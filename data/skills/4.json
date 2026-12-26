@@ -1,0 +1,141 @@
+{
+ "reading": {
+  "title": "A summer that changed Nam",
+  "paras": [
+   [
+    "Last July, Nam saw an announcement about a volunteer programme in a remote village. He applied the same day, although he had never been away from home before.",
+    "Tháng Bảy năm ngoái, Nam thấy thông báo về một chương trình tình nguyện ở một bản xa. Cậu nộp đơn ngay hôm đó, dù chưa từng xa nhà."
+   ],
+   [
+    "While the team was painting the village school, a heavy rain started. The children ran out to help them carry the paint inside. Nam says it was the moment he felt part of the community.",
+    "Khi cả đội đang sơn trường của bản thì trời đổ mưa to. Lũ trẻ chạy ra giúp mang sơn vào. Nam nói đó là lúc cậu thấy mình thuộc về cộng đồng."
+   ],
+   [
+    "In the evenings, he taught the children simple English. After two weeks, he came home with a few mosquito bites, many new friends and much more confidence. He is going to join the programme again.",
+    "Buổi tối cậu dạy bọn trẻ tiếng Anh đơn giản. Sau hai tuần, cậu về nhà với vài vết muỗi đốt, nhiều bạn mới và tự tin hơn hẳn. Cậu sẽ tham gia lại."
+   ]
+  ],
+  "qs": [
+   {
+    "q": "Where was the volunteer programme?",
+    "o": [
+     "In a remote village",
+     "In Nam's city",
+     "At Nam's school",
+     "In a hospital"
+    ],
+    "why": "{a volunteer programme in a remote village}."
+   },
+   {
+    "q": "What happened while the team was painting?",
+    "o": [
+     "It started to rain heavily.",
+     "The paint ran out.",
+     "Nam went home.",
+     "The children were having an English lesson."
+    ],
+    "why": "{While the team was painting the village school, a heavy rain started.}"
+   },
+   {
+    "q": "What did Nam do in the evenings?",
+    "o": [
+     "He taught English.",
+     "He painted classrooms.",
+     "He cooked for the team.",
+     "He collected donations."
+    ],
+    "why": "{In the evenings, he taught the children simple English.}"
+   },
+   {
+    "q": "After the trip, Nam became more ___.",
+    "o": [
+     "confident",
+     "shy",
+     "tired of volunteering",
+     "worried"
+    ],
+    "why": "{much more confidence} → {confident}."
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Đi tình nguyện",
+  "lines": [
+   [
+    "A",
+    "Have you ever done any volunteer work?",
+    "Cậu đi tình nguyện bao giờ chưa?"
+   ],
+   [
+    "B",
+    "Yes. I helped at a charity last summer.",
+    "Rồi. Hè rồi tớ phụ ở một tổ chức từ thiện."
+   ],
+   [
+    "A",
+    "What did you do there?",
+    "Cậu làm gì ở đó?"
+   ],
+   [
+    "B",
+    "I sorted old clothes and books for children in mountain areas.",
+    "Tớ phân loại quần áo và sách cũ cho trẻ vùng cao."
+   ],
+   [
+    "A",
+    "That sounds meaningful. Can I join you next time?",
+    "Nghe ý nghĩa đấy. Lần sau cho tớ đi cùng được không?"
+   ],
+   [
+    "B",
+    "Of course. We always need more volunteers.",
+    "Được chứ. Bọn tớ lúc nào cũng cần thêm người."
+   ]
+  ],
+  "phrases": [
+   [
+    "Have you ever …?",
+    "Cậu đã từng … chưa?"
+   ],
+   [
+    "That sounds …",
+    "Nghe … đấy"
+   ],
+   [
+    "Can I join you?",
+    "Cho tớ tham gia cùng nhé?"
+   ]
+  ]
+ },
+ "writing": {
+  "task": "Viết thư xin làm tình nguyện viên (90-120 từ).",
+  "outline": [
+   [
+    "Lời chào",
+    "Trang trọng.",
+    "Dear Sir or Madam,"
+   ],
+   [
+    "Lý do viết",
+    "Thấy thông báo ở đâu.",
+    "I am writing to apply for the volunteer position advertised on your website."
+   ],
+   [
+    "Giới thiệu, kỹ năng",
+    "Tuổi, điểm mạnh.",
+    "I am a grade 10 student and I can speak English fairly well."
+   ],
+   [
+    "Kinh nghiệm",
+    "Đã làm gì.",
+    "Last year, I helped to organise a book donation at my school."
+   ],
+   [
+    "Kết thư",
+    "Mong phản hồi.",
+    "I look forward to hearing from you."
+   ]
+  ],
+  "model": "Dear Sir or Madam,\nI am writing to apply for the volunteer position advertised on your website. I am a grade 10 student and I would love to help disadvantaged children in my area. I can speak English fairly well and I enjoy working with young people. I am also patient and hard-working. Last year, I helped to organise a book donation at my school, so I have some experience of teamwork. I am free at weekends and during the summer holiday. I look forward to hearing from you.\nYours faithfully,\nAn Nguyen"
+ }
+}
