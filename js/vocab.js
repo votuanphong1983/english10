@@ -12,10 +12,13 @@ const plain = (s) => s.replace(/\*\*/g, "");
 const shuffle = (a) => { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 const say = (text) => `<button class="say" data-say="${esc(text)}" data-lang="en-US" aria-label="Nghe: ${esc(text)}">🔊</button>`;
 
-export const unitName = (u) => `Unit ${u.n}`;
+export const unitName = (u) => (u.deck ? u.title : `Unit ${u.n}`);
 
 let units;
 const getUnits = async () => (units ||= (await (await fetch("data/units.json")).json()).units);
+// Bộ thẻ ngoài 10 Unit (từ khó của đề Nâng cao).
+let decks;
+const getDecks = async () => (decks ||= (await (await fetch("data/decks.json")).json()).decks.map((d) => ({ ...d, deck: true })));
 const cardsOf = (list) => list.flatMap((u) => u.words.map(([en, vi, ipa, ex, exVi]) => ({ id: `${u.n}|${en}`, n: u.n, en, vi, ipa, ex, exVi })));
 
 // ---------- tiến độ ----------
@@ -74,12 +77,14 @@ export async function decorate(name, arg, app) {
 async function menu(app) {
   const list = await getUnits();
   const all = cardsOf(list);
+  const extra = await getDecks();
   app.innerHTML = `<h1>🃏 Thẻ từ vựng</h1><p class="sub">Chạm để lật. Nhớ thì vuốt phải, chưa nhớ thì vuốt trái. Từ hay quên sẽ quay lại sớm hơn.</p>` +
     `<div class="card"><p>Đã thuộc <b>${known(all)}/${all.length}</b> từ</p>${bar(known(all), all.length)}<p class="sub">Một từ được tính là thuộc khi cậu nhớ nó ở hai ngày khác nhau.</p></div>` +
     `<div class="seg" role="group" aria-label="Chiều lật"><button data-dir="en">Anh → Việt</button><button data-dir="vi">Việt → Anh</button></div>` +
     tile("#/cards/all", "🌈", "Ôn tất cả", "Mỗi lượt 20 thẻ, ưu tiên thẻ tới hạn", "var(--purple)", `${known(all)}/${all.length}`) +
     tile("#/cards/game-all", "🎮", "Trò chọn nghĩa", `10 câu trộn cả ${list.length} Unit`, "var(--green)") +
     list.map((u) => { const one = cardsOf([u]); return tile(`#/cards/${u.n}`, u.emoji, `${unitName(u)}: ${u.title}`, u.vi, u.color, `${known(one)}/${one.length}`); }).join("") +
+    extra.map((d) => { const one = cardsOf([d]); return tile(`#/cards/${d.n}`, d.emoji, d.title, d.vi, d.color, `${known(one)}/${one.length}`); }).join("") +
     `<button class="btn ghost" id="cards-reset">🗑️ Xoá tiến độ thẻ từ</button>`;
   const seg = [...app.querySelectorAll("[data-dir]")];
   const paint = () => seg.forEach((b) => { b.classList.toggle("on", b.dataset.dir === store.dir); b.setAttribute("aria-pressed", b.dataset.dir === store.dir); });
@@ -220,7 +225,7 @@ export async function cards(app, arg) {
   const isGame = arg.startsWith("game-");
   const key = isGame ? arg.slice(5) : arg;
   const whole = key === "all";
-  const mine = list.filter((u) => whole || String(u.n) === key);
+  const mine = whole ? list : [...list, ...(await getDecks())].filter((u) => String(u.n) === key);
   if (!mine.length) return menu(app);
   const set = cardsOf(mine);
   const title = whole ? `Cả ${mine.length} Unit` : unitName(mine[0]);

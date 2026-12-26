@@ -13,6 +13,8 @@ export const TERMS = {
   hk1: { name: "Học kỳ 1", short: "HK1", units: "Unit 1 đến 5" },
   hk2: { name: "Học kỳ 2", short: "HK2", units: "Unit 6 đến 10, có ôn lại vài điểm của học kỳ 1" },
 };
+// Bộ đề Nâng cao: cùng cấu trúc đề thường, dữ liệu riêng, chỉ có đề cố định; hiện thành mục riêng trong trang của học kỳ gốc.
+export const ADV = { hk1nc: { base: "hk1", name: "Học kỳ 1 Nâng cao", short: "HK1 Nâng cao", count: 3 } };
 // Bài giảng gợi ý khi yếu một dạng: học kỳ 2 có trọng tâm ngữ pháp riêng.
 const HK2_LESSONS = {
   grammar: ["passive-modals", "relative-clauses", "reported-speech", "conditionals", "comparison"],

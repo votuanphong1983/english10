@@ -1,0 +1,359 @@
+{
+ "forms": [
+  {
+   "q": "Without a lift or a ramp, the upper floors remain completely ___ to wheelchair users.",
+   "root": "ACCESS",
+   "a": [
+    "inaccessible"
+   ],
+   "k": "f-prefix",
+   "why": "ACCESS → accessible → **inaccessible** (không tới được): hai bước, đọc kỹ {Without a lift}.",
+   "h": "Không có thang máy thì lên được hay không? Sau {remain completely} cần tính từ."
+  },
+  {
+   "q": "Several of the young ___ at the science fair were still at secondary school.",
+   "root": "INVENT",
+   "a": [
+    "inventors"
+   ],
+   "k": "f-people",
+   "why": "Người phát minh, sau {Several of the} → số nhiều **inventors**.",
+   "h": "Họ là người (còn đi học). Nhìn {Several of the} để chọn số."
+  },
+  {
+   "q": "The old couple were famous for ___ sharing their harvest with poorer neighbours.",
+   "root": "GENEROSITY",
+   "a": [
+    "generously"
+   ],
+   "k": "f-adv",
+   "why": "Bổ nghĩa cho {sharing} → trạng từ **generously**.",
+   "h": "Từ đứng trước {sharing} để nói **cách** chia sẻ."
+  },
+  {
+   "q": "The nurses looked after the flood victims with ___ energy, hardly stopping to rest.",
+   "root": "TIRE",
+   "a": [
+    "tireless"
+   ],
+   "k": "f-adj",
+   "why": "Trước danh từ {energy} → tính từ **tireless** (không mệt mỏi). {tired} ngược nghĩa.",
+   "h": "Trước danh từ {energy}; {hardly stopping to rest} cho biết họ có mệt mỏi bỏ cuộc không."
+  },
+  {
+   "q": "The new law aims to protect people with ___ from unfair treatment at work.",
+   "root": "ABLE",
+   "a": [
+    "disabilities"
+   ],
+   "k": "f-prefix",
+   "why": "ABLE → disable → **disabilities** (khuyết tật, số nhiều).",
+   "h": "Nhóm người cần được luật bảo vệ. Sau {with} cần danh từ, chú ý số."
+  },
+  {
+   "q": "The judges were impressed by the ___ of her design; nobody had seen anything like it before.",
+   "root": "ORIGIN",
+   "a": [
+    "originality"
+   ],
+   "k": "f-noun",
+   "why": "ORIGIN → original → **originality** (tính độc đáo).",
+   "h": "Sau {the}, trước {of}. Vế sau giải thích: chưa ai thấy gì giống vậy."
+  },
+  {
+   "q": "Thanks to the ___ of the Internet, students in remote areas can now join online courses.",
+   "root": "AVAILABLE",
+   "a": [
+    "availability"
+   ],
+   "k": "f-noun",
+   "why": "**the availability of** = việc có sẵn.",
+   "h": "Sau {the}: đổi tính từ sang danh từ."
+  },
+  {
+   "q": "Many villagers earn their living by making ___ objects such as baskets and fans.",
+   "root": "DECORATE",
+   "a": [
+    "decorative",
+    "decorated"
+   ],
+   "k": "f-adj",
+   "why": "Trước {objects} → tính từ **decorative** (để trang trí).",
+   "h": "Loại đồ vật nào? Đứng trước danh từ."
+  },
+  {
+   "q": "It is ___ to leave a charger plugged in next to your pillow while you sleep.",
+   "root": "DANGER",
+   "a": [
+    "dangerous"
+   ],
+   "k": "f-adj",
+   "why": "{It is + tính từ + to V} → **dangerous**.",
+   "h": "Mẫu {It is ___ to V}."
+  },
+  {
+   "q": "The ___ of the old temple took nearly two years and cost a great deal of money.",
+   "root": "RESTORE",
+   "a": [
+    "restoration"
+   ],
+   "k": "f-noun",
+   "why": "Việc phục dựng → danh từ **restoration**.",
+   "h": "Chủ ngữ của {took nearly two years}: cần danh từ chỉ công việc."
+  },
+  {
+   "q": "The technology has developed so ___ that last year's phone already seems old.",
+   "root": "RAPID",
+   "a": [
+    "rapidly"
+   ],
+   "k": "f-adv",
+   "why": "Bổ nghĩa cho {developed} → **rapidly**.",
+   "h": "Từ này bổ nghĩa cho động từ {has developed}."
+  },
+  {
+   "q": "Using a phone while crossing the street is extremely ___; you may not notice the traffic.",
+   "root": "RESPONSIBLE",
+   "a": [
+    "irresponsible"
+   ],
+   "k": "f-prefix",
+   "why": "Hành động đáng chê → tiền tố **ir-**: {irresponsible}.",
+   "h": "Đang khen hay chê? {RESPONSIBLE} dùng tiền tố nào để đổi nghĩa?"
+  },
+  {
+   "q": "The club's main aim is to ___ young people's understanding of their cultural roots.",
+   "root": "DEEP",
+   "a": [
+    "deepen"
+   ],
+   "k": "f-adj",
+   "why": "Sau {to} cần động từ: DEEP → **deepen** (làm sâu sắc hơn).",
+   "h": "Sau {to} và trước tân ngữ: cần **động từ** tạo từ tính từ.",
+   "h2": "Một số tính từ thêm đuôi hoặc tiền tố để thành động từ mang nghĩa \"làm cho ... hơn\". Ví dụ tương tự: {wide → widen}."
+  },
+  {
+   "q": "She spoke so ___ about the craft that even the children stopped to listen.",
+   "root": "PASSION",
+   "a": [
+    "passionately"
+   ],
+   "k": "f-adv",
+   "why": "PASSION → passionate → **passionately**.",
+   "h": "Bổ nghĩa cho {spoke}; phải đi qua dạng tính từ trước."
+  },
+  {
+   "q": "Regular ___ in community activities helps shy students gain confidence.",
+   "root": "PARTICIPATE",
+   "a": [
+    "participation"
+   ],
+   "k": "f-noun",
+   "why": "Sau tính từ {Regular} → danh từ **participation**.",
+   "h": "Sau {Regular} và trước {in}: danh từ chỉ việc làm, không phải người."
+  }
+ ],
+ "rewrites": [
+  {
+   "src": "As soon as the singers appeared on stage, the audience began to cheer.",
+   "pre": "Barely",
+   "post": "on stage when the audience began to cheer.",
+   "a": [
+    "had the singers appeared"
+   ],
+   "l": "inversion",
+   "k": "inversion",
+   "why": "**Barely + had + S + V3 + when**.",
+   "h": "Đảo ngữ sau {Barely}: trợ động từ của quá khứ hoàn thành đứng trước chủ ngữ."
+  },
+  {
+   "src": "It was a mistake for you not to back up your files.",
+   "pre": "You should",
+   "post": ".",
+   "a": [
+    "have backed up your files",
+    "have backed your files up",
+    "have backed them up"
+   ],
+   "l": "should-have",
+   "k": "should",
+   "why": "**should have + V3**.",
+   "h": "Đáng lẽ nên làm mà không làm."
+  },
+  {
+   "src": "A mechanic repaired our generator yesterday.",
+   "pre": "We had",
+   "post": "yesterday.",
+   "a": [
+    "our generator repaired"
+   ],
+   "l": "causative",
+   "k": "causative",
+   "why": "**have + vật + V3**.",
+   "h": "Nhờ làm: sau {had} là vật, rồi tới dạng nào của động từ?"
+  },
+  {
+   "src": "I don't want you to share my photos online.",
+   "pre": "I would rather you",
+   "post": ".",
+   "a": [
+    "didn't share my photos online",
+    "did not share my photos",
+    "didn't share my photos",
+    "did not share them online"
+   ],
+   "l": "verb-patterns",
+   "k": "rather",
+   "why": "**would rather + S + V quá khứ** khi nói về người khác.",
+   "h": "Muốn người khác đừng làm: lùi thì. Chỉ cần viết phần sau {you}, tối đa 5 từ."
+  },
+  {
+   "src": "The boys were crossing the road when the police officer saw them.",
+   "pre": "The police officer saw",
+   "post": ".",
+   "a": [
+    "the boys crossing the road",
+    "them crossing the road"
+   ],
+   "l": "verb-patterns",
+   "k": "sense",
+   "why": "**see + O + V-ing**: bắt gặp đang diễn ra.",
+   "h": "Thấy việc đang diễn ra dở dang."
+  },
+  {
+   "src": "I regret not bringing my camera to the festival.",
+   "pre": "I wish I",
+   "post": "to the festival.",
+   "a": [
+    "had brought my camera",
+    "had taken my camera"
+   ],
+   "l": "should-have",
+   "k": "should",
+   "why": "**wish + S + had V3**: tiếc việc trong quá khứ.",
+   "h": "Tiếc chuyện **đã qua**: sau {wish} lùi về thì nào?",
+   "h2": "Tiếc việc quá khứ: {wish + S + had + V3}. Ví dụ tương tự: {I wish I had locked the door.}"
+  },
+  {
+   "src": "The singer wore sunglasses so that fans would not recognise her.",
+   "pre": "The singer wore sunglasses to avoid",
+   "post": ".",
+   "a": [
+    "being recognised",
+    "being recognized",
+    "being recognised by fans",
+    "being recognized by fans",
+    "being recognised by her fans",
+    "being recognized by her fans"
+   ],
+   "l": "verb-patterns",
+   "k": "ving",
+   "why": "**avoid + being + V3**.",
+   "h": "Sau {avoid} là V-ing, và cô ấy là người **bị** nhận ra."
+  },
+  {
+   "src": "Immediately after the storm ended, the volunteers set out to help.",
+   "pre": "No sooner",
+   "post": "than the volunteers set out to help.",
+   "a": [
+    "had the storm ended"
+   ],
+   "l": "inversion",
+   "k": "inversion",
+   "why": "**No sooner + had + S + V3 + than**.",
+   "h": "Đảo ngữ với {No sooner}."
+  },
+  {
+   "src": "Someone must update all the software before Monday.",
+   "pre": "We must get all the software",
+   "post": "before Monday.",
+   "a": [
+    "updated"
+   ],
+   "l": "causative",
+   "k": "causative",
+   "why": "**get + vật + V3**.",
+   "h": "{get + vật + ?}."
+  },
+  {
+   "src": "They made the witness leave the room.",
+   "pre": "The witness was",
+   "post": ".",
+   "a": [
+    "made to leave the room"
+   ],
+   "l": "verb-patterns",
+   "k": "sense",
+   "why": "Bị động của {make sb do} → **be made to do**.",
+   "h": "Câu bị động với {make}: động từ phía sau có thêm chữ gì?",
+   "h2": "Chủ động {make / see / hear + O + V}; sang bị động thì trước động từ phải thêm một tiểu từ. Ví dụ tương tự: {He was heard to shout.}"
+  },
+  {
+   "src": "The last time I visited Hue was two years ago.",
+   "pre": "I haven't",
+   "post": "two years.",
+   "a": [
+    "visited Hue for",
+    "been to Hue for",
+    "visited Hue in",
+    "been to Hue in"
+   ],
+   "l": "present-perfect",
+   "k": "perfect",
+   "why": "**haven't + V3 ... for/in + khoảng thời gian**.",
+   "h": "Đổi {The last time ... ago} sang hiện tại hoàn thành phủ định."
+  },
+  {
+   "src": "This robot is so heavy that I cannot lift it.",
+   "pre": "This robot is too heavy",
+   "post": ".",
+   "a": [
+    "for me to lift"
+   ],
+   "l": "compound-infinitive",
+   "k": "tov",
+   "why": "**too + adj + for sb + to V**, không lặp lại {it}.",
+   "h": "{too ... for ai + to V}; chủ ngữ đã là vật bị nhấc."
+  },
+  {
+   "src": "She continued practising the dan tranh after her teacher had left.",
+   "pre": "She went",
+   "post": "after her teacher had left.",
+   "a": [
+    "on practising the dan tranh",
+    "on playing the dan tranh"
+   ],
+   "l": "verb-patterns",
+   "k": "both",
+   "why": "Tiếp tục việc đang làm → **go on + V-ing**.",
+   "h": "Tiếp tục **cùng** một việc: {went on} + dạng nào?"
+  },
+  {
+   "src": "The man who is playing the drum is my uncle.",
+   "pre": "The man",
+   "post": "is my uncle.",
+   "a": [
+    "playing the drum",
+    "who is playing the drum",
+    "who's playing the drum"
+   ],
+   "l": "reduced-relative",
+   "k": "reduced",
+   "why": "Rút gọn chủ động: bỏ {who is}, giữ **V-ing**.",
+   "h": "Rút gọn mệnh đề quan hệ chủ động."
+  },
+  {
+   "src": "People say that the festival attracted many visitors last year.",
+   "pre": "The festival is said",
+   "post": "last year.",
+   "a": [
+    "to have attracted many visitors"
+   ],
+   "l": "compound-infinitive",
+   "k": "tov",
+   "why": "Việc xảy ra trước → **to have + V3**.",
+   "h": "{is said} ở hiện tại, việc thu hút khách là **năm ngoái**.",
+   "h2": "{S + be said / believed + to V}; việc xảy ra trước đó thì dùng dạng {to have + V3}. Ví dụ tương tự: {He is believed to have left.}"
+  }
+ ]
+}

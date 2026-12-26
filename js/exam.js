@@ -1,6 +1,6 @@
 // Ôn thi học kỳ 1 và 2: thi thử (60 phút) và luyện theo dạng. Tiến độ chỉ nằm trong localStorage.
 import * as core from "./exam-core.js";
-const { TERMS, typesOf, FIXED, MINUTES, SECTIONS, shuffle, buildExam, practiceBlocks, grade, isRight, isWritten, questionsOf, checkWritten, hintTexts, cutOrder } = core;
+const { TERMS, ADV, typesOf, FIXED, MINUTES, SECTIONS, shuffle, buildExam, practiceBlocks, grade, isRight, isWritten, questionsOf, checkWritten, hintTexts, cutOrder } = core;
 
 const KEY = "english10.exam.v1";
 const ABCD = "ABCD";
@@ -24,6 +24,9 @@ async function load(t) {
 const url = (rest = "") => `#/exam/${term}${rest}`;
 const testUrl = (k) => url(`/test/${k === "rand" ? "rand" : k + 1}`);
 const hkey = (k) => `${term}:${k}`;
+const info = (t = term) => TERMS[t] || ADV[t];
+const testCount = () => ADV[term]?.count ?? FIXED;
+const cardsName = (u) => (Number(u) ? `Thẻ từ Unit ${u}` : "Thẻ từ khó");
 
 // Khung "kiến thức liên quan" dưới mỗi lời giải.
 function noteHTML(q) {
@@ -33,7 +36,7 @@ function noteHTML(q) {
   return `<details class="note"><summary>📌 Kiến thức liên quan: ${esc(n.t)}</summary>` +
     `<p>${rich(n.r)}</p><p>💡 <b>Mẹo:</b> ${rich(n.tip)}</p><p>✏️ <b>Ví dụ:</b> ${rich(n.ex)}</p><p>⚠️ <b>Hay sai:</b> ${rich(n.err)}</p><p>🔤 <b>Nhớ kèm:</b> ${rich(n.w)}</p>` +
     `<div>${lesson ? `<a class="chiplink" href="#/lesson/${lesson.id}">${lesson.emoji} Bài: ${esc(lesson.title)} ➜</a>` : ""}` +
-    (n.u ? `<a class="chiplink" href="#/cards/${n.u}">🃏 Thẻ từ Unit ${n.u} ➜</a>` : "") + `</div></details>`;
+    (n.u ? `<a class="chiplink" href="#/cards/${n.u}">🃏 ${cardsName(n.u)} ➜</a>` : "") + `</div></details>`;
 }
 
 let timer = null, root = null, onSheetKey = null;
@@ -60,6 +63,20 @@ const allItems = (type) => {
 };
 
 // ---------- trang chính ----------
+// Mục đề Nâng cao trong trang của học kỳ gốc.
+function advHTML() {
+  return Object.entries(ADV).filter(([, v]) => v.base === term).map(([id, v]) => {
+    const tiles = [...Array(v.count).keys()].map((k) => {
+      const h = store.history[`${id}:${k}`];
+      return tile(`#/exam/${id}/test/${k + 1}`, "🔥", `Đề Nâng cao ${k + 1}`, "Khó hơn đề thường · 50 câu · 60 phút", "var(--red)", h ? `${fmt(h.best)}đ` : "");
+    }).join("");
+    const again = practiceBlocksAll(banks[id]).flatMap((b) => b.qs).filter((q) => store.hinted[q.id]).length;
+    return `<section class="adv" id="adv"><h2>🔥 Đề Nâng cao</h2><p class="sub">Từ vựng khó hơn, đoạn đọc dài hơn, nhiều bẫy ngữ pháp. Làm vững đề thường rồi hãy thử sức.</p>${tiles}` +
+      `<a class="chiplink" href="#/cards/nc">🃏 Thẻ từ khó ➜</a>` + (again ? `<a class="chiplink" href="#/exam/${id}/practice/hinted">🔁 Ôn ${again} câu đã xem gợi ý ➜</a>` : "") + `</section>`;
+  }).join("");
+}
+const practiceBlocksAll = (b) => Object.keys(typesOf(term)).flatMap((t) => practiceBlocks(b, t));
+
 function menu() {
   const a = store.attempt;
   const tests = [...Array(FIXED).keys(), "rand"].map((k) => {
@@ -69,8 +86,8 @@ function menu() {
   }).join("");
   const tabs = `<div class="seg terms">` + Object.entries(TERMS).filter(([id]) => ready.includes(id)).map(([id, t]) => `<a class="${id === term ? "on" : ""}" href="#/exam/${id}">${t.name}</a>`).join("") + `</div>`;
   root.innerHTML = `<h1>🏁 Ôn thi ${TERMS[term].name.toLowerCase()}</h1>${tabs}<p class="sub">${TERMS[term].units}. Câu hỏi do Mèo Bơ tự soạn theo dạng đề quen thuộc, không phải đề của trường nào.</p>` +
-    (a && !a.done && a.term === term ? `<a class="btn green" href="${testUrl(a.k)}">⏳ Làm tiếp bài đang dở (${testName(a.k)})</a>` : "") +
-    `<h2>Thi thử</h2>${tests}<h2>Luyện theo dạng</h2><p class="sub">Không tính giờ, chấm và giải thích ngay từng câu.</p>` +
+    (a && !a.done && (a.term === term || ADV[a.term]?.base === term) ? `<a class="btn green" href="#/exam/${a.term}/test/${a.k === "rand" ? "rand" : a.k + 1}">⏳ Làm tiếp bài đang dở (${testName(a.k, a.term)})</a>` : "") +
+    `<h2>Thi thử</h2>${tests}${advHTML()}<h2>Luyện theo dạng</h2><p class="sub">Không tính giờ, chấm và giải thích ngay từng câu.</p>` +
     Object.entries(TYPES).map(([id, t]) => {
       const ids = allItems(id), ok = ids.filter((i) => store.seen[i]).length;
       const n = store.hintStats[`${term}:${id}`];
@@ -189,7 +206,7 @@ function lessonSheet(q) {
   const n = notes[q.k];
   const tabs = [...new Set([n?.l, q.l].filter(Boolean))].map((id) => lessonsIdx.find((l) => l.id === id)).filter(Boolean)
     .map((l) => ({ hash: `#/lesson/${l.id}`, label: `${l.emoji} ${l.title}` }));
-  if (n?.u) tabs.push({ hash: `#/cards/${n.u}`, label: `🃏 Thẻ từ Unit ${n.u}` });
+  if (n?.u) tabs.push({ hash: `#/cards/${n.u}`, label: `🃏 ${cardsName(n.u)}` });
   if (!tabs.length) return;
   const wrap = document.createElement("div");
   wrap.className = "lsheet";
@@ -232,11 +249,11 @@ function reveal(el, q, value, ok, extra = "") {
 const rng = (seed) => () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const newAttempt = (k) => ({ k, term, seed: (Math.random() * 2 ** 31) | 0, answers: {}, self: {}, hinted: {}, hintsOn: store.hints, used: 0, last: Date.now(), done: false });
 const blocksOf = (a) => buildExam(bank, a.k, rng(a.seed));
-const testName = (k) => (k === "rand" ? "Đề ngẫu nhiên" : `Đề số ${k + 1}`);
+const testName = (k, t = term) => (k === "rand" ? "Đề ngẫu nhiên" : ADV[t] ? `Đề Nâng cao ${k + 1}` : `Đề số ${k + 1}`);
 
 function intro(k) {
   const h = store.history[hkey(k)];
-  root.innerHTML = `<h1>📝 ${testName(k)} · ${TERMS[term].short}</h1><div class="card"><p><b>40 câu trắc nghiệm + 10 câu tự luận</b>, mỗi câu 0,2 điểm, thang 10.</p>` +
+  root.innerHTML = `<h1>📝 ${testName(k)} · ${info().short}</h1><div class="card"><p><b>40 câu trắc nghiệm + 10 câu tự luận</b>, mỗi câu 0,2 điểm, thang 10.</p>` +
     `<p>Làm trên một trang dài như tờ đề. Nút <b>Phiếu đáp án</b> ở dưới để tô nhanh và xem câu nào còn trống. Lỡ đóng trang vẫn làm tiếp được.</p>` +
     (h ? `<p class="sub">Điểm cao nhất: ${fmt(h.best)} · đã làm ${h.times} lần</p>` : "") +
     `<label class="check"><input type="checkbox" id="hints" ${store.hints ? "checked" : ""}> Cho phép gợi ý (không trừ điểm, cuối bài báo câu nào cần gợi ý)</label>` +
@@ -253,7 +270,7 @@ function paper() {
   const qs = questionsOf(blocks);
   const num = new Map(qs.map((q, i) => [q.id, i + 1]));
   const els = new Map();
-  root.innerHTML = `<h1>📝 ${testName(a.k)} · ${TERMS[term].short}</h1>`;
+  root.innerHTML = `<h1>📝 ${testName(a.k)} · ${info().short}</h1>`;
   let lastSection = "";
 
   const paint = (q) => { // đồng bộ tờ đề với phiếu
@@ -364,7 +381,7 @@ function result() {
     return [t, mine.filter((q) => isRight(q, a)).length / mine.length, mine];
   }).filter(([, r]) => r < 0.7).sort((x, y) => x[1] - y[1]);
 
-  root.innerHTML = `<div class="card center"><p class="sub">${testName(a.k)} · ${TERMS[term].short}</p><div class="score" id="score">${face}<br>${fmt(g.score)}/10</div><p>Đúng <b>${g.right}/${g.total}</b> câu</p></div>` +
+  root.innerHTML = `<div class="card center"><p class="sub">${testName(a.k)} · ${info().short}</p><div class="score" id="score">${face}<br>${fmt(g.score)}/10</div><p>Đúng <b>${g.right}/${g.total}</b> câu</p></div>` +
     `<div class="card"><h2>Bảng điểm theo dạng</h2><table class="scores">` + rows.map((t) => {
       const [ok, n] = g.by[t];
       return `<tr><td>${names[t].ico} ${names[t].name}${g.hintBy[t] ? `<span class="hcount">💡 ${g.hintBy[t]} câu cần gợi ý</span>` : ""}</td><td><div class="bar"><i style="width:${(100 * ok) / n}%;${ok / n < 0.7 ? "background:var(--red)" : ""}"></i></div></td><td><b>${ok}/${n}</b></td></tr>`;
@@ -417,7 +434,7 @@ function result() {
 
 function test(arg) {
   const k = arg === "rand" ? "rand" : Number(arg) - 1;
-  if (k !== "rand" && !(k >= 0 && k < FIXED)) return menu();
+  if (k === "rand" ? ADV[term] : !(k >= 0 && k < testCount())) { location.replace(`#/exam/${ADV[term]?.base || term}`); return; }
   const a = store.attempt;
   const same = a && a.k === k && a.term === term;
   if (same && !a.done) return paper();
@@ -501,15 +518,18 @@ export async function exam(app, first, mode, arg) {
   root = app;
   const hash = location.hash;
   // không ghi kỳ thì về kỳ xem gần nhất
-  let t = TERMS[first] ? first : store.term || "hk1";
+  let t = TERMS[first] || ADV[first] ? first : store.term || "hk1";
+  // đề Nâng cao không có trang riêng: về trang của học kỳ gốc
+  if (ADV[t] && mode !== "test" && mode !== "practice") t = ADV[t].base;
   await load("hk1");
-  if (!ready.includes(t)) t = "hk1";
+  if (!ready.includes(ADV[t]?.base || t)) t = "hk1";
   await load(t);
+  for (const [id, v] of Object.entries(ADV)) if (v.base === t) await load(id);
   if (location.hash !== hash) return; // đã chuyển sang trang khác trong lúc tải
   unmount();
   root.onclick = null;
   term = t; bank = banks[t]; TYPES = typesOf(t);
-  store.term = t; save();
+  store.term = ADV[t]?.base || t; save();
   if (mode === "test") return test(arg);
   if (mode === "practice") return practice(arg);
   menu();

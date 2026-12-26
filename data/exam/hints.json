@@ -50,5 +50,7 @@
 "world": "Chủ đề tổ chức quốc tế. Nhìn giới từ và danh từ đứng cạnh chỗ trống để ghép cụm. Ví dụ tương tự: {a member of the team, take part in a programme}.",
 "learn": "Chủ đề cách học mới. Phần còn lại của câu thường định nghĩa từ cần điền. Ví dụ tương tự: học hoàn toàn qua mạng là {online learning}.",
 "env": "Chủ đề môi trường. Đọc phần giải thích trong câu, phân biệt các từ nhìn gần giống nhau. Ví dụ tương tự: nơi sống của một loài gọi là {habitat}.",
-"eco": "Chủ đề du lịch sinh thái. Nhìn giới từ đứng sau chỗ trống và nghĩa cả câu. Ví dụ tương tự: {a guide for visitors, a trip to the cave}."
+"eco": "Chủ đề du lịch sinh thái. Nhìn giới từ đứng sau chỗ trống và nghĩa cả câu. Ví dụ tương tự: {a guide for visitors, a trip to the cave}.",
+"rather": "Xem ai muốn và ai làm (một người hay hai), việc đó ở hiện tại hay quá khứ; sau {would rather} không bao giờ có {to}. Ví dụ tương tự: {I'd rather walk. She'd rather he came early.}",
+"compound": "Đọc nửa câu còn lại để biết cần nghĩa gì, rồi dịch từng cụm; coi chừng những cụm chỉ giống nhau ở một chữ. Ví dụ tương tự: thứ làm riêng theo ý khách là {tailor-made}."
 }
