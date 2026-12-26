@@ -1,7 +1,7 @@
 {
 "home":{"title": "Học tiếng Anh mà **cười** được 😸", "intro": "Tớ là **Mèo Bơ**. Cậu bạn Tí của tớ hay nhầm thì lắm, nên tụi mình gỡ từng cái một, bằng tiếng Việt, có hình, có giọng đọc."},
 "terms":["hk1", "hk2"],
-"groups":[{"id": "hk1", "title": "🏁 Chuyên đề ôn thi HK1"}, {"id": "hk2", "title": "🌱 Chuyên đề ôn thi HK2"}, {"id": "", "title": "📚 Ngữ pháp nền"}, {"id": "g11", "title": "🎓 Lớp 11 · ngữ pháp theo Unit"}],
+"groups":[{"id": "hk1", "title": "🏁 Chuyên đề ôn thi HK1"}, {"id": "hk2", "title": "🌱 Chuyên đề ôn thi HK2"}, {"id": "", "title": "📚 Ngữ pháp nền"}],
 "lessons":[
 {"id": "verb-patterns", "emoji": "🧲", "title": "V-ing, to V hay V trần?", "sub": "remember, stop, hear sb doing…", "color": "#ff8a3d", "quiz": "verb-patterns", "group": "hk1"},
 {"id": "word-formation", "emoji": "🧬", "title": "Biến hình từ", "sub": "Đuôi từ và tiền tố", "color": "#e8a200", "quiz": "word-formation", "group": "hk1"},
@@ -30,10 +30,7 @@
 {"id": "gerund-infinitive", "emoji": "🎨", "title": "V-ing hay to V?", "sub": "Mỗi động từ một gu", "color": "#e8a200", "quiz": "gerund-infinitive"},
 {"id": "comparison", "emoji": "📏", "title": "So sánh hơn và nhất", "sub": "Ai cao hơn ai?", "color": "#2f8cff", "quiz": "comparison"},
 {"id": "relative-clauses", "emoji": "🧵", "title": "Mệnh đề quan hệ", "sub": "who, which, that, whose", "color": "#ff5d8f", "quiz": "relative-clauses"},
-{"id": "reported-speech", "emoji": "🗣️", "title": "Câu tường thuật", "sub": "Kể lại lời người khác", "color": "#17b26a", "quiz": "reported-speech"},
-{"id": "g11-past-perfect", "emoji": "🕰️", "title": "Quá khứ đơn hay hiện tại hoàn thành?", "sub": "I did hay I have done?", "color": "#17b26a", "quiz": "g11-past-perfect", "group": "g11", "grade": 11},
-{"id": "g11-modals", "emoji": "🚦", "title": "Must, have to, should", "sub": "Bắt buộc, cần hay nên?", "color": "#ff8a3d", "quiz": "g11-modals", "group": "g11", "grade": 11},
-{"id": "g11-stative", "emoji": "🧠", "title": "Động từ trạng thái và động từ nối", "sub": "I think hay I'm thinking?", "color": "#2f8cff", "quiz": "g11-stative", "group": "g11", "grade": 11}
+{"id": "reported-speech", "emoji": "🗣️", "title": "Câu tường thuật", "sub": "Kể lại lời người khác", "color": "#17b26a", "quiz": "reported-speech"}
 ],
 "quizzes":[
 {"id": "verb-patterns", "emoji": "🧲", "title": "V-ing, to V hay V trần?", "sub": "Ôn thi HK1", "color": "#ff8a3d"},
@@ -63,8 +60,5 @@
 {"id": "gerund-infinitive", "emoji": "🎨", "title": "V-ing hay to V?", "sub": "Unit 5", "color": "#e8a200"},
 {"id": "comparison", "emoji": "📏", "title": "So sánh hơn và nhất", "sub": "Unit 7", "color": "#2f8cff"},
 {"id": "relative-clauses", "emoji": "🧵", "title": "Mệnh đề quan hệ", "sub": "Unit 8", "color": "#ff5d8f"},
-{"id": "reported-speech", "emoji": "🗣️", "title": "Câu tường thuật", "sub": "Unit 9", "color": "#17b26a"},
-{"id": "g11-past-perfect", "emoji": "🕰️", "title": "Quá khứ đơn hay hiện tại hoàn thành?", "sub": "Lớp 11 · Unit 1", "color": "#17b26a", "grade": 11},
-{"id": "g11-modals", "emoji": "🚦", "title": "Must, have to, should", "sub": "Lớp 11 · Unit 2", "color": "#ff8a3d", "grade": 11},
-{"id": "g11-stative", "emoji": "🧠", "title": "Động từ trạng thái và động từ nối", "sub": "Lớp 11 · Unit 3", "color": "#2f8cff", "grade": 11}
+{"id": "reported-speech", "emoji": "🗣️", "title": "Câu tường thuật", "sub": "Unit 9", "color": "#17b26a"}
 ]}

@@ -34,8 +34,7 @@ const getQuiz = async (id) => {
   const data = await load(`data/quiz/${id}.json`);
   return data.questions.map((q, i) => ({ ...q, id: `${id}:${i}:${q.q}`, topic: id, topicTitle: data.title }));
 };
-// grade: 10 hoặc 11 để trộn đề không lẫn lớp; bỏ trống = tất cả
-const allQuestions = async (grade) => (await Promise.all((await getIndex()).quizzes.filter((t) => !grade || (t.grade || 10) === grade).map((t) => getQuiz(t.id)))).flat();
+const allQuestions = async () => (await Promise.all((await getIndex()).quizzes.map((t) => getQuiz(t.id)))).flat();
 
 // ---------- âm thanh: ưu tiên file mp3 đã đọc sẵn, không có thì dùng giọng của trình duyệt ----------
 let voices = {};
@@ -102,18 +101,18 @@ const lessonTile = (l) => tile(`#/lesson/${l.id}`, l.emoji, l.title, l.sub, l.co
 
 async function home() {
   const idx = await getIndex();
-  const qs = await allQuestions(10);
+  const qs = await allQuestions();
   const done = qs.filter((q) => store.q[q.id]?.ok).length;
-  const wrong = (await allQuestions()).filter((q) => store.q[q.id] && !store.q[q.id].ok).length;
-  const next = idx.lessons.find((l) => !l.grade && !store.lessons[l.id]) || idx.lessons[0];
+  const wrong = qs.filter((q) => store.q[q.id] && !store.q[q.id].ok).length;
+  const next = idx.lessons.find((l) => !store.lessons[l.id]) || idx.lessons[0];
   app.innerHTML =
     `<div class="card hero"><img src="img/hero.jpg" alt="Mèo Bơ và cỗ máy thời gian" width="800" height="600">` +
     `<h1>${rich(idx.home.title)}</h1><p>${rich(idx.home.intro)}</p>` +
     `<a class="btn exam-cta" href="#/exam">🏁 Ôn thi Học kỳ 1 · Học kỳ 2</a>` +
-    `<a class="btn green" href="#/units/11">🎓 Lớp 11: học trước 10 Unit</a>` +
+    `<a class="btn green" href="#/units">📚 Học theo Unit (1-10)</a>` +
     `<a class="btn" href="#/lesson/${next.id}">🚀 Học bài: ${esc(next.title)}</a>` +
     `<a class="btn alt" href="#/quiz/mix">🎲 Làm thử 10 câu trộn</a></div>` +
-    `<div class="card"><h2>Sổ chiến tích 🏆</h2><p>Lớp 10: trả lời đúng <b>${done}/${qs.length}</b> câu</p><div class="bar"><i style="width:${(100 * done) / qs.length}%"></i></div>` +
+    `<div class="card"><h2>Sổ chiến tích 🏆</h2><p>Trả lời đúng <b>${done}/${qs.length}</b> câu</p><div class="bar"><i style="width:${(100 * done) / qs.length}%"></i></div>` +
     (wrong ? `<a class="btn green" href="#/quiz/wrong">🔁 Phục thù ${wrong} câu sai</a>` : `<p class="sub">Chưa có câu sai nào đang chờ phục thù.</p>`) + `</div>`;
 }
 
@@ -164,7 +163,7 @@ async function lesson(id) {
     cards[n] = card;
   }
   const i = idx.lessons.indexOf(meta);
-  const next = idx.lessons[i + 1]?.grade === meta.grade ? idx.lessons[i + 1] : undefined; // không nhảy lẫn giữa hai lớp
+  const next = idx.lessons[i + 1];
   const end = document.createElement("div");
   end.innerHTML =
     (meta.quiz ? `<a class="btn" data-done href="#/quiz/${meta.quiz}">🎯 Hiểu rồi, chiến trắc nghiệm!</a>` : "") +
@@ -187,16 +186,12 @@ async function quizMenu() {
   const all = await allQuestions();
   const wrong = all.filter((q) => store.q[q.id] && !store.q[q.id].ok).length;
   app.innerHTML = `<h1>🎯 Trắc nghiệm</h1><p class="sub">Mỗi lượt 10 câu. Sai thì Bơ giải thích liền.</p>` +
-    tile("#/quiz/mix", "🎲", "Trộn lớp 10", "Đố em phân biệt được thì nào!", "var(--purple)") +
-    (idx.quizzes.some((t) => t.grade === 11) ? tile("#/quiz/mix11", "🎓", "Trộn lớp 11", "Ngữ pháp các Unit lớp 11", "var(--green)") : "") +
+    tile("#/quiz/mix", "🎲", "Trộn tất cả", "Đố em phân biệt được thì nào!", "var(--purple)") +
     (wrong ? tile("#/quiz/wrong", "🔁", "Làm lại câu sai", `Còn ${wrong} câu đang chờ`, "var(--red)") : "") +
-    [10, 11].map((g) => {
-      const list = idx.quizzes.filter((t) => (t.grade || 10) === g);
-      return (list.length ? `<h2 class="group">Lớp ${g}</h2>` : "") + list.map((t) => {
-        const qs = all.filter((q) => q.topic === t.id);
-        const ok = qs.filter((q) => store.q[q.id]?.ok).length;
-        return tile(`#/quiz/${t.id}`, t.emoji, t.title, t.sub, t.color, `${ok}/${qs.length}`);
-      }).join("");
+    idx.quizzes.map((t) => {
+      const qs = all.filter((q) => q.topic === t.id);
+      const ok = qs.filter((q) => store.q[q.id]?.ok).length;
+      return tile(`#/quiz/${t.id}`, t.emoji, t.title, t.sub, t.color, `${ok}/${qs.length}`);
     }).join("") +
     `<button class="btn ghost" id="reset">🗑️ Xoá tiến độ trên máy này</button>`;
   app.querySelector("#reset").addEventListener("click", () => {
@@ -212,9 +207,8 @@ const pick = (qs, n) => shuffle(qs).sort((a, b) => rank(a) - rank(b)).slice(0, n
 async function quiz(id) {
   const idx = await getIndex();
   let pool, title;
-  const mixed = id === "mix" || id === "mix11" || id === "wrong";
-  if (id === "mix") { pool = await allQuestions(10); title = "Trộn lớp 10"; }
-  else if (id === "mix11") { pool = await allQuestions(11); title = "Trộn lớp 11"; }
+  const mixed = id === "mix" || id === "wrong";
+  if (id === "mix") { pool = await allQuestions(); title = "Trộn tất cả"; }
   else if (id === "wrong") { pool = (await allQuestions()).filter((q) => store.q[q.id] && !store.q[q.id].ok); title = "Phục thù câu sai"; }
   else {
     const t = idx.quizzes.find((x) => x.id === id);
@@ -266,13 +260,10 @@ function run(id, title, questions, mixed) {
   show();
 }
 
-async function units(arg) {
+async function units() {
   const data = await load("data/units.json");
-  const grades = [...new Set(data.units.map(vocab.gradeOf))];
-  const g = grades.includes(Number(arg)) ? Number(arg) : 10;
-  app.innerHTML = `<h1>📚 Unit lớp ${g}</h1><p class="sub">Theo chương trình Tiếng Anh ${g} Global Success.${g === 11 ? " Dành cho học trước, nâng cao." : ""}</p>` +
-    `<div class="seg">` + grades.map((x) => `<a href="#/units/${x}" class="${x === g ? "on" : ""}">Lớp ${x}</a>`).join("") + `</div>` +
-    data.units.filter((u) => vocab.gradeOf(u) === g).map((u) => tile(`#/unit/${u.n}`, u.emoji, `${vocab.unitName(u)}: ${u.title}`, u.grammarShort, u.color)).join("");
+  app.innerHTML = `<h1>📚 10 Unit lớp 10</h1><p class="sub">Theo chương trình Tiếng Anh 10 Global Success.</p>` +
+    data.units.map((u) => tile(`#/unit/${u.n}`, u.emoji, `Unit ${u.n}: ${u.title}`, u.grammarShort, u.color)).join("");
 }
 
 async function unit(n) {
